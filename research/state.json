@@ -1,5 +1,5 @@
 {
-  "round": "overnight checkpoint7",
+  "round": "overnight checkpoint8",
   "status": "active_overnight_campaign",
   "publication_priority": "unconfirmed",
   "independent_agent_review": "passed",
@@ -53,8 +53,10 @@
     "additive_constant": "185/6 conservative, not optimal",
     "reviewed_supplement": "H >= sqrt(8F)-185/6",
     "additive_constant_interval": "31/8 <= optimal C <= 185/6",
-    "paper_status": "Current manuscript and PDF contain185/6 proof and31/8 lower obstruction",
+    "paper_status": "Current eight-page manuscript/PDF include universal asymptotic13/2 proof, finite185/6 proof and31/8 lower sequence",
     "restricted_family": "Exact31/8 for matching core even a>=b+1, arbitrary hubs and independent satellites",
-    "conditional_degree_class": "Exact31/8 if b>=3 selected vertices have degree>=4b^2 and complement internal maximum degree<=b^2; arbitrary internal edges and cross neighborhoods"
+    "conditional_degree_class": "Exact31/8 if b>=3 selected vertices have degree>=4b^2 and complement internal maximum degree<=b^2; arbitrary internal edges and cross neighborhoods",
+    "universal_asymptotic_deficit": "limsup(sqrt(8F)-H)<=13/2 and limsup(2sqrt(r)-H)<=13/2",
+    "asymptotic_additive_interval": "31/8 <= optimal asymptotic error <=13/2; distinct from finite error"
   }
 }

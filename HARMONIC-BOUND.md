@@ -196,6 +196,24 @@ The [weighted matching route](research/overnight-harmonic-universal-route.md), w
 
 The private-leaf sequence satisfies this criterion, so 31/8 is exactly best possible within this degree-defined class. No proof that every potential extremal graph admits such a set is supplied. The all-graph bound and optimal-constant interval above remain unchanged.
 
+## 9. A smaller universal asymptotic additive error
+
+The [greedy degree argument](research/overnight-harmonic-degree-dichotomy.md), with an [independent audit](research/overnight-harmonic-degree-dichotomy-review.md), proves uniformly over all finite simple graphs that
+
+    limsup_(F→infinity) [sqrt(8F)−H] <=13/2.
+
+Equivalently, for every epsilon>0 all graphs with sufficiently large F satisfy H≥sqrt(8F)−13/2−epsilon. The corresponding rank deficit has the same upper limit bound as r→infinity, because r≤2F. The exact private-leaf sequence gives a lower limit obstruction of 31/8. Thus the best asymptotic additive errors, for fractional matching or rank, lie in **[31/8,13/2]**.
+
+The algorithm selects a vertex of current maximum degree until its selected count b≥5 and the remaining internal maximum degree is at most b²−4b. For b≥100, the selected original degrees are at least L=b²−6b+6; the used/unused fractional-weight split and external charge give
+
+    H >= alpha_b F+2b−K_b−b alpha_b,
+    alpha_b=1/(b+1)−4b/L²,
+    K_b=(7b²−3b)/(2L).
+
+Completing a square bounds the deficit by 2/alpha_b−2b+K_b+b alpha_b, which tends to 13/2. If b stays bounded, the bounded original degrees in the complement instead make H grow linearly with F. The source proves the uniform combination of these branches, including zero retained matching mass.
+
+This does not establish a finite universal error of 13/2 or 7, does not determine the best asymptotic constant, and does not change the finite all-graph interval [31/8,185/6]. The current paper includes this proof and the rank consequence. [Source comparison](research/overnight-weighted-harmonic-source-comparison.md) treats the underlying inequalities as classical and keeps priority unconfirmed.
+
 ## Evidence and open limits
 
 - [Degree-prefix derivation](research/overnight-harmonic-next.md) and [independent review](research/overnight-harmonic-review.md).

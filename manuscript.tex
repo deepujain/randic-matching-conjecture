@@ -25,7 +25,10 @@ For the ordinary harmonic index $H$, a degree-prefix argument gives
 $F\le\lceil H\rceil(\lceil H\rceil+1)/2$. An effective-weight refinement proves
 $H\ge2\sqrt{2F}-O(1)$, with optimal asymptotic leading coefficient
 by a published join family. Consequently $H\ge2\sqrt r-O(1)$,
-again with optimal leading coefficient.
+again with optimal leading coefficient. A greedy degree-selection argument
+further proves $\limsup_{F\to\infty}(\sqrt{8F}-H)\le13/2$,
+while a connected full-rank sequence has deficit tending to $31/8$.
+The optimal asymptotic additive error remains undetermined.
 Classical ingredients and constructions are credited. Publication priority
 remains unconfirmed; this is a research draft, not a refereed paper.
 \end{abstract}
@@ -322,6 +325,93 @@ claim. The repository additionally proves that $31/8$ is best possible
 throughout the specified matching-core family with even $a\ge b+1$,
 arbitrary hub graph, and arbitrary independent satellites adjacent only
 to hubs. That class-restricted theorem is not a reduction of all graphs.
+
+\subsection{A smaller universal asymptotic additive error}
+\begin{theorem}\label{asymptoticH}
+Uniformly over finite simple graphs as $F\to\infty$,
+\[
+ \limsup\bigl(\sqrt{8F}-H\bigr)\le\frac{13}{2}.
+\]
+The corresponding rank deficit satisfies
+$\limsup_{r\to\infty}(2\sqrt r-H)\le13/2$.
+These statements do not assert a finite universal additive constant $13/2$.
+\end{theorem}
+\begin{proof}
+Graphs of order less than five have bounded $F$. Otherwise repeatedly
+select a vertex of current maximum degree into $X$, stopping when
+$b=|X|\ge5$ and $\Delta(G-X)\le b^2-4b$. The process terminates.
+For $b\ge6$ the last selected vertex had current degree at least
+$L_b=b^2-6b+6$: at the preceding step the stop test failed, and
+degrees are integers. Current maximum degrees cannot increase under
+deletion. Every selected vertex therefore had original degree at least
+$L_b$.
+
+Retain optimal fractional weights only inside $Y=V\setminus X$.
+Their mass $P$ is at least $F-b$. Write $m=e(Y)$ and $E=m-P\ge0$.
+Every original degree in $Y$ is at most $b+\Delta$, where
+$\Delta=\Delta(G[Y])$. The used harmonic weights have sum at least
+$P^2/T$, with $T\le m+bP=(b+1)P+E$. The unused weights have
+sum at least $E/(b+\Delta)$. Consequently, for $P>0$,
+\[
+ H_Y\ge\frac{P}{b+1+E/P}+\frac{E}{b+\Delta}
+ \ge\frac{P}{b+1}
+       +E\left(\frac1{b+\Delta}-\frac1{(b+1)^2}\right).
+\]
+For $P=0$ the last inequality follows directly from
+$H_Y\ge m/(b+\Delta)$.
+
+If all selected original degrees are at least $L>0$, expanding
+$1/(x+t)\ge1/x-t/x^2$ on their cross edges gives
+\[
+ H_X\ge2b-\frac{3e(X)+2b^2}{L}-\frac{4bm}{L^2}.
+\]
+Indeed each selected vertex $u$ contributes at least
+$2-2d_X(u)/d_u-2b/d_u-4m/d_u^2$ on cross edges.
+After crediting an internal edge's actual harmonic weight, its net
+loss is $2/d_u+2/d_v-2/(d_u+d_v)\le3/L$.
+
+For $b\ge100$ put
+\[
+ t_b=\frac{4b}{L_b^2},\quad
+ \alpha_b=\frac1{b+1}-t_b,\quad
+ \delta_b=\frac1{b^2-3b}-\frac1{(b+1)^2}-t_b,\quad
+ K_b=\frac{7b^2-3b}{2L_b}.
+\]
+Both $\alpha_b$ and $\delta_b$ are positive. To check explicitly,
+$L_b\ge(47/50)b^2$, hence $t_b\le10000/(2209b^3)<5/b^3$,
+whereas
+\[
+ \frac1{b^2-3b}-\frac1{(b+1)^2}
+ =\frac{5b+1}{b(b-3)(b+1)^2}
+ \ge\frac{50000}{10201b^3}>\frac{10000}{2209b^3}.
+\]
+Also $\alpha_b\ge1/(2b)-5/b^3>0$.
+Combining the two contributions and using $m=P+E$ now yields
+\[
+ H\ge\alpha_b P+2b-K_b+\delta_b E
+   \ge\alpha_b F+2b-K_b-b\alpha_b.
+\]
+Since $\sqrt{8F}-\alpha F\le2/\alpha$ for $\alpha>0$,
+\[
+ \sqrt{8F}-H\le C_b:=2/\alpha_b-2b+K_b+b\alpha_b.
+\]
+Here $1/\alpha_b-(b+1)\to0$, $K_b\to7/2$, and
+$b\alpha_b\to1$, so $C_b\to13/2$.
+
+The remaining bounded-count case is uniform: if $b\le M$, then
+each original degree in $Y$ is at most $b+\Delta\le M^2$, whence
+$H\ge(F-M)/M^2$. For fixed $M$ the deficit therefore tends to
+minus infinity with $F$. Given $\varepsilon>0$, choose $M\ge100$
+so that $C_b\le13/2+\varepsilon$ for all $b\ge M$, then apply
+this bounded-count estimate to $b<M$. This proves the uniform limit.
+The rank conclusion follows from $r\le2F$.
+\end{proof}
+
+The private-leaf sequence above has $r=2F\to\infty$ and deficit
+tending to $31/8$. Thus the best asymptotic additive errors, for either
+parameter, lie in $[31/8,13/2]$. The finite universal interval
+$[31/8,185/6]$ and the sharp conditional class results are distinct.
+No extremal classification or priority claim follows from these intervals.
 
 \section{Literature scope and reproducibility}
 Conjecture 9 of the inspected 2024 version of Akbari et al.~\cite{akb}
