@@ -103,20 +103,25 @@
   ],
   "max_numerical_processes": 2,
   "roles": {
-    "classical_equivalents": {
-      "assignment": "Second independent uniform-constant frontier audit; fixed-epsilon manuscript audit complete",
-      "report": "research/overnight-randic-uniform-endpoint-frontier-second-review.md",
+    "mathematician": {
+      "assignment": "Final bounded global adversarial read of original ledger, seed chain and strongest theorem, without relying on previous PASS verdicts",
+      "report": "research/overnight-final-global-adversarial-review.md",
       "state_at_dispatch": "running"
     },
     "fresh_referee": {
-      "assignment": "Independent uniform-constant frontier audit; integrated fixed-epsilon material audit complete",
-      "report": "research/overnight-randic-uniform-endpoint-frontier-review.md",
+      "assignment": "Independent final priority assessment of completed four-query polylog comparison",
+      "report": "research/overnight-polylog-final-priority-assessment.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "Bounded symbolic exploration of the next endpoint obstruction; stable quantitative source under separate audit",
-      "report": "research/overnight-randic-endpoint-next-obstruction.md",
-      "state_at_dispatch": "running"
+      "assignment": "Four-query targeted polylog priority comparison complete; candidate authorship disclosed",
+      "report": "research/overnight-polylog-priority-comparison.md",
+      "state_at_dispatch": "completed"
+    },
+    "classical_equivalents": {
+      "assignment": "Full literal-certificate boundary audit and public-claims review complete",
+      "report": "research/overnight-randic-endpoint-next-obstruction-review.md",
+      "state_at_dispatch": "completed"
     }
   },
   "accepted_new_claims": [
@@ -182,7 +187,9 @@
     "Reserved original cross index bounds all threshold hubs by D+C E under explicit h<=B/2 and positive volume hypotheses; general C depends on cross-volume coefficient",
     "Universal R>=K_*F^(2/3)-O(F^(11/27)) via old4/9 structural state, adaptive preliminary restrictions and complete fresh-optimum finite schedule; two continuation audits",
     "Exact harmonic residual identity with explicit matching loss and recomputation inflation; conditional low-deficit exclusion only, inflation control unresolved",
-    "For each fixed epsilon>0, universal R>=K_*F^(2/3)-C_epsilon F^(1/3+epsilon); complete finite interface regeneration with two exact continuation audits and integrated in a 21-page paper; uniform endpoint unproved"
+    "For each fixed epsilon>0, universal R>=K_*F^(2/3)-C_epsilon F^(1/3+epsilon); complete finite interface regeneration with two exact continuation audits and integrated in a 21-page paper; uniform endpoint unproved",
+    "Universal R>=K_*F^(2/3)-C F^(1/3)[log(2+F)]^P for fixed finite absolute C,P; full strict-slack interface, half-drop preliminary budget and uniform thresholds independently audited twice and integrated in 25-page paper",
+    "Summable cross losses preserve positive uniform cross coefficient and bounded core constants; remaining preliminary positive-cost allowance obstructs this proof shortcut only, not a graph lower bound"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -198,11 +205,11 @@
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 108,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-22.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-23.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T14:42:00Z",
+  "updated_at_utc": "2026-11-28T15:03:00Z",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -295,13 +302,22 @@
     "research/overnight-randic-repeated-hub-improvement-review.md",
     "research/overnight-randic-repeated-hub-improvement-second-review.md",
     "research/overnight-manuscript-epsilon-review.md",
-    "research/overnight-manuscript-epsilon-second-review.md"
+    "research/overnight-manuscript-epsilon-second-review.md",
+    "research/overnight-randic-uniform-endpoint-frontier-review.md",
+    "research/overnight-randic-uniform-endpoint-frontier-second-review.md",
+    "research/overnight-randic-slack-interface-review.md",
+    "research/overnight-randic-slack-interface-second-review.md",
+    "research/overnight-manuscript-polylog-review.md",
+    "research/overnight-manuscript-polylog-second-review.md",
+    "research/overnight-randic-polylog-endpoint-boundary-review.md",
+    "research/overnight-polylog-public-claims-review.md",
+    "research/overnight-randic-endpoint-next-obstruction-review.md"
   ],
   "pending_integration": [
-    "Twenty-one-page fixed-epsilon manuscript fully audited, compiled and rendered; current publication tracked separately",
-    "Uniform-constant quantitative candidate remains under two independent audits; no F-dependent iteration or endpoint claim promoted",
-    "Unclipped-hub and soft-structure reports remain unintegrated and unused"
+    "Twenty-five-page polylog manuscript independently audited, compiled and rendered; current publication tracked separately",
+    "Additional global adversarial proof read and independent priority assessment pending; no novelty or endpoint claim",
+    "Unclipped-hub and soft-structure reports remain separate and unused"
   ],
-  "latest_published_checkpoint": "071d60e01f40b6093f934396f8306e0a2ca3da94",
-  "last_pages_deployment": "Checkpoint21 run46155513871 completed success at071d60e01f40b6093f934396f8306e0a2ca3da94"
+  "latest_published_checkpoint": "7aec9898c4916050844dbe170cdda5977d7baf39",
+  "last_pages_deployment": "Checkpoint22 run46156068790 completed success at7aec9898c4916050844dbe170cdda5977d7baf39"
 }

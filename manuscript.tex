@@ -20,10 +20,11 @@ The constants one and two are sharp uniformly, by a single edge; explicit
 families show that the power $3/2$ cannot be lowered. We also prove
 $R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}$.
 A paid-edge comparison further proves the sharp asymptotic coefficient
-$R\ge(3/2^{1/3})F^{2/3}-O_\varepsilon(F^{1/3+\varepsilon})$
-for every fixed $\varepsilon>0$, via finite adaptive iteration with
-constants depending on $\varepsilon$. The uniform one-third endpoint
-remains open.
+$R\ge(3/2^{1/3})F^{2/3}-CF^{1/3}[\log(2+F)]^P$
+with fixed finite absolute $C,P$, via adaptive finite iteration and
+explicit control of every propagated constant and threshold. In particular
+the error is $O_\varepsilon(F^{1/3+\varepsilon})$ for each fixed
+$\varepsilon>0$. The bounded-multiplier one-third endpoint remains open.
 The constant-one statement implies the stronger value suggested after
 Conjecture 9 in the inspected 2024 version of Akbari et al.
 For the ordinary harmonic index $H$, a degree-prefix argument gives
@@ -1063,8 +1064,300 @@ $F=0$ is immediate.
 The constants and thresholds depend on $\varepsilon$. Already $N$ grows
 without bound as $d$ decreases and $L_{\rm pre}$ contains $2^N$.
 Taking $k$ to infinity proves no uniform $O(F^{1/3})$ endpoint.
-No choice $k=k(F)$, logarithmic endpoint error, or historical novelty
-is asserted here.
+The preceding argument alone does not license $k=k(F)$. The next
+construction controls constants before making a finite graph-dependent choice.
+
+\subsection{A fixed polylogarithmic correction}
+Strict exponent margins allow a better control of constants than the
+fixed-exponent argument alone.
+\begin{theorem}\label{polylogR}
+There are finite absolute constants $C,P>0$ such that every finite
+simple graph satisfies
+\[
+ R\ge K_*F^{2/3}-CF^{1/3}[\log(2+F)]^P.
+\]
+\end{theorem}
+\begin{proof}
+We modify the finite interface construction, keeping its original-degree
+paid certificate and moment tail. As before, assume $F\ge1$ and
+$R\le K_*F^{2/3}$, so $m\le18F^{4/3}$. Use the old interface
+\eqref{outerinterface}, with $0<\delta\le1/9$, writing its unloaded
+coefficient as $k_o$, surplus coefficient as $z_o$ and hub coefficient
+as $h_*$. The actual initial threshold and support multipliers satisfy
+$t_o\ge64$, $d_o\ge1$, and so will their successors. Only genuine upper
+coefficients may be enlarged; take them at least one and $0<c_*\le1$.
+Theorem~\ref{fourR} and Lemma~\ref{allhubR} supply the initial state
+at $\delta=1/9$, with $c_*=1/24$.
+
+This time put
+\[
+ d=3\delta/4,\quad e=1/3+d,\quad b=1/3+2d,\quad
+ a_0=2/3-d,\quad M_\ell=2/3+d,\quad B_{\rm low}=64F^b.
+\]
+Thus $d\le1/12$, $a_0>b$ and $4d\le e$.
+Impose the finite positive-power gates
+\begin{equation}\label{slackcountgates}
+ \begin{gathered}
+ F^{2d/3}\ge64/t_o,\qquad F^{2d}\ge2d_o,\\
+ F^{2d/3}\ge h_*,\qquad F^{d/3}\ge4z_o\sqrt{t_o}.
+ \end{gathered}
+\end{equation}
+They give $D_o<B_{\rm low}\le B_o$ and
+$h_o\le F^b$, hence $B_{\rm low}\ge64h_o$, where $h_o$ denotes the
+actual old hub count. The same distinct old-surplus summands now give
+\[
+ \begin{aligned}
+ h(B_{\rm low})
+ &\le h_o+32Z_o\sqrt{B_o/B_{\rm low}}\\
+ &\le h_*F^{b-2d/3}+4z_o\sqrt{t_o}F^{b-d/3}
+ \le2F^b\le B_{\rm low}/2.
+ \end{aligned}
+\]
+The strict gaps $2d/3$ and $d/3$ absorb the inherited coefficients
+through \eqref{slackcountgates}; they are not discarded.
+
+For $F^{1/3}\le D\le F^{a_0}$ use
+$B(D)=\max\{64D,B_{\rm low}\}$ and $B_{\max}=128F^{a_0}$.
+The hub ratio remains at most one-half. Old loaded vertices remain
+nonhubs. Paying lost loaded incidences from removed old hub rows, just
+as in \eqref{outercross}, yields
+\[
+ c(B(D))\ge c_o-Q_{0,o}-h_oB_{\max}\ge c'F^{4/3},
+ \qquad c'=c_*/2,
+\]
+under the two gates
+\begin{equation}\label{slackcrossgates}
+ F^{1/3-\delta}\ge4k_o/c_*,\qquad
+ F^{1/3-\delta+d}\ge512h_*/c_*.
+\end{equation}
+Here $c_o$ is the actual old cross count. Its two subtraction exponents
+are $1+\delta$ and $1+\delta-d$, both below $4/3$.
+The paired allowance is consequently
+\[
+ P_{\rm hub}:=(e_H/\sqrt c-R_{HH})_+
+ \le2(c')^{-1/2}F^{4d}\le2(c')^{-1/2}F^e.
+\]
+Old surplus only constrains the graph and is not new paid credit.
+
+Restrict a fresh original optimum throughout the following sequence;
+write $\ell=F-f$ for its entire loss and $s=D/F^{1/3}$.
+When $f\ge F/2$, $B\ge64D$ and the gate $F^d\ge9216$ give
+$\eta\le1/8$, $r_*\ge F^d/288\ge32$ and $\beta\ge1/2$.
+Positive cross volume was already proved. Thus the current slack
+\eqref{addslack} and its stronger debts in Lemma~\ref{allhubR} apply.
+The same component calculation, now with multiplier 64, gives
+\[
+ \epsilon_*\le[432+288^{3/2}/2]D,\qquad
+ 2\sqrt{DB}/\beta\le32D+32F^e\sqrt s.
+\]
+Define
+\[
+ \begin{gathered}
+ C_D=464+288^{3/2}/2,\quad C_L=32+2/\sqrt{c'},\quad C_E=C_D+C_L,\\
+ J_*=279936C_E,\qquad G=10^6(1+C_E),\qquad A_1=G^4.
+ \end{gathered}
+\]
+Use the exception splitting parameter four in \eqref{addex}.
+The actual slack satisfies
+\begin{equation}\label{slackcurrentcost}
+ 0\le E\le3\ell F^{-1/3}+C_DD+C_LF^e\sqrt s.
+\end{equation}
+For $D\le F^b$, its last two costs are at most $C_EF^e\sqrt s$.
+The moment tail still has coefficient at most $279936F^{2/3}$ and
+$\tau\le36F^{1/3}$, so a next cutoff at least $288F^{1/3}$ is valid.
+These are the same original graph quantities, even when the current
+partition changes.
+
+The preliminary ladder is changed to half-sized drops:
+\[
+ N=\left\lceil2(a_0-b)/d\right\rceil,\qquad
+ a_i=\max\{b,a_0-id/2\},\qquad D_i=F^{a_i}.
+\]
+The seed restriction loses at most $36F^{M_\ell}$.
+At any preliminary exponent $a_i\ge b$, the non-$D$ cost in
+\eqref{slackcurrentcost} has exponent $(a_i+b)/2\le a_i$.
+Since every decrement is at most $d/2$, including the clipped last one,
+the tail gives, for total normalized loss $L=\ell/F^{M_\ell}$,
+\[
+ L_{\rm next}\le(1+u)L+J_*F^{-d/2},\qquad
+ u=839808F^{-2d}.
+\]
+Impose
+\begin{equation}\label{slackNgates}
+ F^{d/2}\ge N,\qquad F^{2d}\ge839808N.
+\end{equation}
+Then $Nu\le1$, $NF^{-d/2}\le1$. Total amplification is at most
+$\exp(Nu)\le\exp(1)<3$, and unamplified forcing at most $J_*$.
+Every valid preliminary prefix has
+\[
+ L<L_{\rm pre}:=3(36+J_*).
+\]
+The second gate also licenses every next tail cutoff. Unlike the earlier
+coarse recurrence, this bound contains no $2^N$.
+
+At $D_N=F^b$ the partition is fixed for all remaining cutoffs.
+With $F^d\ge A_1$, the starting $s_N=F^{2d}$ is at least $A_1^2$.
+The late recurrence and original finite two-thirds-power schedule give
+\[
+ L_{\rm next}\le(1+G/s_{\rm next})L+G\sqrt s/s_{\rm next},
+ \qquad L<L_{\rm fin}:=3(L_{\rm pre}+3)
+\]
+at every valid prefix, by the same geometric sums already proved.
+The gate $F^{1/3-d}\ge2L_{\rm fin}$ licenses the seed and then every
+preliminary and late invocation chronologically: the next prefix bounds
+its total lost mass by at most $F/2$. All other current-certificate gates
+were proved uniformly first. No future mass licenses a preceding step.
+
+At terminal support $D=A_1F^{1/3}$, exact slack rearrangement, retaining
+$-E$ before dropping it, gives both the original deficit and actual slack
+bounds with core coefficient
+\[
+ C_{\rm new}=3L_{\rm fin}+C_E\sqrt{A_1}.
+\]
+The completion scale is $8\sqrt{A_1}F^e$. The actual surplus and unloaded
+debts therefore give coefficients
+\[
+ z_{\rm new}=4C_{\rm new}+128\sqrt{A_1},\qquad
+ k_{\rm new}=5832C_{\rm new}.
+\]
+The additional gate $F^{2/3-4d}\ge4/c'$ gives $h^2\le c$ from the
+already proved $h\le2F^b$. Thus $\lambda_H\ge1/\sqrt2$ before the
+all-hub estimate is used, and we may take
+\[
+ C_{\rm rest}=1+11664/\sqrt{c'}+4\sqrt2,\qquad
+ h_{\rm new}=A_1+2C_{\rm rest}C_{\rm new}.
+\]
+This regenerates the old interface with $\delta_{\rm new}=d$,
+$t_{\rm new}=64$, $d_{o,\rm new}=A_1$, $c_{*,\rm new}=c'$ and these
+actual upper coefficients. Only the large-$F$ core coefficient is
+propagated, not an optional enlargement for smaller masses.
+
+We now bound constants and thresholds uniformly in the round count.
+Set the following absolute constants once:
+\[
+ \begin{gathered}
+ U=C_D+34,\quad g_0=10^6(1+U),\quad J_0=279936U,\\
+ L_0'=3(36+J_0),\quad L_1'=3(L_0'+3),\quad
+ C_{\rm alg}=3L_1'+Ug_0^2,\quad R_0=12000.
+ \end{gathered}
+\]
+Since $0<c'\le1$, the formulas above imply
+\[
+ \begin{gathered}
+ C_E\le U(c')^{-1/2},\quad G\le g_0(c')^{-1/2},\quad
+ A_1\le g_0^4(c')^{-2},\\
+ L_{\rm pre}\le L_0'(c')^{-1/2},\quad
+ L_{\rm fin}\le L_1'(c')^{-1/2},\\
+ C_{\rm new}\le C_{\rm alg}(c')^{-3/2},\qquad
+ C_{\rm rest}\le R_0(c')^{-1/2}.
+ \end{gathered}
+\]
+Choose an absolute $M$ larger than the sum of
+\[
+ \begin{gathered}
+ 1,64,U,g_0,J_0,L_0',L_1',C_{\rm alg},R_0,g_0^4,\\
+ 5832C_{\rm alg},\quad4C_{\rm alg}+128g_0^2,\quad
+ g_0^4+2R_0C_{\rm alg}.
+ \end{gathered}
+\]
+Every regenerated interface or intermediate core coefficient, including
+the reciprocal cross coefficient, is then at most $M(c')^{-2}$.
+It is independent of old $t_o,d_o,k_o,z_o,h_*$: these enter only the
+explicit finite gates. The preliminary count enters only
+\eqref{slackNgates}.
+
+At round $j$ let $\delta_j=(3/4)^j/9$, $c_j=c_0/2^j$, $c_0=1/24$,
+and let $S_j\ge1$ be a sufficient threshold for its core bound and
+interface, including all inherited gates. Choose a fixed absolute $Q$
+at least $10^6$, $M/c_0^2$, every initial interface/core coefficient
+and $1/c_0$, and $\exp(\delta_0\log S_0)$.
+Then every round-$j$ core or interface coefficient is at most
+$Q^{j+1}$: indeed a successor is at most
+\[
+ M c_{j+1}^{-2}=(M/c_0^2)4^{j+1}\le Q^{j+2}.
+\]
+The intermediate coefficients for that successor obey the same bound.
+We prove simultaneously
+\begin{equation}\label{polylogthreshold}
+ \delta_j\log S_j\le10(j+1)\log Q.
+\end{equation}
+For the step $j\to j+1$ put $d=\delta_{j+1}$.
+The complete gate table bounds each contribution to $d\log S_{j+1}$:
+\[
+\begin{array}{c|c}
+ \text{finite requirement}&\text{normalized bound}\\ \hline
+ F\ge S_j&(3/4)\delta_j\log S_j\\
+ F^{2d/3}\ge64/t_j&(3/2)\log Q\\
+ F^{2d}\ge2d_j&(j+2)\log Q/2\\
+ F^{2d/3}\ge h_j&(3/2)(j+1)\log Q\\
+ F^{d/3}\ge4z_j\sqrt{t_j}&5(j+2)\log Q\\
+ F^{1/3-\delta_j}\ge4k_j/c_j&(j+2)\log Q\\
+ F^{1/3-\delta_j+d}\ge512h_j/c_j&(j+2)\log Q\\
+ F^d\ge9216&\log Q\\
+ F^{d/2}\ge N&2(j+1)\log Q\\
+ F^{2d}\ge839808N&(j+2)\log Q/2\\
+ F^d\ge A_1&(j+2)\log Q\\
+ F^{1/3-d}\ge2L_{\rm fin}&(j+2)\log Q\\
+ F^{2/3-4d}\ge4/c'&(j+2)\log Q.
+\end{array}
+\]
+Here $N=\lceil2/(3d)-6\rceil\le2/(3d)=8(4/3)^j\le Q^{j+1}$.
+The four nontrivial exponent ratios are bounded by
+\[
+ \frac d{1/3-\delta_j}\le\frac38,\quad
+ \frac d{1/3-\delta_j+d}\le\frac3{11},\quad
+ \frac d{1/3-d}\le\frac13,\quad
+ \frac d{2/3-4d}\le\frac14.
+\]
+All fixed factors fit within $Q$; using $Q^{j+1}$ for old coefficients
+and $Q^{j+2}$ for new ones proves each table entry. For example the surplus-count gate costs at most
+\[
+ 3[1+(3/2)(j+1)]\log Q\le5(j+2)\log Q.
+\]
+The largest new entry is at most $5(j+2)\log Q$; the inherited entry
+is contracted by $3/4$. Taking the maximum, not the sum, proves
+\eqref{polylogthreshold} by induction from the chosen $Q$.
+The list includes threshold order, old support, both old count
+coefficients, adaptive cross loss, current $r_*,\beta$, preliminary
+count/amplification, late initialization, every-prefix mass and final
+lambda. Current support and positive gap follow from $B(D)\ge64D$;
+all tail cutoffs are licensed by the preliminary gates and late $A_1$.
+Thus no further mass requirement is implicit.
+
+Writing $C_j$ for the actual large-$F$ deficit coefficient, we have now
+proved, uniformly in the integer $j$,
+\[
+ C_j\le Q^{j+1},\qquad
+ \log S_j\le D_*(j+1)(4/3)^j,\qquad D_*=90\log Q.
+\]
+Only now fix $F\ge\exp(D_*)$, put $L=\log F$, and choose the largest
+integer $k\ge0$ with $D_*(k+1)(4/3)^k\le L$.
+This exists and is finite. It licenses the actual $k$-th proof,
+including its inherited thresholds. Maximality gives
+$L<D_*(k+2)(4/3)^{k+1}$, so
+\[
+ \log C_k+\delta_kL
+ \le(k+1)\log Q+\frac{4D_*}{27}(k+2)
+ \le15(\log Q)(k+2).
+\]
+Also $k\le\log L/\log(4/3)$. Since $\log(4/3)\ge1/4$ and
+$\log L\ge1$, we have $k+2\le6\log L$.
+The correction above $F^{1/3}$ is therefore at most
+$(\log F)^{90\log Q}$, and $P=100\log Q$ is sufficient.
+
+Finally take $C=3Q^{30}2^P$. For $0<F<\exp(D_*)$,
+\[
+ C[\log(2+F)]^P\ge3Q^{30}
+ \ge K_*F^{1/3},
+\]
+using $\log2\ge1/2$ and $K_*<3$. Nonnegativity of $R$ covers this
+bounded range. For larger $F$, $C\ge1$ and
+$\log(2+F)\ge\log F$ preserve the proved bound.
+The cases $F=0$ and above-leading graphs are immediate.
+\end{proof}
+The logarithmic power is fixed and absolute, but enormous and not
+optimized. This result does not prove a bounded multiplier of $F^{1/3}$,
+necessity of a logarithmic loss, or historical priority.
 
 \section{Why the power cannot be lowered}
 For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.
