@@ -104,18 +104,18 @@
   "max_numerical_processes": 2,
   "roles": {
     "classical_equivalents": {
-      "assignment": "25min sharp Randi\u0107 remainder/stability exploration",
-      "report": "research/overnight-randic-sharp-stability.md",
+      "assignment": "25min symbolic harmonic small-hub frontier exploration",
+      "report": "research/overnight-harmonic-small-hub-frontier.md",
       "state_at_dispatch": "running"
     },
     "fresh_referee": {
-      "assignment": "25min analytic eventual harmonic threshold improvement",
-      "report": "research/overnight-harmonic-threshold-improvement.md",
+      "assignment": "25min zero-one rectangle stability exploration from spectralrankone",
+      "report": "research/overnight-randic-rectangle-stability.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "Independent regular-core harmonic envelope audit",
-      "report": "research/overnight-harmonic-compressed-envelope-review.md",
+      "assignment": "20min Randi\u0107 finite-remainder frontier exploration",
+      "report": "research/overnight-randic-remainder-frontier.md",
       "state_at_dispatch": "running"
     }
   },
@@ -144,7 +144,12 @@
     "Eventual strict H>sqrt(8F)-31/8 for F>=16*10000^4, two independent audits",
     "Bounded-mass induced compression preserving F and weakly decreasing H to at most B(2F) vertices; finite but impractical reduction",
     "Universal R>=sqrt(3)*2^(1/3)F^(2/3)-O(F^(5/9)), original-degree proof and independent audit; not sharpness",
-    "Sharp unrestricted Randi\u0107 asymptotic coefficient3/2^(1/3), with absolute O(F^(3/5)) error; known family attains it; two independent audits"
+    "Sharp unrestricted Randi\u0107 asymptotic coefficient3/2^(1/3), with absolute O(F^(3/5)) error; known family attains it; two independent audits",
+    "Strict harmonic31/8 threshold improved toF>=9*100^4=900000000, independent finite audit",
+    "Finite31/8 for disjoint positive-degree regular cores completely joined to hubs whena>=b+K, including odd core order",
+    "Nonregular fractional-perfect-core surplus certificate and sufficient classK<=b\u00b2,a>=2b\u00b2+b-1; exact designated-envelope obstruction",
+    "Sharp Randi\u0107 remainder improved toabsolute O(F^(4/7)); two independent audits",
+    "Necessary near-sharp endpoint degree concentration for any chosen optimal fractional matching and originalcrossmatrix relativeFrobenius rankone"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -160,11 +165,11 @@
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 108,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-11.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-12.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T10:06:23.227271+00:00",
+  "updated_at_utc": "2026-11-28T10:31:06.691027+00:00",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -200,13 +205,18 @@
     "research/overnight-randic-effective-volume-review.md",
     "research/overnight-randic-hub-credit-review.md",
     "research/overnight-randic-hub-credit-second-review.md",
-    "research/overnight-manuscript-sharp-randic-review.md"
+    "research/overnight-manuscript-sharp-randic-review.md",
+    "research/overnight-harmonic-compressed-envelope-review.md",
+    "research/overnight-harmonic-nonregular-envelope-review.md",
+    "research/overnight-harmonic-threshold-improvement-review.md",
+    "research/overnight-randic-sharp-stability-review.md",
+    "research/overnight-randic-sharp-stability-second-review.md"
   ],
   "pending_integration": [
-    "Regular/nonregular harmonic core extensions pending review/integration",
-    "Soft structure report and audit pending integration",
-    "Eventual finite harmonic/compression supplements pending final PDF consolidation"
+    "Final manuscript/PDF consolidation of finite harmonic threshold,compression,coreextensions,and improved Randi\u0107 remainder/stability",
+    "Soft structure report/audit pending integration; no claim relies on it",
+    "Current bounded smallhub,rectangle,remainder explorations in progress"
   ],
-  "latest_published_checkpoint": "ced3fdc3bef8fda687cab158ad1e594ae9b292b9",
-  "last_pages_deployment": "success atf8a95d4ad21e256b2f1d70b623d758f7cba6ed7d"
+  "latest_published_checkpoint": "d40dc9e1b126804e1ff24dcb984185e139085031",
+  "last_pages_deployment": "success run46133727042 atd40dc9e1b126804e1ff24dcb984185e139085031"
 }

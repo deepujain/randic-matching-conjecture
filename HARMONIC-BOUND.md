@@ -233,17 +233,31 @@ The exact finite universal constant remains in [31/8,185/6]. No effective rate, 
 
 The [finite frontier proof](research/overnight-harmonic-finite-frontier.md), with [first](research/overnight-harmonic-finite-frontier-review.md) and [second](research/overnight-harmonic-finite-second-review.md) independent audits, proves
 
-    H > sqrt(8F) - 31/8,    F >= 16*10000^4 = 1.6*10^17.
+    H > sqrt(8F) - 31/8,    F >= 9*100^4 = 900,000,000.
 
-Consequently H>2sqrt(r)−31/8 whenever r≥32*10000^4. This uses r≤2F and the fractional-matching threshold. The proof quantifies weighted stability and shows that the finite lower certificate increases with both defect variables. Its last scalar comparison has a strictly positive completed square; it does not infer a finite statement from a limiting inequality. The intermediate [quantitative stability proof](research/overnight-harmonic-quantitative-stability.md) and [audit](research/overnight-harmonic-quantitative-stability-review.md) remain as derivation evidence.
+The original frontier proof gave the sufficient threshold 16*10000^4. The [threshold improvement](research/overnight-harmonic-threshold-improvement.md), with [independent audit](research/overnight-harmonic-threshold-improvement-review.md), proves the displayed stronger threshold through a wider finite stability region. Consequently H>2sqrt(r)−31/8 whenever r≥1,800,000,000. This uses r≤2F and the fractional-matching threshold. The proof quantifies weighted stability and shows that the finite lower certificate increases with both defect variables. Its last scalar comparison has a strictly positive completed square; it does not infer a finite statement from a limiting inequality. The intermediate [quantitative stability proof](research/overnight-harmonic-quantitative-stability.md) and [audit](research/overnight-harmonic-quantitative-stability-review.md) remain as derivation evidence.
 
 For fixed q=2F≥1, the separately [proved compression](research/overnight-harmonic-bounded-mass.md), with [audit](research/overnight-harmonic-bounded-mass-review.md), gives an induced graph with the same F, no larger H, and at most
 
     B(q)=q+3q(q+1)[16q(q+1)]^q
 
-vertices. It protects an optimal half-integral matching support and averages exact harmonic changes when deleting unprotected vertices. This establishes the existence of a suitable deletion, without assuming general deletion monotonicity. Together with the threshold theorem, any counterexample to the finite universal 31/8 conjecture has a representative on at most B(32*10000^4) vertices. That number is far beyond practical enumeration. No such enumeration has been performed, and the finite universal conjecture remains open here. The elementary regime F≤5/2 also satisfies the bound strictly.
+vertices. It protects an optimal half-integral matching support and averages exact harmonic changes when deleting unprotected vertices. This establishes the existence of a suitable deletion, without assuming general deletion monotonicity. Together with the threshold theorem, any counterexample to the finite universal 31/8 conjecture has a representative on at most B(18*100^4) vertices. That number is far beyond practical enumeration. No such enumeration has been performed, and the finite universal conjecture remains open here. The elementary regime F≤5/2 also satisfies the bound strictly.
 
 Historical priority remains unconfirmed. A [new source comparison](research/overnight-sharp-harmonic-priority.md) distinguishes the sharp additive theorem from the inspected leading-order and degree-based results, and records two specific unread theorem bodies.
+
+## 12. Regular and nonregular cores: extensions and exact barriers
+
+The [regular-component envelope](research/overnight-harmonic-compressed-envelope.md), with [audit](research/overnight-harmonic-compressed-envelope-review.md), proves the strict finite 31/8 bound when a core of a vertices is a disjoint union of positive-degree regular components, all completely joined to b hubs, with arbitrary hub edges and independent hub-only satellites, provided a≥b+K, where K is the largest internal core degree. Odd cycles and mixed regular degrees are allowed. The proof lowers regular degree parameters to a virtual degree-one envelope while holding hub degrees fixed; no graph realization of the intermediate values is assumed.
+
+The [nonregular-core certificate](research/overnight-harmonic-nonregular-envelope.md), with [audit](research/overnight-harmonic-nonregular-envelope-review.md), handles arbitrary fractional-perfect cores under an explicit surplus criterion. Write P=a/2, E=m_core−P, s=E/P and A_i=D_i+b+1, where D_i are original hub degrees. Then
+
+    H >= Phi_1 + E Lambda(s),
+    Lambda(s)=1/(b+K)-1/[(b+1)(b+1+s)]
+                           -4 sum_i 1/[A_i(A_i+s)].
+
+Here Phi_1 is the explicit virtual degree-one envelope in the source. If a≥b+1 and Lambda(s)≥0, the strict 31/8 bound follows. A concrete sufficient subclass is K≤b² and a≥2b²+b−1. The known sharp sequence lies in these enlarged classes.
+
+These are structured-class results. Exact protected-matching examples show that deleting unsupported core edges, completing a satellite neighborhood, or imposing only a≥b+K on a nonregular core can invalidate the needed envelope. None is a counterexample to the 31/8 inequality itself; the source and audit identify exactly which comparison fails. Compression alone does not supply a universal reduction to these classes.
 
 ## Evidence and open limits
 
