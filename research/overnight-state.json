@@ -104,18 +104,18 @@
   "max_numerical_processes": 2,
   "roles": {
     "classical_equivalents": {
-      "assignment": "25 minute dense-core unused-surplus exploration",
-      "report": "research/overnight-randic-dense-core-surplus.md",
+      "assignment": "25 minute low-deficit harmonic false-twin reduction exploration",
+      "report": "research/overnight-harmonic-low-deficit-twins.md",
       "state_at_dispatch": "running"
     },
     "fresh_referee": {
-      "assignment": "25 minute finite lower-hub-threshold bootstrap exploration",
-      "report": "research/overnight-randic-lower-hub-threshold.md",
+      "assignment": "20 minute independent weighted-row frontier audit",
+      "report": "research/overnight-randic-weighted-row-frontier-review.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "20 minute direct loaded-row bound replacing spectral hub count, lead idea under independent derivation",
-      "report": "research/overnight-randic-direct-loaded-rows.md",
+      "assignment": "25 minute weighted cross-row incidence frontier exploration",
+      "report": "research/overnight-randic-weighted-row-frontier.md",
       "state_at_dispatch": "running"
     }
   },
@@ -165,7 +165,11 @@
     "Universal absolute R>=K_*F^(2/3)-O(F^(1/2)); finite2/3power schedule, everyprefix mass bound and two audits",
     "One-third correction for bounded-average fractional-perfect cores with fixed missing-hub allowance per core vertex; actual matching mass bracket proved",
     "Optimal-cover rigidity prevents unpaid exposure of hidden internal hubs in specified harmonic family",
-    "Every proper same-F induced reduction raisesH in fivehub false-twin family; excludes unconditional2F+o(F) compression of that form, far from sharp"
+    "Every proper same-F induced reduction raisesH in fivehub false-twin family; excludes unconditional2F+o(F) compression of that form, far from sharp",
+    "Direct partial-loaded-row count proves required finite slack and deficit absorption with onlyf>=F/2, no spectral rectangle; two independent audits",
+    "Fourteen-page paper now integrates universal1/2 remainder through direct-row count and finite schedule",
+    "Unused-core surplus payment yields absolute one-third correction under explicit growing-average-core criteria",
+    "Finite old-surplus count permits lower-threshold5/9 normalization positivity; no new remainder exponent"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -181,11 +185,11 @@
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 108,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-16.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-17.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T12:36:12.255836+00:00",
+  "updated_at_utc": "2026-11-28T13:04:44.859120+00:00",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -251,14 +255,19 @@
     "research/overnight-randic-joint-incidence-review.md",
     "research/overnight-randic-joint-incidence-second-review.md",
     "research/overnight-randic-half-remainder-review.md",
-    "research/overnight-randic-half-remainder-second-review.md"
+    "research/overnight-randic-half-remainder-second-review.md",
+    "research/overnight-randic-direct-loaded-rows-review.md",
+    "research/overnight-randic-direct-loaded-rows-second-review.md",
+    "research/overnight-randic-dense-core-surplus-review.md",
+    "research/overnight-randic-lower-hub-threshold-review.md",
+    "research/overnight-manuscript-half-direct-review.md",
+    "research/overnight-manuscript-half-direct-second-review.md"
   ],
   "pending_integration": [
-    "Consolidate joint-incidence and universal half-power remainder into manuscript/PDF by final integration; current paper retains8/15 endpoint",
-    "Core and incomplete-core theorems, harmonic route obstructions and cross-rectangle structure remain reviewed supplements",
-    "Direct loaded-row simplification, lower threshold bootstrap and dense-core surplus are unreviewed exploration",
+    "Restricted core theorems, lower threshold bootstrap and earlier structure are reviewed supplements; no need to include all in main paper",
+    "Weighted-row frontier and low-deficit harmonic twin reduction are unreviewed exploration",
     "Soft structure reports pending integration; no new claim relies on them"
   ],
-  "latest_published_checkpoint": "20a93ada98053693cd651a30922916bbdba70d69",
-  "last_pages_deployment": "Checkpoint15 successfully deployed by run46142741220 at20a93ada98053693cd651a30922916bbdba70d69"
+  "latest_published_checkpoint": "49287af1a1b419a491351fb86908f1c8395f673b",
+  "last_pages_deployment": "Checkpoint16 successfully deployed by run46145518016 at49287af1a1b419a491351fb86908f1c8395f673b"
 }

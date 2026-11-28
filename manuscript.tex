@@ -20,7 +20,7 @@ The constants one and two are sharp uniformly, by a single edge; explicit
 families show that the power $3/2$ cannot be lowered. We also prove
 $R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}$.
 A paid-edge comparison further proves the sharp asymptotic coefficient
-$R\ge(3/2^{1/3})F^{2/3}-O(F^{8/15})$
+$R\ge(3/2^{1/3})F^{2/3}-O(F^{1/2})$
 with an absolute constant, via uniformly controlled finite adaptive iteration.
 The constant-one statement implies the stronger value suggested after
 Conjecture 9 in the inspected 2024 version of Akbari et al.
@@ -251,13 +251,13 @@ is inherited from the credited matched bipartite families; no new
 construction priority is asserted.
 \end{proof}
 
-\subsection{Quantitative debt and the uniform endpoint remainder}
+\subsection{Loaded-row payment and the square-root remainder}
 Put $K_*=3/2^{1/3}$. The preceding error can be improved without
 changing the sharp coefficient.
 \begin{theorem}\label{quantR}
 There is an absolute constant $C$ such that every finite simple graph satisfies
 \[
- R\ge K_*F^{2/3}-CF^{8/15}.
+ R\ge K_*F^{2/3}-CF^{1/2}.
 \]
 \end{theorem}
 \begin{proof}
@@ -280,7 +280,12 @@ by $1/2$ also leaves a nonnegative unused contribution
 Indeed the unused endpoint baseline minus the cross-inflation bound
 leaves this expression, less the matching exception $\epsilon_0$.
 It remains valid at $c_v=0$, where $q_v=d_v$; isolates are omitted.
-Thus $R\ge A_0U+\kappa\sqrt c+Z$.
+Let $R_B$ be the ordinary Randi\'c index of the auxiliary bipartite
+cross graph. Before replacing it by $\sqrt c$, the same paid comparison gives
+\[
+ R\ge A_0U+\kappa R_B+Z,\qquad R_B\ge\sqrt c.
+\]
+No matching is transferred to that auxiliary graph.
 
 Set
 \[
@@ -307,17 +312,22 @@ In particular, scalar minimization gives the finite certificate
 \end{equation}
 It does not require $c>0$.
 
-We need its quantitative debts. Put $g=U-f^2/T\ge0$ and
-$J=W-2T\ge0$. Since $2T\le Y-J$ and $J<Y$,
+We need its quantitative debts. Put $g=U-f^2/T\ge0$,
+$J=W-2T\ge0$, and retain the unloaded cross-volume defect
 \[
- U\ge g+\frac{2f^2}{Y-J}
-   \ge g+\frac{2f^2}{Y}+\frac{2f^2J}{Y^2}.
+ Q_0=c-\sum_{v\in N}\ell_vc_v\ge0.
+\]
+Since $W=S_0+\sum_v\ell_vc_v$, the exact identity is
+$2T=Y-(J+Q_0)>0$. Hence
+\[
+ U\ge g+\frac{2f^2}{Y-(J+Q_0)}
+   \ge g+\frac{2f^2}{Y}+\frac{2f^2(J+Q_0)}{Y^2}.
 \]
 Subtracting the same scalar minimum shows that the nonnegative slack
 \[
  E_0=R+2\kappa^2L_0-K_*A_0^{1/3}\kappa^{2/3}f^{2/3}
  \quad\hbox{satisfies}\quad
- E_0\ge A_0g+\frac{2A_0f^2J}{Y^2}.
+ E_0\ge A_0g+\frac{2A_0f^2(J+Q_0)}{Y^2}.
 \]
 Let $\mu=T/f$, $a_e=\sqrt{d_ud_v}$, and
 $b_e=(\sqrt{d_u}-\sqrt{d_v})^2$. Exact weighted identities give
@@ -336,107 +346,146 @@ This counts matching mass, not the number of exceptional edges.
 
 It suffices to consider $R\le K_*F^{2/3}$, since the complementary
 class already exceeds the desired leading expression. Using $K_*<3$
-and $m\le2R^2$ gives $m\le18F^{4/3}$. We give explicit, deliberately
-coarse constants to control a number of stages depending on $F$.
-Set $G_0=10^8$, $A=G_0^5$, and initially assume $F\ge A^{15}$.
-For a current cutoff choose
+and $m\le2R^2$ gives $m\le18F^{4/3}$. Fix $M_0=10^8$.
+For now suppose $F\ge1$ and a retained matching has $f\ge F/2$, with
 \[
- D=F^{1/3}s,\qquad B=F^{11/15}s^{-1/5},
- \qquad A\le s\le F^{2/15}.
+ D=F^{1/3}s,\qquad 1\le s\le F^{1/6},\qquad
+ B=M_0F^{2/3}.
 \]
-Then $D\le F^{7/15}<B$, $B\ge F^{2/3}$, and
+Degree counting gives $\delta\le36/M_0^2<1/2$; also
+$\eta\le M_0^{-1/2}F^{-1/12}<1/2$. Thus $D<B$,
+$A_0\ge1/2$ and $\kappa\ge1/\sqrt2$.
+
+A direct count of loaded cross incidences controls every hub. For $u\in H_0$
+write $a_u=d_N(u)$,
+$C_u=\sum_{v\in N(u)\cap N}\ell_v$ and $k_u=a_u-C_u\ge0$.
+Then $\sum_uk_u=Q_0$. A cross edge with positive load at $v$ has
+$c_v\le d_v\le D$, so, using $\ell_v\le1$,
 \[
- \eta\le F^{-3/25},\quad
- \delta\le36F^{-2/25},\quad
- L_0=F^{8/15}s^{2/5},\quad F^2/B^2=L_0.
+ R_B\ge\sum_u\frac{C_u}{\sqrt{a_uD}}.
 \]
-These imply $\eta,\delta<1/2$ in the stated range. Write
-$\ell=F-f$ for all original matching mass already lost. Since fractional
-powers with exponent in $(0,1)$ increase numbers in $[0,1]$,
+Every threshold hub has $a_u=d_u-d_{H_0}(u)>B-h+1\ge B/2$.
+Consequently, if $h>0$,
+\[
+ R_B\ge\frac1{\sqrt D}\sum_u
+       \left(\sqrt{a_u}-\frac{k_u}{\sqrt{a_u}}\right)
+ \ge h\sqrt{B/(2D)}-\frac{Q_0}{\sqrt{BD/2}}.
+\]
+The rearranged conclusion is also immediate if $h=0$:
+\begin{equation}\label{loadedrows}
+ h\le R_B\sqrt{2D/B}+2Q_0/B.
+\end{equation}
+Even rows with no loaded neighbors are counted: all their incidences
+are paid by $Q_0$. No rectangle or graph modification is needed.
+
+The debt bound and $Y\le3m\le54F^{4/3}$ give
+$Q_0\le11664F^{2/3}E_0$. The paid ledger gives
+$R_B\le R/\kappa\le3\sqrt2F^{2/3}$. Substituting in
+\eqref{loadedrows} yields
+\[
+ h\le6F^{1/2}\sqrt{s/M_0}+(23328/M_0)E_0.
+\]
+Let $\ell=F-f$ count all original matching mass already lost.
+The elementary fractional-power product estimate gives
 \[
  1-[(1-\eta)(1-\delta)]^{1/3}(f/F)^{2/3}
  \le\eta+\delta+\ell/F.
 \]
-Consequently the same slack in \eqref{surplusR} satisfies
-\begin{equation}\label{endpointslack}
- 0\le E_0\le3\ell F^{-1/3}+113F^{8/15}s^{2/5}.
+Hence the definition of $E_0$, with $R\le K_*F^{2/3}$, implies
+\[
+ E_0\le3\ell F^{-1/3}+3F^{2/3}(\eta+\delta)+2L_0.
+\]
+Since $3F^{2/3}\delta=3h/M_0$, the improved hub count gives
+\[
+ (1-69984/M_0^2)E_0\le3\ell F^{-1/3}
+ +\left(\frac3{\sqrt{M_0}}+2\sqrt{M_0}
+               +\frac{18}{M_0^{3/2}}\right)F^{1/2}\sqrt s.
+\]
+The left coefficient exceeds $1/2$ and the parenthesized coefficient
+is at most $5\sqrt{M_0}$. Thus the finite slack bound is
+\begin{equation}\label{halfslack}
+ 0\le E_0\le6\ell F^{-1/3}+10\sqrt{M_0}F^{1/2}\sqrt s.
 \end{equation}
-Indeed $F^{2/3}\eta\le L_0$ and
-$F^{2/3}\delta\le36L_0$, so the volume coefficient is
-$3+108+2=113$. In particular earlier matching losses are retained.
+There is also a direct bound on the actual deficit. Rearranging the
+slack definition retains its negative term:
+\[
+ K_*F^{2/3}-R\le3\ell F^{-1/3}
+                  +3F^{2/3}(\eta+\delta)+2L_0-E_0.
+\]
+After the same hub substitution its $E_0$ coefficient is
+$-(1-69984/M_0^2)<0$, so it may be dropped. Therefore
+\begin{equation}\label{halfdeficit}
+ K_*F^{2/3}-R\le3\ell F^{-1/3}
+                         +5\sqrt{M_0}F^{1/2}\sqrt s.
+\end{equation}
+An upper slack estimate alone would not justify this deficit bound.
 
-If $f\ge F/2$, then $T\le m$, $Y\le3m$, and $\eta<1/2$ give
+We now supply the matching and bound every original loss in a finite
+schedule. Fix $G_0=10^{12}$, $A=G_0^4$, and initially assume
+$F\ge F_0=A^{12}$. Whenever $f\ge F/2$, the finite bounds give
 \[
  T/f\le36F^{1/3},\qquad
  \frac{12Y^2}{(1-\eta)f^2}\le279936F^{2/3}.
 \]
-A next cutoff $M=F^{1/3}s_{\rm next}$ with $s_{\rm next}\ge288$
-therefore satisfies the hypothesis of \eqref{tailR}. By
-\eqref{endpointslack}, the additional removed mass is at most
+For a next cutoff $M=F^{1/3}s_{\rm next}$ with $s_{\rm next}\ge288$,
+\eqref{tailR} and \eqref{halfslack} bound the additional removed mass by
 \[
- \frac{839808\ell}{s_{\rm next}}
- +31632768F^{13/15}\frac{s^{2/5}}{s_{\rm next}}.
+ \frac{1679616\ell}{s_{\rm next}}
+ +2799360\sqrt{M_0}F^{5/6}\frac{\sqrt s}{s_{\rm next}}.
 \]
-Normalize the total loss as $L=\ell/F^{13/15}$. Adding the previous
-loss, and enlarging the two numerical coefficients to $G_0$, gives
-\begin{equation}\label{endpointrecurrence}
+Both numerical coefficients are below $G_0$. Normalize all loss as
+$L=\ell/F^{5/6}$ and add the loss already incurred. Then
+\begin{equation}\label{halfrecurrence}
  L_{\rm next}\le(1+G_0/s_{\rm next})L
-                      +G_0s^{2/5}/s_{\rm next}.
+                          +G_0\sqrt s/s_{\rm next}.
 \end{equation}
-
 Initialize by restricting one original optimum to
-$D_0=F^{7/15}=F^{1/3}s_0$, where $s_0=F^{2/15}\ge A^2$.
-Degree counting gives $\ell_0\le2m/D_0\le36F^{13/15}$,
-so $L_0^{\rm loss}\le36$. Repeatedly replace $s$ by $\sqrt s$
-while $s>A^2$. This terminates after finitely many steps, with final
-intermediate value $s_J\in(A,A^2]$ if any such steps occur.
-Append one final cutoff $s_{\rm next}=A$. If $s_0=A^2$, there are
-no intermediate steps. Every restriction uses original degrees and
-the same original optimal matching.
+$D_0=F^{1/2}=F^{1/3}s_0$, where $s_0=F^{1/6}\ge A^2$.
+Degree counting gives $\ell_0\le2m/D_0\le36F^{5/6}$.
+Repeatedly replace $s$ by $s^{2/3}$ while $s>A^{3/2}$,
+and append one final cutoff $A$. There are finitely many steps,
+since the successive logarithms are multiplied by $2/3$.
+The last intermediate value lies in $(A,A^{3/2}]$; every cutoff
+decreases and stays within the permitted range $[1,F^{1/6}]$.
+Every restriction uses the same original optimum and original degrees.
 
-In reverse order the intermediate endpoints are $s_J^{2^r}$.
-Since $2^r\ge r+1$, geometric sums give
+In reverse order the intermediate endpoints have exponents $(3/2)^r$.
+The inequality $(3/2)^r\ge1+r/2$ and the exact identity
+$\sqrt s/s_{\rm next}=s_{\rm next}^{-1/4}$ give
 \[
- \sum_{\rm intermediate}s_{\rm next}^{-1}\le\frac1{A-1},
- \qquad
- \sum_{\rm intermediate}\frac{s^{2/5}}{s_{\rm next}}
- =\sum_{\rm intermediate}s_{\rm next}^{-1/5}
- \le\frac1{G_0-1}.
+ \sum_{\rm intermediate}s_{\rm next}^{-1}
+       \le\frac1{A-\sqrt A},\qquad
+ \sum_{\rm intermediate}\frac{\sqrt s}{s_{\rm next}}
+       \le\frac1{G_0-\sqrt{G_0}}.
 \]
-The appended final step contributes $1/A$ and at most $1/G_0$
-to these two sums. Thus the whole finite schedule, and each prefix,
-satisfies
+The appended step contributes $1/A$ and at most $1/G_0$.
+Thus the whole finite schedule, and every prefix, obey
 \[
  \sum s_{\rm next}^{-1}<3/A,\qquad
- G_0\sum s^{2/5}/s_{\rm next}<3.
+ G_0\sum\sqrt s/s_{\rm next}<3.
 \]
-The multiplicative amplification in \eqref{endpointrecurrence} is
-at most $\exp(3G_0/A)=\exp(3/G_0^4)<3$. Unrolling the recurrence
-therefore gives, for every valid prefix, $L<3(36+3)=117$,
-uniformly in its length and in $F$.
+The amplification in \eqref{halfrecurrence} is below
+$\exp(3G_0/A)=\exp(3/G_0^3)<3$. Unrolling any valid prefix gives
+$L<3(36+3)=117$, uniformly in its length.
 
-This is a valid bootstrap for $f\ge F/2$. The initialization has that
-property. Assuming it before one step permits the recurrence, and
-the prefix bound then proves
-$\ell_{\rm next}<117F^{13/15}<F/2$, because
-$F^{2/15}\ge A^2>234$. Induction justifies every step. Also every
-next cutoff multiplier is at least $A>288$, and the uniform bounds
-on $\eta,\delta$ hold throughout. Thus none of the tail or positivity
-conditions are assumed without verification.
+This validates the hypothesis $f\ge F/2$ by induction. It holds at
+initialization. Assuming it before one step permits the recurrence;
+the prefix bound then gives $\ell_{\rm next}<117F^{5/6}<F/2$,
+because $F^{1/6}\ge A^2>234$. Every next multiplier is at least
+$A>288$, so the tail threshold holds too. No future retained mass
+is assumed to validate an earlier step.
 
-At the final cutoff $D=AF^{1/3}$, the same coefficient-loss estimate
-used in \eqref{endpointslack}, together with \eqref{surplusR}, gives
+At the final $s=A$, \eqref{halfdeficit} gives
 \[
- R\ge K_*F^{2/3}
-       -[351+113A^{2/5}]F^{8/15},\qquad F\ge A^{15}.
+ R\ge K_*F^{2/3}-[351+5\sqrt{M_0A}]F^{1/2},\qquad F\ge F_0.
 \]
-Here $351=3\cdot117$. The stage count may grow with $F$, but both
-forcing and amplification were bounded uniformly; no limit of
-uncontrolled stage-dependent constants was taken. Enlarging the
-coefficient by $3A^2$ covers $0<F<A^{15}$ using $R\ge0$ and
-$K_*<3$. The case $F=0$ is immediate. All constants are absolute;
-the huge sufficient threshold $A^{15}=10^{600}$ is symbolic and
-not intended as a practical estimate.
+The constant is absolute. For $0<F<F_0=A^{12}$,
+$K_*F^{2/3}/F^{1/2}<3A^2$, so adding $3A^2$ to that coefficient
+covers the bounded range using $R\ge0$. The case $F=0$ is immediate.
+The sufficient threshold $F_0=10^{576}$ is deliberately coarse;
+no practical parameter claim is intended. Both forcing and
+amplification were bounded uniformly over a finite schedule, rather
+than taking a limit in stage-dependent implicit constants.
 \end{proof}
 
 The sharp family in Theorem~\ref{sharpR} has
