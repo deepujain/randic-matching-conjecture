@@ -1,5 +1,5 @@
 {
-  "round": "overnight checkpoint10",
+  "round": "overnight checkpoint11",
   "status": "active_overnight_campaign",
   "publication_priority": "unconfirmed",
   "independent_agent_review": "passed",
@@ -27,9 +27,9 @@
   "active_agents": 3,
   "owned_numerical_processes": 0,
   "next_open_questions": [
-    "Optimal unrestricted Randi\u0107 asymptotic coefficient via adaptive trimming or direct weights",
-    "Optimal harmonic absolute additive error",
-    "Publication priority of universal lower bounds"
+    "Universal finite harmonic31/8 below explicit threshold",
+    "Historical priority of sharp Randi\u0107/harmonic theorems",
+    "Sharper effective remainders and extremal structure"
   ],
   "novelty_audit": {
     "decision": "superseded_for_research_effort_by_user_reopening_and_substantive_strengthening",
@@ -53,7 +53,7 @@
     "additive_constant": "185/6 conservative, not optimal",
     "reviewed_supplement": "H >= sqrt(8F)-185/6",
     "additive_constant_interval": "31/8 <= optimal C <= 185/6",
-    "paper_status": "Current nine-page manuscript/PDF contain sharp asymptotic31/8 proof, preliminary13/2 proof, finite185/6 proof and sharpness construction",
+    "paper_status": "Ten-page PDF includes sharp Randi\u0107 coefficient and harmonic asymptotic31/8; eventual finite/compression are separate reviewed supplements",
     "restricted_family": "Exact31/8 for matching core even a>=b+1, arbitrary hubs and independent satellites",
     "conditional_degree_class": "Exact31/8 if b>=3 selected vertices have degree>=4b^2 and complement internal maximum degree<=b^2; arbitrary internal edges and cross neighborhoods",
     "universal_asymptotic_deficit": "Sharp31/8 for limsup(sqrt(8F)-H) and limsup(2sqrt(r)-H)",
@@ -61,5 +61,5 @@
     "eventual_finite": "H>sqrt(8F)-31/8 for F>=16*10000^4",
     "bounded_mass_compression": "Same F, no larger H, at most B(2F) vertices; impractical finite reduction"
   },
-  "randic_asymptotic": "R>=sqrt(3)*2^(1/3) F^(2/3)-O(F^(5/9)); sharpness open"
+  "randic_asymptotic": "Sharp R>=3/2^(1/3) F^(2/3)-O(F^(3/5)); attained by known family, two independent audits"
 }

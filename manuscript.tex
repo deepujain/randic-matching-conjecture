@@ -19,6 +19,8 @@ adjacency rank $r$ satisfy $\nu\le R^{3/2}$ and $r\le2R^{3/2}$.
 The constants one and two are sharp uniformly, by a single edge; explicit
 families show that the power $3/2$ cannot be lowered. We also prove
 $R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}$.
+A paid-edge comparison further proves the sharp asymptotic coefficient
+$R\ge(3/2^{1/3})F^{2/3}-O(F^{3/5})$.
 The constant-one statement implies the stronger value suggested after
 Conjecture 9 in the inspected 2024 version of Akbari et al.
 For the ordinary harmonic index $H$, a degree-prefix argument gives
@@ -147,7 +149,107 @@ $m>0$ yields
 \]
 For $m=F$ the same statement follows from $R=F\ge1$.
 Thus the asymptotic leading coefficient is at least $3/2$ for general
-fractional matching number. Its optimal value is not determined here.
+fractional matching number. The next argument determines its optimal value.
+
+\subsection{The sharp unrestricted asymptotic coefficient}
+\begin{theorem}\label{sharpR}
+Uniformly over finite simple graphs,
+\[
+ R\ge\frac{3}{2^{1/3}}F^{2/3}-O(F^{3/5}).
+\]
+The leading coefficient $3/2^{1/3}$ is best possible.
+\end{theorem}
+\begin{proof}
+We first prove a paid cross-edge comparison, keeping original degrees.
+Fix $B>0$, let $H_0=\{u:d_u>B\}$, $N=V\setminus H_0$,
+$h=|H_0|$ and $c=e(H_0,N)$. Let $z$ be any feasible fractional
+matching supported inside $N$, of positive mass $f$, with loads
+$\ell_v$ and $T=\sum z_{uv}\sqrt{d_ud_v}$. Split the original
+$N$-internal index into used and unused contributions $U,V_0$, and
+write $X$ for the cross contribution. Thus $U\ge f^2/T$.
+For $v\in N$, put $c_v=d_{H_0}(v)$ and $q_v=d_N(v)$.
+Replacing only the cross denominator $\sqrt{d_v}$ by $\sqrt{c_v}$
+increases the cross sum at $v$ by at most
+\[
+ \Gamma_v\le\frac{c_v}{\sqrt B}
+ \left(\frac1{\sqrt{c_v}}-\frac1{\sqrt{d_v}}\right)
+ =\frac{q_v\sqrt{c_v}}{\sqrt{Bd_v}(\sqrt{d_v}+\sqrt{c_v})}
+ \le\frac{q_v}{2\sqrt{Bd_v}}.
+\]
+For $c_v=0$ the actual increase is zero. Isolates are omitted from
+reciprocal sums. Every internal neighbor has original degree at most
+$B$, so counting unused contributions at both endpoints gives
+\[
+ V_0\ge\frac12\sum_{v\in N:d_v>0}
+       \frac{q_v-\ell_v}{\sqrt{Bd_v}},\qquad
+ \sum_v\Gamma_v\le V_0+\frac f{\sqrt B}.
+\]
+Here $q_v-\ell_v\ge0$ and $\sum\ell_v=2f$. The used contribution
+$U$ is preserved separately. In the bipartite cross graph, a hub's
+degree is $a_u=d_u-d_{H_0}(u)$. If $\delta=h/B<1$, then
+$a_u/d_u\ge1-\delta$. Its index is at least $\sqrt c$:
+its spectral radius is at most $\sqrt c$, and the classical
+index bound is $R_{\rm cross}\ge c/\rho_{\rm cross}$.
+The zero-edge case is immediate. Therefore the paid comparison is
+\begin{equation}\label{paidR}
+ R\ge\frac{f^2}{T}+\sqrt{1-\delta}\sqrt c-\frac f{\sqrt B}.
+\end{equation}
+No matching mass is transferred to this auxiliary bipartite graph.
+
+Fix $1\le D<B$ and retain from an optimal matching only weights
+with both endpoints in $L=\{v:d_v\le D\}$. Then
+$f\ge F-2m/D$. AM--GM and the load constraints give
+$T\le\frac12\sum_{v\in L}d_v$.
+Let $t$ count $N$-internal edges touching $L$, once each.
+Their original index contributions are at least $1/\sqrt{DB}$, so
+\[
+ t\le R\sqrt{DB},\qquad
+ T\le c/2+\tau,\qquad \tau=R\sqrt{DB}.
+\]
+Indeed $\sum_Ld_v=e(L,H_0)+e(L,N\setminus L)+2e(L)\le c+2t$.
+
+Restrict for now to $R\le CF^{2/3}$, where $C\ge1$ is fixed.
+The original inequalities $F^2\le Rm$ and $m\le2R^2$ apply.
+Choose $D=F^{2/5}$, $B=F^{4/5}$. They imply
+\begin{align*}
+ f&\ge F-4C^2F^{14/15},& \tau&\le CF^{19/15},\\
+ \delta&\le4C^2F^{-4/15},& f/\sqrt B&\le F^{3/5}.
+\end{align*}
+Assume $F^{1/15}\ge8C^2$. Then $f\ge F/2>0$,
+$\tau\le F^{4/3}/(8C)$ and
+$T\ge f^2/R\ge F^{4/3}/(4C)$. Thus
+\[
+ c\ge F^{4/3}/(4C)>0,\qquad
+ T\le\frac c2(1+\xi),\qquad \xi=8C^2F^{-1/15}.
+\]
+The same threshold ensures $\delta\le1/(1024C^6)<1$.
+Applying \eqref{paidR} and minimizing over $c>0$ now gives
+\[
+ R+F^{3/5}\ge
+ \frac{2f^2}{(1+\xi)c}+\sqrt{1-\delta}\sqrt c
+ \ge\frac3{2^{1/3}}
+       \left(\frac{1-\delta}{1+\xi}\right)^{1/3}f^{2/3}.
+\]
+All factors stay in compact positive intervals under the stated
+threshold. Their relative errors are $O_C(F^{-1/15})$, hence
+$R\ge(3/2^{1/3})F^{2/3}-O_C(F^{3/5})$.
+Fix $C=3$: graphs outside the bounded-ratio class already exceed
+this leading coefficient, making the implicit constant absolute.
+Bounded remaining $F$ can be absorbed by enlarging that constant.
+
+For sharpness, take positive even $t$, start with $K_{t^3,t}$ and
+add a perfect matching within its large part. Match the small-part
+vertices to the endpoints of $t/2$ large-part pairs and retain the
+other pairs. This gives
+\[
+ F=(t^3+t)/2,\qquad
+ R=\frac{t^3}{2(t+1)}+\frac{t\sqrt{t^3}}{\sqrt{t+1}}
+   =(3/2+o(1))t^2.
+\]
+Consequently $R/F^{2/3}\to3/2^{1/3}$. The construction operation
+is inherited from the credited matched bipartite families; no new
+construction priority is asserted.
+\end{proof}
 
 \section{Why the power cannot be lowered}
 For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.
@@ -170,8 +272,9 @@ For odd $t\ge3$, take $a=t^3-1$, $b=t-1$. Then
 \]
 Consequently $r/R^p\to\infty$ for each $0\le p<3/2$.
 The graphs are connected and nonsingular. The power $3/2$ is therefore
-necessary even in this restricted class; this does not establish an
-optimal asymptotic multiplier.
+necessary even in this restricted class. Since $r=2F$ here and
+$R/F^{2/3}\to3/2^{1/3}$, Theorem~\ref{sharpR} also identifies the
+sharp asymptotic rank multiplier $2^{3/2}/3^{3/2}$ in $r/R^{3/2}$.
 
 \section{The harmonic index}
 Write $H=\sum_{uv\in E}2/(d_u+d_v)$, using original graph degrees.
