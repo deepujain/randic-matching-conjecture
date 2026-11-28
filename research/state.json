@@ -24,7 +24,7 @@
     "1140",
     "7778"
   ],
-  "active_agents": 2,
+  "active_agents": 3,
   "owned_numerical_processes": 0,
   "next_open_questions": [
     "Optimal unrestricted Randi\u0107 asymptotic coefficient via adaptive trimming or direct weights",
@@ -50,6 +50,9 @@
     "asymptotic": "H >= sqrt(8F)-285",
     "rank_asymptotic": "H >= 2sqrt(rank(A))-285",
     "leading_coefficients": "optimal; publication priority unconfirmed",
-    "additive_constant": "285 conservative, not optimal"
+    "additive_constant": "285 conservative, not optimal",
+    "reviewed_supplement": "H >= sqrt(8F)-185/6",
+    "additive_constant_interval": "31/8 <= optimal C <= 185/6",
+    "paper_status": "Current PDF retains valid285 proof pending consolidated update"
   }
 }

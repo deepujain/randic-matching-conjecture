@@ -42,6 +42,8 @@ The second [checkpoint](research/OVERNIGHT-CHECKPOINT-2.md) proved the general h
 
 The [earlier audit](research/NOVELTY-AUDIT-DECISION.md) remains relevant to inherited constructions and rank ingredients. The stronger proof supersedes its decision against further mathematical work, but does not establish originality or authorize submission. Overnight follow-ups are scheduled until 08:00 America/Los_Angeles on 28 November; scheduled opportunities and actual running workers are distinct.
 
+The [finite-error supplement](research/overnight-harmonic-finite-envelope.md) now improves the conservative harmonic error to **185/6**, with [independent review](research/overnight-harmonic-finite-envelope-review.md). It also proves that the optimal additive error is at least **31/8**. An exact [68-vertex certificate](data/harmonic-witness-verification.json) disproves error 3. The current PDF retains its valid 285 proof pending a consolidated update; the stronger supplement and its checks are captured in [checkpoint 4](research/OVERNIGHT-CHECKPOINT-4.md).
+
 ## Agent-assisted research workflow
 
 The initial research round used one lead and three parallel delegates, followed by targeted follow-up checks. The reopened overnight round reused three bounded roles: a constant-one proof reviewer, a harmonic-index researcher who independently challenged the split proof, and an extremal/literature researcher who independently derived the same positivity certificate. The [overnight plan](research/OVERNIGHT-PLAN.md) records their actual assignments and report ownership. Each delegate owned separate report files; the lead integrated the accepted findings and published the repository.
@@ -83,6 +85,7 @@ Python 3, standard library only:
 python3 verify.py
 python3 verify_extensions.py
 python3 verify_constant_one.py --max-n 6
+python3 verify_harmonic_witness.py
 python3 research/exploration-check.py
 ```
 

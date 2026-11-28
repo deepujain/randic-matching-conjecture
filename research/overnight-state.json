@@ -54,24 +54,50 @@
       "owner": "fresh_referee",
       "seconds": 30,
       "purpose": "optional deterministic finite-envelope diagnostic",
+      "status": "conservative_charge",
+      "actual_seconds": null,
+      "conservative_charge_seconds": 1
+    },
+    {
+      "owner": "fresh_referee",
+      "seconds": 30,
+      "purpose": "optional deterministic extremal-family diagnostic",
       "status": "reserved"
+    },
+    {
+      "owner": "lead",
+      "seconds": 20,
+      "purpose": "exact edge-list and perfect-matching certificate for68vertex harmonic obstruction",
+      "status": "conservative_charge",
+      "actual_seconds": null,
+      "conservative_charge_seconds": 1,
+      "internal_seconds": 0.000730083993403241
+    },
+    {
+      "owner": "classical_equivalents",
+      "seconds": 1,
+      "purpose": "independent read-only savedJSON harmonic certificate check",
+      "status": "conservative_charge",
+      "actual_seconds": null,
+      "conservative_charge_seconds": 1,
+      "internal_seconds": 0.0011927079758606851
     }
   ],
   "max_numerical_processes": 2,
   "roles": {
     "classical_equivalents": {
-      "assignment": "checkpoint3 exact-artifact audit completed; awaiting next finite-envelope artifact",
-      "report": "research/overnight-checkpoint-3-review.md",
-      "state_at_dispatch": "completed"
+      "assignment": "independent adaptive peeling theorem audit",
+      "report": "research/overnight-adaptive-trimming-review.md",
+      "state_at_dispatch": "running"
     },
     "fresh_referee": {
-      "assignment": "harmonic finite-envelope and additive-constant exploration",
-      "report": "research/overnight-harmonic-finite-envelope.md",
+      "assignment": "sharp finite harmonic obstruction family and rank exploration",
+      "report": "research/overnight-harmonic-extremal-family.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "adaptive Randi\u0107 trimming after fixed-selection obstruction",
-      "report": "research/overnight-adaptive-trimming.md",
+      "assignment": "bounded-additive harmonic theorem primary-source comparisons",
+      "report": "research/overnight-harmonic-additive-literature.md",
       "state_at_dispatch": "running"
     }
   },
@@ -84,24 +110,28 @@
     "H >= 2sqrt(rank(A))-O(rank(A)^(1/4)); leading coefficient optimal",
     "Sharp structural Randi\u0107 asymptotic coefficient under explicit small-hub cross-edge hypotheses",
     "H >= sqrt(8F)-285 and H >= 2sqrt(rank(A))-285 for every graph",
-    "Extremal mass localization and induced structural reduction, without original-index transfer"
+    "Extremal mass localization and induced structural reduction, without original-index transfer",
+    "Reviewed supplement H >= sqrt(8F)-185/6; paper conservative285 pending consolidation",
+    "Universal optimal harmonic additive constant is between31/8 and185/6",
+    "Adaptive peeling preserves almost all mass and structural regime with arbitrarily slowly diverging index loss only"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
     "Harmonic index admits universal positive coefficient at exponent2/3: published-family obstruction",
     "Generic O(hub count) Randi\u0107 deletion loss, even with retained peripheral degrees exact",
-    "Gamma <= R_rest+o(F^(2/3)) for the actual fixed-threshold selected reduction: explicit negligible-mass gadget obstruction"
+    "Gamma <= R_rest+o(F^(2/3)) for the actual fixed-threshold selected reduction: explicit negligible-mass gadget obstruction",
+    "Universal harmonic additive error3: exact68vertex counterexample and family deficit limit31/8"
   ],
   "publication_priority": "unconfirmed",
   "submission_authorized": false,
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
-  "numerical_unmetered_conservative_charge_seconds": 60,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-3.md",
+  "numerical_unmetered_conservative_charge_seconds": 63,
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-4.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T07:36:12.671945+00:00",
+  "updated_at_utc": "2026-11-28T08:04:26.013312+00:00",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -113,13 +143,17 @@
     "research/overnight-randic-deletion-review.md",
     "research/overnight-selected-budget-review.md",
     "research/overnight-harmonic-remainder-review.md",
-    "research/overnight-checkpoint-3-review.md"
+    "research/overnight-checkpoint-3-review.md",
+    "research/overnight-harmonic-finite-envelope-review.md",
+    "research/overnight-adaptive-trimming-review.md",
+    "research/overnight-harmonic-witness-review.md"
   ],
   "pending_integration": [
-    "Finite harmonic constant improvements/obstructions require independent review",
-    "Adaptive Randi\u0107 trimming remains exploratory",
-    "Priority of universal lower bounds remains unconfirmed"
+    "Consolidate reviewed finite-error supplement into manuscript later in campaign",
+    "Richer harmonic-family theorem pending written source and independent audit",
+    "Adaptive Randi\u0107 coefficient-one transfer remains unproved",
+    "Primary-source priority comparisons ongoing"
   ],
-  "latest_published_checkpoint": "4e07ef30e75e68a5d59dab3b890358d7d9bdfee9",
-  "last_pages_deployment": "success at4e07ef30e75e68a5d59dab3b890358d7d9bdfee9"
+  "latest_published_checkpoint": "2a58711c89b54443c212f29bbf76e83ff5f67d94",
+  "last_pages_deployment": "success at2a58711c89b54443c212f29bbf76e83ff5f67d94"
 }
