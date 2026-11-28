@@ -104,18 +104,18 @@
   "max_numerical_processes": 2,
   "roles": {
     "classical_equivalents": {
-      "assignment": "25min symbolic adaptive admission of excluded vertices; no numerics",
-      "report": "research/overnight-adaptive-admission.md",
+      "assignment": "25min symbolic global budgeted batch-admission or variational partition exploration; no numerics",
+      "report": "research/overnight-batch-partition.md",
       "state_at_dispatch": "running"
     },
     "fresh_referee": {
-      "assignment": "25min symbolic universal harmonic route beyond matching-core family; no numerics",
-      "report": "research/overnight-harmonic-universal-route.md",
+      "assignment": "25min symbolic harmonic degree dichotomy beyond conditional theorem; no numerics",
+      "report": "research/overnight-harmonic-degree-dichotomy.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "independent audit of fixed-hub admission barrier when stable",
-      "report": "research/overnight-adaptive-admission-review.md",
+      "assignment": "15min source comparison of newly reviewed weighted harmonic criterion; no repeated queries",
+      "report": "research/overnight-weighted-harmonic-source-comparison.md",
       "state_at_dispatch": "running"
     }
   },
@@ -129,13 +129,15 @@
     "Sharp structural Randi\u0107 asymptotic coefficient under explicit small-hub cross-edge hypotheses",
     "H >= sqrt(8F)-285 and H >= 2sqrt(rank(A))-285 for every graph",
     "Extremal mass localization and induced structural reduction, without original-index transfer",
-    "Reviewed supplement H >= sqrt(8F)-185/6; paper conservative285 pending consolidation",
+    "H >= sqrt(8F)-185/6 now integrated in manuscript/PDF at checkpoint6",
     "Universal optimal harmonic additive constant is between31/8 and185/6",
     "Adaptive peeling preserves almost all mass and structural regime with arbitrarily slowly diverging index loss only",
     "H > sqrt(8F)-31/8 with exact best31/8 in matching-core hub family, even a>=b^2+1; fullrank sharpness sequence",
     "Exact31/8 harmonic family theorem extended to positive even a>=b+1; auxiliary satellite-removal comparison for a>=b/2",
     "Weighted discarded-edge ledger and tolerant terminal index comparison valid; first-wave matching retention only, no full cascade theorem",
-    "Reviewed layered construction refutes full retention for repeated tolerant-peeling rule even at candidate sharp R scale; broader transfer remains open"
+    "Reviewed layered construction refutes full retention for repeated tolerant-peeling rule even at candidate sharp R scale; broader transfer remains open",
+    "Maximal pointwise near-original-hub admission can inflate induced R by unbounded factor; global batch admission remains open",
+    "Sharp conditional H > sqrt(8F)-31/8 for b>=3 hubs of original minimum degree>=4b^2 and complement internal maximum degree<=b^2; no universal partition theorem"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -143,18 +145,19 @@
     "Generic O(hub count) Randi\u0107 deletion loss, even with retained peripheral degrees exact",
     "Gamma <= R_rest+o(F^(2/3)) for the actual fixed-threshold selected reduction: explicit negligible-mass gadget obstruction",
     "Universal harmonic additive error3: exact68vertex counterexample and family deficit limit31/8",
-    "Repeated tolerant exceptional-neighbor peeling universally retains (1-o(1))F under the accepted scale hypotheses"
+    "Repeated tolerant exceptional-neighbor peeling universally retains (1-o(1))F under the accepted scale hypotheses",
+    "Admitting every vertex individually almost dominated by the fixed original hubs guarantees coefficient-one index transfer"
   ],
   "publication_priority": "unconfirmed",
   "submission_authorized": false,
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 108,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-6.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-7.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T08:32:05.132162+00:00",
+  "updated_at_utc": "2026-11-28T09:00:51.170599+00:00",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -174,12 +177,14 @@
     "research/overnight-local-payment-peeling-review.md",
     "research/overnight-harmonic-family-extension-review.md",
     "research/overnight-payment-cascade-review.md",
-    "research/overnight-manuscript-consolidation-review.md"
+    "research/overnight-manuscript-consolidation-review.md",
+    "research/overnight-adaptive-admission-review.md",
+    "research/overnight-harmonic-universal-route-review.md"
   ],
   "pending_integration": [
-    "Adaptive role-admission exploration and universal harmonic branch still open",
-    "Primary-source priority unresolved; avoid repeated exhausted queries"
+    "Global batch partition and harmonic degree dichotomy exploratory branches active",
+    "New weighted-criterion source comparison active; primary-source priority unresolved"
   ],
-  "latest_published_checkpoint": "b2e1eaed790bb66bb30ddd112af0f1a1a6ec9693",
-  "last_pages_deployment": "success at6b269f2b63c8f5e5c99cc47ffadefc9ed3fe1f3a"
+  "latest_published_checkpoint": "95a48ab09716a2fde61d2a9f920ee641ba9587cf",
+  "last_pages_deployment": "success at95a48ab09716a2fde61d2a9f920ee641ba9587cf"
 }

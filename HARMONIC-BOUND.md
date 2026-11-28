@@ -190,6 +190,12 @@ The universal optimal additive constant is consequently between **31/8 and 185/6
 
 The [68-vertex certificate](data/harmonic-witness-verification.json) separately disproves error 3 using an exact edge list and matching, checked by two independent exact procedures. The [source supplement](research/overnight-harmonic-finite-envelope.md) and its [review](research/overnight-harmonic-finite-envelope-review.md) preserve the improved finite proof; the earlier 285 proof remains in its historical report.
 
+## 8. A broader conditional degree criterion
+
+The [weighted matching route](research/overnight-harmonic-universal-route.md), with an [independent audit](research/overnight-harmonic-universal-route-review.md), proves the sharp bound H>sqrt(8F)−31/8 when there is a set A of b≥3 vertices, every original degree in A is at least 4b², and the maximum internal degree of G−A is at most b². Core edges and neighborhoods into A may be arbitrary. The proof retains both used and unused fractions of core-edge contributions; unused weight pays for surplus internal edges.
+
+The private-leaf sequence satisfies this criterion, so 31/8 is exactly best possible within this degree-defined class. No proof that every potential extremal graph admits such a set is supplied. The all-graph bound and optimal-constant interval above remain unchanged.
+
 ## Evidence and open limits
 
 - [Degree-prefix derivation](research/overnight-harmonic-next.md) and [independent review](research/overnight-harmonic-review.md).

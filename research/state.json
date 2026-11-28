@@ -1,5 +1,5 @@
 {
-  "round": "overnight checkpoint6",
+  "round": "overnight checkpoint7",
   "status": "active_overnight_campaign",
   "publication_priority": "unconfirmed",
   "independent_agent_review": "passed",
@@ -54,6 +54,7 @@
     "reviewed_supplement": "H >= sqrt(8F)-185/6",
     "additive_constant_interval": "31/8 <= optimal C <= 185/6",
     "paper_status": "Current manuscript and PDF contain185/6 proof and31/8 lower obstruction",
-    "restricted_family": "Exact31/8 for matching core even a>=b+1, arbitrary hubs and independent satellites"
+    "restricted_family": "Exact31/8 for matching core even a>=b+1, arbitrary hubs and independent satellites",
+    "conditional_degree_class": "Exact31/8 if b>=3 selected vertices have degree>=4b^2 and complement internal maximum degree<=b^2; arbitrary internal edges and cross neighborhoods"
   }
 }
