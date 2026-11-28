@@ -4,165 +4,209 @@
 \usepackage[hidelinks]{hyperref}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
 \DeclareMathOperator{\rank}{rank}
-\DeclareMathOperator{\tr}{tr}
-\title{Weighted-edge bounds for adjacency rank\\and the Randi\'c index}
+\title{A constant-one Randi\'c bound\\for fractional matchings}
 \author{}
-\date{Research checkpoint, 27 November 2026}
+\date{Research checkpoint, 28 November 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-For a finite simple graph with ordinary Randi\'c index $R$, adjacency rank $r$,
-and matching number $\nu$, a weighted-edge argument gives
-$\nu\le\sqrt2 R^{3/2}$ and $r\le2\sqrt2 R^{3/2}$. An explicit family with nonsingular
-adjacency and a perfect matching shows that the exponent $3/2$ in the rank
-bound cannot be decreased. Exact witnesses also refute three distinct linear
-rank--Randi\'c inequalities in an inspected registry snapshot. The constructions
-build on classical operations and published generalized windmills. Novelty and
-publication priority of the deductions here have not been established.
+For a finite simple graph with ordinary Randi\'c index $R$ and fractional
+matching number $F$, we give a complementary-weight argument proving
+$R\ge F^{2/3}$. Consequently the ordinary matching number $\nu$ and real
+adjacency rank $r$ satisfy $\nu\le R^{3/2}$ and $r\le2R^{3/2}$.
+The constants one and two are sharp uniformly, by a single edge; explicit
+families show that the power $3/2$ cannot be lowered. We also prove
+$R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}$.
+The constant-one statement implies the stronger value suggested after
+Conjecture 9 in the inspected 2024 version of Akbari et al.
+Classical ingredients and constructions are credited. Publication priority
+remains unconfirmed; this is a research draft, not a refereed paper.
 \end{abstract}
 
-\section{A universal upper bound}
-Graphs are finite, simple and undirected. Write $A$ for the ordinary adjacency
-matrix, $r=\rank_{\mathbb R}A$, $m=|E|$, $\nu$ for maximum matching size, and
-$R=\sum_{uv\in E}(d_ud_v)^{-1/2}$, counting each unordered edge once.
-This is the ordinary Randi\'c index, not Randi\'c energy. Isolated vertices do
-not affect these quantities.
-
-\begin{lemma}Every such graph satisfies $m\le2R^2$.\end{lemma}
-\begin{proof}
-Assume $m>0$, since otherwise the claim is immediate. Let $\rho$ be the
-adjacency spectral radius, $x_v=\sqrt{d_v}$, and
-$S=\sum_{uv\in E}\sqrt{d_ud_v}$. Rayleigh's inequality gives
-$S\le m\rho$, since $x^Tx=2m$ and $x^TAx=2S$.
-Cauchy--Schwarz gives $m^2\le RS\le Rm\rho$, so $m\le R\rho$.
-Finally $\rho^2\le\tr(A^2)=2m$ implies $m\le2R^2$.
-\end{proof}
-
-\begin{lemma}
-If nonnegative edge weights $z_e$ have incident sum at most one at every
-vertex, and $F=\sum_e z_e$, then $F^2\le Rm$.
-\end{lemma}
-\begin{proof}
-Put $w_{uv}=(d_ud_v)^{-1/2}$. Weighted Cauchy--Schwarz gives
-$F^2\le(\sum z_ew_e)(\sum z_e/w_e)$.
-The first factor is at most $R$ since $z_e\le1$. By AM--GM, the second is
-at most $\frac12\sum_vd_v\sum_{e\ni v}z_e\le m$.
-\end{proof}
-
-\begin{theorem}\label{upper}
-Every finite simple graph satisfies
-$\nu^2\le Rm$ and $r^2\le4Rm$. Consequently
+\section{Statement and classical inputs}
+Graphs are finite, simple and undirected. Write $m=|E|$, $d_v$ for degrees,
+$A$ for ordinary adjacency, $r=\rank_{\mathbb R}A$, and
 \[
- \nu\le\sqrt2 R^{3/2},\qquad r\le2\sqrt2 R^{3/2}.
+ R=\sum_{uv\in E}\frac1{\sqrt{d_ud_v}}.
 \]
-For bipartite graphs these constants improve to one and two, respectively.
-\end{theorem}
-\begin{proof}
-The indicator of a maximum matching is a feasible edge weighting of mass
-$\nu$, proving its bound. For rank, symmetry ensures a nonsingular
-principal minor of order $r$: the nonzero coefficient of $x^{n-r}$ in
-$\det(xI-A)$ is, up to sign, the sum of these principal minors and the
-product of the $r$ nonzero eigenvalues.
-Some permutation term in such a minor is nonzero. The diagonal of $A$ is
-zero, so its cycles all have length at least two. Give each undirected
-edge half its directed traversal multiplicity: one on a transposition,
-and one-half on each edge of a longer cycle. The incident weight is one
-at each covered vertex and zero elsewhere, and the total mass is $r/2$.
-The preceding lemma gives $r^2/4\le Rm$.
-Now use $m\le2R^2$. For a bipartite graph, the adjacency spectrum is
-symmetric about zero, so $\rho^2\le m$. Together with $m\le R\rho$
-this gives $m\le R^2$ and the stated improvements. The edgeless case is
-immediate. The bipartite matching coefficient one is best possible by $K_2$.
-\end{proof}
+Each unordered edge is counted once. This is the ordinary Randi\'c index,
+not Randi\'c energy. A fractional matching assigns $z_e\ge0$ with
+$\sum_{e\ni v}z_e\le1$ at every vertex. Let $F$ be its maximum total mass,
+and $\nu$ the maximum ordinary matching size. Thus $\nu\le F$.
 
-\section{An obstruction to every smaller power}
+\begin{theorem}\label{main}
+Every such graph satisfies $R\ge F^{2/3}$. Consequently
+\[
+ \nu\le R^{3/2},\qquad r\le2R^{3/2}.
+\]
+The coefficients one and two are best possible uniformly over all graphs.
+\end{theorem}
+
+Remove isolated vertices; they change none of the parameters. The empty
+case is immediate. Otherwise the remaining order $n$ satisfies $n\ge2$,
+$m\ge1$, and $1\le F\le n/2$. We use the classical Bollob\'as--Erd\H{o}s
+bound $R\ge\sqrt{n-1}$ for graphs without isolated vertices; see
+\cite[Theorem 4.1(1)]{fms}. This input is not new.
+The survey uses a connected-graph convention; the extension follows by
+additivity. If the $k$ nontrivial components have orders $n_i\ge2$, then
+$R\ge\sum_i\sqrt{n_i-1}$, whose square is at least
+$\sum_i(n_i-1)+2\binom{k}{2}\ge n-1$.
+Let $\rho$ be adjacency spectral radius and
+$S=\sum_{uv\in E}\sqrt{d_ud_v}$. With $x_v=\sqrt{d_v}$,
+Rayleigh's inequality and Cauchy--Schwarz give
+\[
+ S\le m\rho,\qquad m^2\le RS,\qquad \rho^2\le2m.
+\]
+Hence $S\le m\sqrt{2m}$ and $R\ge\sqrt{m/2}$.
+The spectral premise $R\ge m/\rho$ is also classical
+\cite[Theorem 4.11]{fms}.
+
+\section{Complementary fractional weights}
+Choose an optimal fractional matching $z$ and put
+$T=\sum_{uv\in E}z_{uv}\sqrt{d_ud_v}$. Feasibility and AM--GM yield
+\[
+ 0<T\le\frac12\sum_vd_v\sum_{e\ni v}z_e\le m.
+\]
+If $m=F$, all $z_e=1$, so the edges are pairwise disjoint and
+$R=m=F\ge F^{2/3}$. Otherwise $m>F$, and weighted Cauchy applied separately
+to $z$ and $1-z$ gives
+\begin{equation}\label{split}
+ R\ge \frac{F^2}{T}+\frac{(m-F)^2}{S-T}.
+\end{equation}
+Both denominators are positive: $m>F$ ensures some complementary weight.
+If $m>2F^2$, the spectral bound already gives
+$R\ge\sqrt{m/2}>F\ge F^{2/3}$.
+
+It remains to consider $F<m\le2F^2$. Replace $S$ in \eqref{split} by
+$C=m\sqrt{2m}$. The function
+$g(T)=F^2/T+(m-F)^2/(C-T)$ decreases until
+$T=FC/m=F\sqrt{2m}\ge m$. Therefore $T\le m$ implies
+\begin{equation}\label{B}
+ R\ge B(F,m):=\frac{F^2}{m}+
+ \frac{(m-F)^2}{m(\sqrt{2m}-1)}.
+\end{equation}
+This constrained minimization is used only in the stated regime.
+
+For $1\le F\le3$, the classical order bound gives
+$R\ge\sqrt{n-1}\ge\sqrt{2F-1}\ge F^{2/3}$.
+Indeed $2F-1-F^{4/3}$ is concave on $[1,3]$, with endpoint values
+zero and $5-3^{4/3}>0$; the latter follows from $81<125$.
+
+For $F\ge3$, put $t=F^{1/3}$, $x=\sqrt{2m}$,
+$u=x/t^2$, and $c=4/t-2/t^2$. Direct algebra gives
+\[
+ B(F,m)-F^{2/3}
+ =\frac{F^2}{2x(x-1)}\bigl(u^3-2u^2-cu+4\bigr).
+\]
+Since $t\ge\sqrt[3]3>10/7$ and $4/t-2/t^2$ decreases for $t\ge1$,
+we have $c\le91/50<11/6$. Finally, for every $u\ge0$,
+\[
+ u^3-2u^2-\frac{11}6u+4
+ =u\left(u-\frac53\right)^2+
+   \frac43\left(u-\frac{83}{48}\right)^2+\frac{23}{1728}>0.
+\]
+Thus \eqref{B} proves $R>F^{2/3}$ in this last regime.
+This completes the fractional-matching inequality.
+
+For rank, the published bridge $r\le2F$ of Chen and Guo~\cite{cg}
+can be proved self-containedly. Symmetry gives a nonsingular principal
+minor of order $r$: the characteristic-polynomial coefficient of degree
+$n-r$ is a nonzero product of nonzero eigenvalues and the signed sum of
+these principal minors. A nonzero determinant term is a permutation with
+no fixed points, since adjacency has zero diagonal. Give weight one to
+each two-cycle edge and weight one-half to edges of longer cycles.
+This fractional matching has mass $r/2$. Therefore
+$r\le2F\le2R^{3/2}$, proving Theorem~\ref{main}.
+A single edge has $R=F=\nu=1$ and $r=2$, proving uniform sharpness.
+
+\section{An asymptotic refinement}
+The preceding argument also gives $F^2\le Rm$, directly by applying
+Cauchy to $z$ and bounding its two factors by $R$ and $m$.
+For $m>F$, weaken \eqref{split} independently using $T\le m$ and
+$S-T\le m\sqrt{2m}$. Then
+\[
+ R\ge\frac{F^2}{m}+\frac{(m-F)^2}{m\sqrt{2m}}
+ \ge\frac{F^2}{m}+\sqrt{\frac m2}-\frac{\sqrt2 F}{\sqrt m}.
+\]
+Since $F/\sqrt m\le\sqrt R$, minimizing the first two terms over
+$m>0$ yields
+\[
+ R+\sqrt{2R}\ge\frac32F^{2/3},\qquad
+ R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}.
+\]
+For $m=F$ the same statement follows from $R=F\ge1$.
+Thus the asymptotic leading coefficient is at least $3/2$ for general
+fractional matching number. Its optimal value is not determined here.
+
+\section{Why the power cannot be lowered}
 For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.
-This construction pattern is prior art: Favaron, Mah\'eo and Sacl\'e~\cite[p.~14]{fms}
-use it with part sizes $3q,2q$. We give a nonsingularity certificate and a
-different parameter sequence here, without claiming a new graph operation.
-Let $P,Q$ be the matching permutations and $J$ the all-ones $a$-by-$b$ matrix.
-Writing $d=ab-1$, direct multiplication verifies
+This pattern is prior art: Favaron, Mah\'eo and Sacl\'e~\cite[p.~14]{fms}
+use it with sizes $3q,2q$. Let $P,Q$ be the matching permutations and
+$J$ the all-ones $a$-by-$b$ matrix. With $d=ab-1$,
 \[
  \begin{pmatrix}P&J\\J^T&Q\end{pmatrix}
  \begin{pmatrix}dP-bJ_a&J\\J^T&dQ-aJ_b\end{pmatrix}=dI.
 \]
-Thus $r=a+b$, and the two internal matchings give a perfect matching of the
-whole graph. Its ordinary index is
+Thus $r=a+b=2\nu=2F$, while
 \[
  R=\frac{a}{2(b+1)}+\frac{b}{2(a+1)}+
        \frac{ab}{\sqrt{(a+1)(b+1)}}.
 \]
-For odd integers $t\ge3$, take $a=t^3-1$, $b=t-1$. Then
+For odd $t\ge3$, take $a=t^3-1$, $b=t-1$. Then
 \[
  r=t^3+t-2,\qquad
  R=\frac32t^2-t-\frac{3}{2t}+\frac{3}{2t^2}-\frac{1}{2t^3}.
 \]
-Consequently $r/R^p\sim(2/3)^p t^{3-2p}\to\infty$ for every
-$0\le p<3/2$. These graphs are connected and nonsingular, so combined with
-Theorem~\ref{upper} this determines the optimal power exponent $3/2$.
-The best multiplicative constant is not determined.
+Consequently $r/R^p\to\infty$ for each $0\le p<3/2$.
+The graphs are connected and nonsingular. The power $3/2$ is therefore
+necessary even in this restricted class; this does not establish an
+optimal asymptotic multiplier.
 
-\section{Finite witnesses and literature scope}
-The registry associated with Cazenave's report~\cite{caz} records
-$r\le3R$ (1128, 6055), $r\le(2+\sqrt2)R$ (6072), and $r\le4R$
-(881, 1140, 7778) as open in the inspected snapshot. Equivalent syntax is
-not counted as distinct mathematics.
-
-The published generalized windmill~\cite[Proposition 7]{akb} is $K_{a,b}$
-with $a$ even and a matching in that part. Its matrix has Schur complement
-$-aJ_b$, hence rank $a+1$, and
-$R=a/[2(b+1)]+ab/\sqrt{a(b+1)}$.
-For $(a,b)=(144,3)$ this yields 147 vertices, rank 145 and $R=36$,
-refuting all three linear inequalities. Its construction and index formula
-are prior art; the rank and registry application are deductions here.
-For a nonsingular rational witness, the both-parts-matched graph at
-$(a,b)=(168,8)$ has 176 vertices, $R=22216/507$, and
-$r-4R=368/507>0$. No minimum-order claim is made.
-
+\section{Literature scope and reproducibility}
 Conjecture 9 of the inspected 2024 version of Akbari et al.~\cite{akb}
-asks whether $R\ge c\nu^{2/3}$ for an absolute $c>0$.
-Theorem~\ref{upper} implies this with $c=2^{-1/3}$. It also proves their suggested $c=1$ for bipartite
-graphs; the general case of $c=1$ is not established here. Later resolution history and publication
-priority remain unconfirmed. Bollob\'as and Erd\H{o}s~\cite[Theorem 5]{be}
-give the stronger inequality $m\le2R^2-R$. Combining it with the mixed
-bounds in Theorem~\ref{upper} yields the finite refinements
-\[
- \nu^2\le2R^3-R^2,\qquad r^2\le8R^3-4R^2.
-\]
-The direct proof above keeps the sufficient pure-power deduction self-contained.
+asks for $R\ge c\nu^{2/3}$ with an absolute $c>0$, and the following
+paragraph suggests $c=1$. Theorem~\ref{main} implies that stronger value,
+indeed for fractional matching number. This is a mathematical implication
+of the proof, not a claim of first resolution: later publication history
+and priority remain unconfirmed. The general $c=1$ was not proved in our
+earlier checkpoint; the complementary-weight step is the change.
 
-The rank bridge $r\le2\nu^*$, where $\nu^*$ is the fractional matching
-number, was established by Chen and Guo~\cite{cg}; our principal-minor
-argument supplies a self-contained proof of that ingredient.
-The spectral edge premise $R\ge m/\rho$ and the triangle-free bound
-$R\ge\sqrt m$ are also classical; see~\cite[Theorems 4.11 and 4.2]{fms}.
-The unresolved priority question concerns the weighted inequality and its
-general matching consequence, not these ingredients or constructions.
+The generalized windmill in \cite[Proposition 7]{akb} already gives
+finite witnesses refuting three distinct linear rank--Randi\'c inequalities
+across six syntactic rows of the registry associated with~\cite{caz}.
+For example, $K_{144,3}$ with a matching in its even class has rank 145
+and $R=36$, so $r>4R$. This construction and its index formula are prior
+art; the rank and registry applications are deductions here.
 
-Exact certificates, code, source records and independent agent reviews are at
+Proofs, certificates, source records and agent reports are available at
 \url{https://github.com/deepujain/graph-conjecture-lab}.
-Two Python commands check graph identities and exact integer inverse or
-determinant certificates, plus modular elimination:
+The new finite diagnostic uses rational elimination, exact matching in
+the bipartite double cover, and integer-square-root intervals for $R$.
+It also expands the sum-of-squares identity using exact fractions.
+All 33,868 labeled graphs through order six passed; this finite check is
+not the proof of the universal theorem.
 \begin{quote}
 \texttt{python3 verify.py}\\
-\texttt{python3 verify\_extensions.py}
+\texttt{python3 verify\_extensions.py}\\
+\texttt{python3 verify\_constant\_one.py --max-n 6}
 \end{quote}
-The retained agent reviews are not human referee reports or proof-assistant proofs.
+Independent agent audits are correlated checks, not external human
+refereeing. No proof-assistant verification, submission or novelty
+certification is claimed.
 
 \begin{thebibliography}{9}
 \bibitem{akb} S. Akbari, S. Ghasemi Nezhad, R. Ghazizadeh, J. Haslegrave,
 and E. Tohidi, \emph{Lower bounds for the Randi\'c index in terms of
 matching number}, \href{https://arxiv.org/abs/2402.12884v2}{arXiv:2402.12884v2}, 2024.
-\bibitem{be} B. Bollob\'as and P. Erd\H{o}s, \emph{Graphs of extremal
-weights}, Ars Combinatoria 50 (1998), 225--233.
-\bibitem{caz} T. Cazenave, \emph{Lemmas and Conjectures in Spectral Graph
-Theory}, \href{https://arxiv.org/abs/2611.03879v1}{arXiv:2611.03879v1}, 2026.
 \bibitem{cg} Q.-Q. Chen and J.-M. Guo, \emph{The nullity of a graph with
 fractional matching number}, Discrete Mathematics 345(8) (2022), 112919,
 \href{https://doi.org/10.1016/j.disc.2022.112919}{doi:10.1016/j.disc.2022.112919}.
 \bibitem{fms} O. Favaron, M. Mah\'eo and J.-F. Sacl\'e,
 \emph{The Randi\'c index and other Graffiti parameters of graphs},
 MATCH Communications in Mathematical and in Computer Chemistry 47 (2003), 7--23.
+\bibitem{caz} T. Cazenave, \emph{Lemmas and Conjectures in Spectral Graph
+Theory}, \href{https://arxiv.org/abs/2611.03879v1}{arXiv:2611.03879v1}, 2026.
 \end{thebibliography}
 \end{document}

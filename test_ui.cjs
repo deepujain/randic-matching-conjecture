@@ -13,6 +13,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     if (await page.locator('#bound').textContent() !== '144') throw Error('Initial bound');
     if (await page.locator('circle').count() !== 147) throw Error('Witness drawing size');
     if (await page.locator('line').count() !== 504) throw Error('Witness edge count');
+    if (!(await page.locator('.formula').textContent()).includes('≤ 2 ·')) throw Error('Constant-one theorem banner');
     if (await page.locator('h1').count() !== 1) throw Error('Duplicate heading');
     if (!(await page.locator('footer').textContent()).includes('Weighted edge certificates')) throw Error('Final proof description');
     await page.locator('body').screenshot({ path: path.join(__dirname, 'data/visual-checkpoint.png') });

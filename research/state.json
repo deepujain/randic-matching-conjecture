@@ -1,13 +1,14 @@
 {
-  "round": "2",
-  "status": "completed_mathematical_round",
+  "round": "3",
+  "status": "active_overnight_campaign",
   "publication_priority": "unconfirmed",
   "independent_agent_review": "passed",
   "formal_proof_assistant": "not_provided",
   "human_referee": "not_provided",
   "universal_bounds": {
-    "matching": "nu <= sqrt(2) R^(3/2)",
-    "adjacency_rank": "rank(A) <= 2 sqrt(2) R^(3/2)"
+    "fractional_matching": "nu_f <= R^(3/2)",
+    "matching": "nu <= R^(3/2)",
+    "adjacency_rank": "rank(A) <= 2 R^(3/2)"
   },
   "bipartite_bounds": {
     "matching": "nu <= R^(3/2)",
@@ -23,15 +24,15 @@
     "1140",
     "7778"
   ],
-  "active_agents": 0,
+  "active_agents": 3,
   "owned_numerical_processes": 0,
   "next_open_questions": [
-    "Optimal general coefficient for rank at exponent 3/2",
-    "General matching constant c=1",
-    "Publication history and novelty of the integrated deductions"
+    "Optimal general asymptotic coefficient",
+    "Sharp constants under structural hypotheses",
+    "Publication priority of constant-one fractional matching proof"
   ],
   "novelty_audit": {
-    "decision": "no_go_novelty_promotion_or_broad_search",
+    "decision": "superseded_for_research_effort_by_user_reopening_and_substantive_strengthening",
     "retain": "candidate_short_note",
     "central_duplicate": "not_located_in_accessible_sources",
     "known_rank_bridge": "Chen-Guo 2022",
@@ -42,5 +43,6 @@
       "No exhaustive bibliographic coverage or external human review"
     ],
     "report": "research/NOVELTY-AUDIT-DECISION.md"
-  }
+  },
+  "overnight_state": "research/overnight-state.json"
 }

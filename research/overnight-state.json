@@ -1,0 +1,91 @@
+{
+  "status": "active",
+  "started_at_utc": "2026-11-28T06:26:03Z",
+  "search_deadline_utc": "2026-11-28T16:00:00Z",
+  "final_integration_from_utc": "2026-11-28T15:30:00Z",
+  "automation_id": "graph-research-overnight-lead",
+  "automation_status": "ACTIVE",
+  "numerical_budget_seconds": 3600,
+  "numerical_actual_seconds": 2.879625167023714,
+  "numerical_reservations": [
+    {
+      "owner": "novelty_referee",
+      "seconds": 30,
+      "purpose": "optional extremal parameter diagnostic",
+      "status": "settled",
+      "actual_seconds": 0.002620125
+    },
+    {
+      "owner": "lead",
+      "seconds": 5,
+      "purpose": "one-dimensional conjecture diagnostic",
+      "status": "settled",
+      "actual_seconds": 0.0007409579993691295
+    },
+    {
+      "owner": "lead",
+      "seconds": 120,
+      "purpose": "all labeled graphs through order six exact diagnostics and SOS identity",
+      "status": "settled",
+      "actual_seconds": 2.846425709
+    },
+    {
+      "owner": "classical_equivalents",
+      "seconds": 3,
+      "purpose": "independent diagnostic run through order five",
+      "status": "settled",
+      "actual_seconds": 0.029839
+    },
+    {
+      "owner": "forward_citations",
+      "seconds": 60,
+      "purpose": "three deterministic harmonic finite checks, unmetered duration conservatively charged",
+      "status": "conservative_charge",
+      "actual_seconds": null
+    }
+  ],
+  "max_numerical_processes": 2,
+  "roles": {
+    "classical_equivalents": {
+      "assignment": "independent audit of general harmonic degree-prefix theorem",
+      "report": "research/overnight-harmonic-review.md",
+      "state_at_dispatch": "running"
+    },
+    "fresh_referee": {
+      "assignment": "fresh-context audit of constant-one manuscript",
+      "report": "research/overnight-fresh-referee.md",
+      "state_at_dispatch": "running"
+    },
+    "novelty_referee": {
+      "assignment": "harmonic-index primary literature comparison",
+      "report": "research/overnight-harmonic-literature.md",
+      "state_at_dispatch": "running"
+    }
+  },
+  "accepted_new_claims": [
+    "R >= nu_f^(2/3) for all finite simple graphs",
+    "nu <= R^(3/2), rank(A) <= 2 R^(3/2); uniform coefficients sharp",
+    "R >= 1 + (3/2) nu_f^(2/3) - sqrt(1+3 nu_f^(2/3))"
+  ],
+  "rejected_claims": [
+    "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
+    "Harmonic index admits universal positive coefficient at exponent2/3: published-family obstruction"
+  ],
+  "publication_priority": "unconfirmed",
+  "submission_authorized": false,
+  "human_expert_contact_authorized": false,
+  "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
+  "numerical_unmetered_conservative_charge_seconds": 60,
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-1.md",
+  "owned_numerical_processes_at_checkpoint": 0,
+  "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
+  "control_graph_trace": "retained privately by the lead",
+  "updated_at_utc": "2026-11-28T06:49:22Z",
+  "completed_branch_reviews": [
+    "research/overnight-structural-review.md"
+  ],
+  "pending_integration": [
+    "Sharp structural asymptotic constant; independently reviewed, targeted literature audit pending",
+    "General harmonic square-root theorem; independent audit and literature check pending"
+  ]
+}

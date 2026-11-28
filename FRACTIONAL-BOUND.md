@@ -1,4 +1,6 @@
-# Rank, weighted edge certificates, and the optimal power
+# Historical mixed-edge proof and the optimal power
+
+The stronger [constant-one proof](CONSTANT-ONE.md) supersedes the constants and open-status statements below. They are retained as the earlier checkpoint; the general constant one is now proved in that subsequent argument.
 
 This improves the constants in the earlier [degree-threshold proof](UPPER-BOUND.md). For every finite simple graph, with m edges, ordinary Randić index R, adjacency rank r and matching number ν,
 

@@ -1,20 +1,20 @@
-# Adjacency rank and the Randić index
+# The Randić index and fractional matchings
 
 Every finite simple graph satisfies
 
 \[
-\operatorname{rank}(A)\le2\sqrt2\,R^{3/2},\qquad \nu(G)\le\sqrt2\,R^{3/2}.
+R\ge\nu_f(G)^{2/3},\qquad \nu(G)\le R^{3/2},\qquad \operatorname{rank}(A)\le2R^{3/2}.
 \]
 
-Here R is the ordinary Randić index, A the ordinary adjacency matrix, and ν the maximum matching size. Explicit connected graphs with nonsingular adjacency and perfect matchings show that the power **3/2 cannot be lowered**. The general rank constant 2√2 is not claimed optimal. For bipartite graphs, the constants improve to 2 and 1 respectively.
+Here R is the ordinary Randić index, A the ordinary adjacency matrix, and ν the maximum matching size. Explicit connected graphs with nonsingular adjacency and perfect matchings show that the power **3/2 cannot be lowered**. Here ν_f is the fractional matching number. The uniform constants one and two are sharp for all graphs, attained by a single edge. Optimal asymptotic multipliers remain open here.
 
-**[Visual explanation](https://deepujain.github.io/graph-conjecture-lab/)** · [Self-contained proof](FRACTIONAL-BOUND.md) · [Extremal families](STRONGER-RESULT.md) · [Paper PDF](output/pdf/manuscript.pdf) · [Manuscript source](manuscript.tex)
+**[Visual explanation](https://deepujain.github.io/graph-conjecture-lab/)** · [Constant-one proof](CONSTANT-ONE.md) · [Extremal families](STRONGER-RESULT.md) · [Paper PDF](output/pdf/manuscript.pdf) · [Manuscript source](manuscript.tex)
 
 ![Graph counterexample and research summary.](data/visual-checkpoint.png)
 
 ## What the proof does
 
-A weighted-edge certificate of total mass F satisfies F²≤Rm. A matching supplies F=ν; a nonsingular principal minor supplies F=rank(A)/2. Combining this with the classical estimate m≤2R² proves the bounds. A matched construction has rank of order t³ and R of order t², proving the exponent is optimal. Its bipartite double cover preserves that obstruction. The earlier [degree-threshold proof](UPPER-BOUND.md) is retained as an independent, weaker route.
+Split the Randić edge sum into an optimal fractional matching and its complementary weights. Separate Cauchy bounds and a constrained minimization give a scalar inequality; an exact sum-of-squares identity proves the large-matching case, while the classical vertex-count bound handles small matchings. The known rank-to-fractional-matching bridge gives the rank result. A family with rank of order t³ and R of order t² proves optimality of the exponent. Earlier [mixed-edge](FRACTIONAL-BOUND.md) and [degree-threshold](UPPER-BOUND.md) proofs are retained as weaker historical routes.
 
 ## Problem and solution in plain words
 
@@ -22,27 +22,27 @@ Think of a graph as dots joined by links. The Randić index R adds a score for e
 
 Some proposed answers said rank is at most a fixed multiple of R. An exact 147-dot example has rank 145 and R=36, so even the proposed bound rank≤4R fails: 145 is greater than 144. Families of examples make rank/R grow without bound.
 
-The proofs here establish the correct power scale: rank is always at most 2√2 times R√R, and some families require growth of that order. Thus the exponent 3/2 is best possible. This does not determine the best general multiplicative constant or establish that this result is new to the literature.
+The proofs here establish the correct power scale: rank is always at most 2 times R√R, and some families require growth of that order. Thus the exponent 3/2 is best possible. The uniform multiplier two is also best possible, attained by a single edge. The optimal asymptotic multiplier for large rank and the result's novelty remain separate questions.
 
-The key proof idea is to distribute limited weight over links, with each dot allowed at most one unit in total. A determinant argument turns rank into such a distribution. Two elementary inequalities then connect its total weight to R and the number of links. This gives a bound for every graph, rather than evidence from examples alone.
+The key proof idea is to distribute limited weight over links, with each dot allowed at most one unit in total. The new step accounts for both this distribution and the links left over. Keeping both contributions avoids the slack in the earlier argument. A determinant argument connects rank to such a distribution. The result is an analytical bound for every graph.
 
 ## Manuscript status
 
-[Weighted-edge bounds for adjacency rank and the Randić index](output/pdf/manuscript.pdf) is a three-page research draft with proofs, constructions, finite witnesses, and references. The [LaTeX source](manuscript.tex) and [main proof](FRACTIONAL-BOUND.md) are also readable directly on GitHub.
+[A constant-one Randić bound for fractional matchings](output/pdf/manuscript.pdf) is a four-page research draft with proofs, constructions, finite witnesses, and references. The [LaTeX source](manuscript.tex) and [main proof](CONSTANT-ONE.md) are also readable directly on GitHub.
 
 **It is not yet submission-ready.** Publication priority remains unconfirmed, and the draft has not received external human review or proof-assistant verification. The result should be described as a proved deduction in this checkpoint with unresolved novelty, not a verified first-ever solution.
 
-**Targeted audit decision: no-go for novelty promotion or a larger experiment campaign; retain as a candidate short note.** The [completed audit](research/NOVELTY-AUDIT-DECISION.md) found specific prior art for the rank-to-fractional-matching step (2022) and the both-parts-matched construction (2003), now credited in the manuscript. No duplicate of the central weighted matching inequality was located, but one recent citing paper was inaccessible in full text and broader coverage remains incomplete. This is neither certified originality nor grounds to label the entire result a rediscovery.
+**Overnight checkpoint:** the user reopened the direction, and a substantive strengthening now proves the general constant-one inequality, including fractional matchings. Three delegate roles checked the proof; exact finite diagnostics checked all 33,868 labeled graphs through order six. The [overnight plan](research/OVERNIGHT-PLAN.md) and reports preserve the derivation, rejected shortcuts, and checks. The paper also contains the stronger asymptotic estimate R≥1+(3/2)ν_f^(2/3)−√(1+3ν_f^(2/3)).
 
-The [skeptical assessment](research/REFEREE-VERDICT.md) recommends retaining the mathematics while holding submission. A fresh proof audit found no error; the main publication blocker is whether the matching bound is already known. The agent workflow and number of registry rows are not mathematical novelty. The review also identified finite improvements from the already cited edge bound: ν²≤2R³−R² and rank(A)²≤8R³−4R², now included in the manuscript. No further broad experiment campaign is justified by this review alone.
+The [earlier audit](research/NOVELTY-AUDIT-DECISION.md) remains relevant to inherited constructions and rank ingredients. The stronger proof supersedes its decision against further mathematical work, but does not establish originality or authorize submission. Overnight follow-ups are scheduled until 08:00 America/Los_Angeles on 28 November; scheduled opportunities and actual running workers are distinct.
 
 ## Agent-assisted research workflow
 
-The research round used one lead and three parallel delegates, followed by targeted follow-up checks. Each delegate owned separate report files; the lead integrated the accepted findings and published the repository.
+The initial research round used one lead and three parallel delegates, followed by targeted follow-up checks. The reopened overnight round reused three bounded roles: a constant-one proof reviewer, a harmonic-index researcher who independently challenged the split proof, and an extremal/literature researcher who independently derived the same positivity certificate. The [overnight plan](research/OVERNIGHT-PLAN.md) records their actual assignments and report ownership. Each delegate owned separate report files; the lead integrated the accepted findings and published the repository.
 
 | Role | Actual contribution | Evidence |
 | --- | --- | --- |
-| Research lead | Selected targets, developed the stronger weighted-edge proof and full-rank family, integrated certificates, manuscript, and visualization | [Main proof](FRACTIONAL-BOUND.md), [families](STRONGER-RESULT.md) |
+| Research lead | Selected targets, developed the complementary-weight constant-one proof, integrated certificates, manuscript, and visualization | [Main proof](CONSTANT-ONE.md), [families](STRONGER-RESULT.md) |
 | Literature researcher | Located published windmill and corona constructions; checked definitions, the classical edge bound, and the matching conjecture's wording | [Prior-art report](research/literature-independent.md) |
 | Mathematical reviewer | Independently inspected registry records and graph data, derived rank certificates, and challenged the general and bipartite proofs | [Review report](research/review-independent.md) |
 | Exploration mathematician / certificate engineer | Investigated a separate bipartite-corona construction, checked a deterministic parameter range, and audited the stronger proof | [Exploration report](research/exploration-independent.md) |
@@ -67,7 +67,7 @@ A nonsingular 176-vertex witness has rank176, R=22216/507 and rank−4R=368/507>
 
 The proofs and saved certificates passed independent agent review. No proof-assistant verification or human referee acceptance is claimed. The generalized windmill was published in 2024; the initial clique-corona index formula was published in 2022. The sources are credited, and our rank deductions are distinguished from those authors' statements.
 
-The upper-bound argument implies the constant-existence statement of Conjecture 9 in [Akbari et al., arXiv:2402.12884v2](https://arxiv.org/abs/2402.12884v2) with c=2^(−1/3). It also proves the stronger suggested c=1 for bipartite graphs, where that coefficient is best possible; the general c=1 remains unproved here. A bounded search did not establish whether this short deduction appeared subsequently, so **publication priority and novelty remain unconfirmed**. This is a reproducible research checkpoint, not a paper submission or an award claim.
+The complementary-weight proof implies the stronger suggested c=1 after Conjecture 9 in [Akbari et al., arXiv:2402.12884v2](https://arxiv.org/abs/2402.12884v2), for all graphs and even with fractional matching number. The earlier checkpoint proved only c=2^(−1/3) generally and c=1 on bipartite graphs. A bounded search did not establish whether this short deduction appeared subsequently, so **publication priority and novelty remain unconfirmed**. This is a reproducible research checkpoint, not a paper submission or an award claim.
 
 ## Reproduce
 
@@ -76,14 +76,20 @@ Python 3, standard library only:
 ```sh
 python3 verify.py
 python3 verify_extensions.py
+python3 verify_constant_one.py --max-n 6
 python3 research/exploration-check.py
 ```
 
-The verifiers check explicit edge lists, connectivity, every degree-weight contribution, and integer inverse or determinant certificates, plus finite-field elimination. Exact values and SHA-256 hashes are saved under data/. The two main verifiers reject optimized Python, which would disable assertions. They regenerate fixed witnesses; they are not arbitrary-certificate ingestion services. The universal inequality is proved analytically; finite verification is for the explicit examples.
+The fixed-witness verifiers check explicit edge lists, connectivity, every degree-weight contribution, and integer inverse or determinant certificates, plus finite-field elimination. The new constant-one diagnostic instead enumerates small labeled graphs with rational rank, exact double-cover matching, and rational lower intervals for radicals. Exact values and SHA-256 hashes are saved under data/. The two main verifiers reject optimized Python, which would disable assertions. They regenerate fixed witnesses; they are not arbitrary-certificate ingestion services. The universal inequality is proved analytically; finite verification is for the explicit examples.
 
-Optional visual checks require Playwright and Chrome: `node test_ui.cjs`. The explanation itself has no external dependencies. The manuscript compiled successfully in the built-in LaTeX editor. The PDF was exported with Tectonic and all three rendered pages were visually inspected. With Tectonic available, reproduce it with `tectonic --outdir output/pdf manuscript.tex`.
+Optional visual checks require Playwright and Chrome: `node test_ui.cjs`. The explanation itself has no external dependencies. The manuscript compiled successfully in the built-in LaTeX editor. The PDF was exported with Tectonic and all four rendered pages were visually inspected. With Tectonic available, reproduce it with `tectonic --outdir output/pdf manuscript.tex`.
 
 ## Evidence
+
+- [Constant-one proof audit](research/overnight-constant-one.md) and [independent split review](research/overnight-split-review.md)
+- [Fresh-context proof audit](research/overnight-fresh-referee.md)
+- [Exact diagnostic review](research/overnight-verifier-review.md) and [enumeration receipt](data/constant-one-verification.json)
+- [Stronger-result literature audit](research/overnight-constant-one-literature.md)
 
 - [Independent mathematical review](research/review-independent.md)
 - [Independent prior-art audit](research/literature-independent.md)
@@ -92,4 +98,4 @@ Optional visual checks require Playwright and Chrome: `node test_ui.cjs`. The ex
 - [Finite certificates](data/extensions-verification.json)
 - [Initial proof checkpoint](PROOF.md) and [research round](research/round-2.md)
 
-The source CSV has 305,755 rows. This was a structural screen of selected statements, not an exhaustive assessment. Equivalent expressions are counted once. No stochastic search, paid compute, recurring numerical pool, external contact, or submission was used.
+The source CSV has 305,755 rows. This was a structural screen of selected statements, not an exhaustive assessment. Equivalent expressions are counted once. No stochastic search, paid compute, recurring numerical pool, external contact, or submission was used. The reopened overnight campaign uses bounded scheduled proof work, with explicit process and numerical-budget limits.
