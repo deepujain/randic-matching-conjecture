@@ -7,11 +7,11 @@ Let G be a finite simple undirected graph, with original degrees d(v), harmonic 
 maximum fractional matching mass F, and real adjacency rank r. The ordinary harmonic index here is different from the Randić index R. This note establishes
 
     F <= ceil(H)[ceil(H)+1]/2,
-    H >= 2sqrt(2) sqrt(F) - O(F^(1/4)).
+    H >= 2sqrt(2) sqrt(F) - 285.
 
-The second statement means that one absolute error constant works for every graph. Its leading coefficient 2sqrt(2) is optimal as F tends to infinity. Consequently
+The second statement has an explicit absolute error, valid for every graph. The constant 285 is conservative and is not claimed optimal. Its leading coefficient 2sqrt(2) is optimal as F tends to infinity. Consequently
 
-    H >= 2sqrt(r) - O(r^(1/4)),
+    H >= 2sqrt(r) - 285,
 
 with optimal leading coefficient two. These are asymptotic statements, not finite bounds without an error term. A single edge has H=F=1 and r=2.
 
@@ -50,44 +50,51 @@ Put k=ceil(2H). If k>=n, there are at most 3H vertices in total. Otherwise (1) a
 
 Thus in every case at most 3H vertices have degree greater than 3H.
 
-## 3. Retain matching mass on low-degree vertices
+## 3. Retain matching mass and use effective hub weights
 
-Assume H>=36 and F>3H. Use three classes, retaining original degrees throughout:
+Let A={d>3H}, B=V\A, and k=|A|<=3H. Zero fractional matching weights on edges touching A. The retained mass P satisfies P>=F-3H and its support lies within B. The graph and all degrees are unchanged.
 
-    B: d<=3H,       M: 3H<d<=H^(3/2),       A: d>H^(3/2).
+Let y be the full original harmonic contribution of edges within B. Their harmonic weights are at least 1/(3H), so e(B)<=3H y. For P>0, define
 
-Write h=|A|. The last two classes together have at most 3H vertices. Zero the fractional matching weights on edges touching them. The retained mass P satisfies P>=F-3H>0, and its support lies within B. The graph itself is unchanged.
+    w = sum_(u in A) min{1,d(u)/(2P)}.
 
-Let H_B be the harmonic contribution of all edges within B. Their harmonic weights are at least 1/(3H), giving e(B)<=3H H_B<=3H^2. If ell_v is the retained load at v, then ell_v<=1 and sum_B ell_v=2P. Hence
+If ell_v is the retained load at v, then ell_v<=1 and sum_B ell_v=2P. The reciprocal factor for weighted Cauchy obeys
 
-    T_B := (1/2) sum_B ell_v d(v)
-         <= hP + 3H^2 + (3/2)H^(5/2) = hP+K.         (3)
+    T=(1/2)sum_B ell_v d(v) <= e(B)+Pw.
 
-The three contributions in (3) come from neighbors in A, B, and M respectively: a B vertex has at most h neighbors in A; B edges contribute at most e(B); and M has at most 3H vertices, each of degree at most H^(3/2).
+The neighbors within B contribute at most e(B). Each u in A contributes at most half of min{d(u),2P}, since its adjacent retained loads total at most both its degree and the total load. Weighted Cauchy therefore gives
 
-Weighted Cauchy on the retained matching gives P^2<=H_B T_B. Thus
+    P^2 <= y[e(B)+Pw],
+    wy >= P-3H y^2/P.                                 (3)
 
-    h H_B >= P-H_B K/P
-           >= F-3H-HK/(F-3H).                        (4)
+## 4. Pay for every effective hub
 
-## 4. Heavy vertices cost almost two each
+A vertex of A with degree d has at most 3H neighbors outside B, so its cross-edge harmonic contribution is at least
 
-A vertex u in A has at most 3H neighbors outside B. Its harmonic contribution on edges to B is at least
+    c(d)=2(d-3H)/(d+3H).
 
-    2[d(u)-3H]/[d(u)+3H] >= 2-12/sqrt(H) = a_H >= 0.
+If 2P>=3H, then for d>=3H,
 
-These edges are disjoint from those contributing to H_B, and each cross edge is counted once. Therefore H>=a_H h+H_B and H^2>=4a_H h H_B. Combining with (4) yields the explicit finite inequality
+    c(d) >= 2min{1,d/(2P)}-6H/P.                       (4)
 
-    H^2 >= 4(2-12/sqrt(H))
-             [F-3H-H(3H^2+(3/2)H^(5/2))/(F-3H)],     (5)
+On [3H,2P], c(d)-d/P is concave, so its minimum is at an endpoint: the values are -3H/P and -12H/(2P+3H)>=-6H/P. Beyond 2P, monotonicity gives (4). Summing over at most 3H hubs, on cross edges disjoint from E(B), yields
 
-valid for H>=36 and F>3H. A negative bracket is allowed; it simply gives no useful lower bound.
+    H >= y+2w-epsilon,        epsilon=18H^2/P.
 
-If H>=3sqrt(F), the desired asymptotic estimate already holds. Otherwise the coarse bound and this upper comparison give H=Theta(sqrt(F)). In (5), uniformly over this remaining class,
+Thus (H+epsilon)^2>=(y+2w)^2>=8wy. Using (3), y<=H and F<=P+3H, then expanding, proves
 
-    a_H=2-O(F^(-1/4)),     HK/(F-3H)=O(F^(3/4)).
+    8F <= H^2+60H^3/P+324H^4/P^2+24H,                 (5)
 
-It follows that H^2>=8F-O(F^(3/4)), hence H>=2sqrt(2)sqrt(F)-O(F^(1/4)). Bounded small F can be absorbed in the absolute error constant. No finite computation is used in this universal proof.
+whenever P>0 and 2P>=3H. For nonempty graphs with F>=9H/2, replacing P in the denominators by F-3H gives a finite bound involving only F and H.
+
+For the absolute error, only H<sqrt(8F) needs consideration. If H>=200, then P>=F-3H>H^2/8-3H>=(11/100)H^2, so (5) applies and
+
+    8F <= H^2+(6264/11)H+3240000/121
+        < H^2+570H+285^2 = (H+285)^2.
+
+If H<200, the ceiling bound gives sqrt(8F)<2sqrt((H+1)(H+2))<2H+3, hence the deficit is less than 203. Edgeless graphs are immediate. This proves H>=sqrt(8F)-285 universally. No finite computation is used in the proof.
+
+The earlier [three-scale argument](research/overnight-harmonic-constants.md) gave the same leading coefficient with a growing error. Effective weights account for intermediate degrees directly and replace that error by a constant.
 
 ## 5. Sharpness and rank
 
@@ -107,6 +114,7 @@ Hence H/sqrt(r)->2. This construction pattern is also prior art; the parameter c
 
 - [Degree-prefix derivation](research/overnight-harmonic-next.md) and [independent review](research/overnight-harmonic-review.md).
 - [Sharp-constant derivation](research/overnight-harmonic-constants.md) and [independent adversarial audit](research/overnight-harmonic-constants-review.md). The audit also supplies the deliberately loose explicit error constant 1024.
-- [Literature comparison](research/overnight-harmonic-literature.md), including an explicit unresolved generic-framework overlap check.
+- [Absolute-error proof](research/overnight-harmonic-remainder.md) and [independent review](research/overnight-harmonic-remainder-review.md).
+- [Literature comparison](research/overnight-harmonic-literature.md), [sharp-coefficient audit](research/overnight-harmonic-sharp-literature.md), and [generic-framework check](research/overnight-harmonic-framework.md). The last excludes direct matching-parameter substitution, while broader priority remains unresolved.
 
 Maximum matching, maximum fractional matching, and minimum maximal matching are distinct parameters. The cited construction paper concerns the last one; the lower bounds proved here concern maximum fractional matching. No claim that the lower bounds were previously unknown follows from this distinction or from a search miss.

@@ -22,9 +22,9 @@ $R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}$.
 The constant-one statement implies the stronger value suggested after
 Conjecture 9 in the inspected 2024 version of Akbari et al.
 For the ordinary harmonic index $H$, a degree-prefix argument gives
-$F\le\lceil H\rceil(\lceil H\rceil+1)/2$. A three-scale refinement proves
-$H\ge2\sqrt{2F}-O(F^{1/4})$, with optimal asymptotic leading coefficient
-by a published join family. Consequently $H\ge2\sqrt r-O(r^{1/4})$,
+$F\le\lceil H\rceil(\lceil H\rceil+1)/2$. An effective-weight refinement proves
+$H\ge2\sqrt{2F}-O(1)$, with optimal asymptotic leading coefficient
+by a published join family. Consequently $H\ge2\sqrt r-O(1)$,
 again with optimal leading coefficient.
 Classical ingredients and constructions are credited. Publication priority
 remains unconfirmed; this is a research draft, not a refereed paper.
@@ -177,11 +177,11 @@ This is the ordinary harmonic index, distinct from $R$.
 Every finite simple graph satisfies
 \[
  F\le\frac{\lceil H\rceil(\lceil H\rceil+1)}2,
- \qquad H\ge2\sqrt{2F}-O(F^{1/4}).
+ \qquad H\ge2\sqrt{2F}-285.
 \]
-The error constant is absolute. The asymptotic leading coefficient
+The additive constant is conservative. The asymptotic leading coefficient
 $2\sqrt2$ is optimal, even for connected graphs with perfect matchings.
-Also $H\ge2\sqrt r-O(r^{1/4})$, with optimal leading coefficient two.
+Also $H\ge2\sqrt r-O(1)$, with optimal leading coefficient two.
 \end{theorem}
 
 Remove isolates. For a nonempty graph, every edge satisfies
@@ -220,52 +220,62 @@ there are at most $3H$ vertices in total. Otherwise \eqref{prefix} gives
 \]
 so every vertex of degree greater than $3H$ lies in the first $k$.
 
-Assume $H\ge36$ and $F>3H$. Partition vertices by original degree:
+Set $A=\{d>3H\}$, $B=V\setminus A$, so $k=|A|\le3H$.
+Zero fractional matching weights on edges touching $A$, retaining
+mass $P\ge F-3H$ inside $B$. All degrees remain original degrees.
+Let $\ell_v\le1$ be the retained loads, and let $y$ be the full harmonic
+contribution of $E(B)$. Then $\sum_B\ell_v=2P$ and $e(B)\le3Hy$.
+For $P>0$, define an effective hub count
 \[
- B=\{d\le3H\},\quad M=\{3H<d\le H^{3/2}\},\quad
- A=\{d>H^{3/2}\},\qquad h=|A|.
+ w=\sum_{u\in A}\min\{1,d_u/(2P)\}.
 \]
-Zero fractional matching weights on edges touching $A\cup M$.
-At most $3H$ mass is lost, leaving mass $P\ge F-3H>0$ inside $B$.
-The graph and its degrees are unchanged. Let $H_B$ be the harmonic
-contribution of all edges inside $B$, and $\ell_v\le1$ the retained
-fractional load. Then $\sum_B\ell_v=2P$ and
-$e(B)\le3HH_B\le3H^2$. Split each original degree into neighbors in
-$B,M,A$. The reciprocal factor for weighted Cauchy is bounded by
+The reciprocal factor in weighted Cauchy satisfies
 \[
- T_B=\frac12\sum_{v\in B}\ell_vd_v
- \le e(B)+\frac12\sum_{v\in M}d_v+hP
- \le hP+K,\qquad K=3H^2+\frac32H^{5/2}.
+ T=\frac12\sum_{v\in B}\ell_vd_v\le e(B)+Pw.
 \]
-Here $|M|\le3H$ controls the medium-degree volume. Weighted Cauchy gives
-$P^2\le H_BT_B$, whence
+Indeed the $B$-neighbor part is at most $e(B)$, while each $u\in A$
+contributes at most $\frac12\min\{d_u,2P\}$. Thus
 \begin{equation}\label{productH}
- hH_B\ge P-\frac{H_BK}{P}
- \ge F-3H-\frac{HK}{F-3H}.
+ P^2\le yT\le y(3Hy+Pw),\qquad wy\ge P-3Hy^2/P.
 \end{equation}
 
-Each $u\in A$ has at most $3H$ neighbors outside $B$. Its harmonic
-contribution toward $B$ is therefore at least
+The cross-edge contribution of a hub of degree $d>3H$ is at least
+$c(d)=2(d-3H)/(d+3H)$: it has at most $3H$ neighbors outside $B$,
+and all $B$ degrees are at most $3H$. If $2P\ge3H$, then
 \[
- \frac{2(d_u-3H)}{d_u+3H}\ge2-\frac{12}{\sqrt H}=:a_H\ge0.
+ c(d)\ge2\min\{1,d/(2P)\}-6H/P.
 \]
-These cross edges and the edges contributing to $H_B$ are disjoint.
-Thus $H\ge a_Hh+H_B$ and $H^2\ge4a_HhH_B$. Together with
-\eqref{productH} this proves the finite estimate
+On $[3H,2P]$, the concave function $c(d)-d/P$ has endpoint values
+$-3H/P$ and $-12H/(2P+3H)\ge-6H/P$.
+For $d\ge2P$, monotonicity gives the same bound. These cross edges
+are disjoint from $E(B)$, so
+\[
+ H\ge y+2w-\epsilon,\qquad\epsilon=18H^2/P.
+\]
+Consequently $(H+\epsilon)^2\ge(y+2w)^2\ge8wy$.
+Using \eqref{productH}, $y\le H$, and $P\ge F-3H$, then expanding,
+gives the finite estimate
 \begin{equation}\label{finiteH}
- H^2\ge4\left(2-\frac{12}{\sqrt H}\right)
- \left(F-3H-\frac{H(3H^2+\frac32H^{5/2})}{F-3H}\right)
+ 8F\le H^2+60H^3/P+324H^4/P^2+24H,
+ \qquad P>0,\quad 2P\ge3H.
 \end{equation}
-whenever $H\ge36$ and $F>3H$; a negative bracket is harmless.
+For nonempty graphs, a bound involving only $F,H$ follows when $F\ge9H/2$ by replacing
+$P$ in the denominators by $F-3H$.
 
-Graphs with $H\ge3\sqrt F$ already satisfy the desired asymptotic bound.
-In the remaining class, \eqref{coarseH} gives
-$\sqrt{F/3}\le H<3\sqrt F$. Uniformly in that class as $F\to\infty$,
-$a_H=2-O(F^{-1/4})$ and $HK/(F-3H)=O(F^{3/4})$.
-Equation~\eqref{finiteH} yields
-$H^2\ge8F-O(F^{3/4})$, so
-$H\ge2\sqrt{2F}-O(F^{1/4})$. Increasing the absolute error constant
-handles bounded small $F$. No integrality of $F$ was used.
+For a universal additive constant, the case $H\ge\sqrt{8F}$ is immediate.
+Otherwise $F>H^2/8$. If $H\ge200$, then
+\[
+ P\ge F-3H>H^2/8-3H\ge(11/100)H^2,
+\]
+so the hypotheses of \eqref{finiteH} hold. Hence
+\[
+ 8F\le H^2+\frac{6264}{11}H+\frac{3240000}{121}
+      <H^2+570H+285^2=(H+285)^2.
+\]
+If $H<200$, the ceiling bound gives
+$\sqrt{8F}<2\sqrt{(H+1)(H+2)}<2H+3$, so the deficit is less than
+$203<285$. The edgeless case is direct. This proves the absolute error
+bound without asymptotic assumptions. The constant $285$ is not optimized.
 
 For sharpness take even $b\to\infty$, $a=4b^2$, and add a matching only
 inside the $a$-part of $K_{a,b}$. This join construction and its harmonic
@@ -277,7 +287,7 @@ It has a perfect matching: match the $b$-part across to $b/2$ original
 matched pairs, then retain the other $a$-part pairs. Hence
 $F=(a+b)/2\sim2b^2$, proving $H/\sqrt F\to2\sqrt2$.
 The proof applies to any feasible mass, including the rank certificate
-$r/2$, giving the rank bound. For its sharpness use the both-parts-matched
+$r/2$, giving $H\ge2\sqrt r-285$. For its sharpness use the both-parts-matched
 construction with the same $a=4b^2$. Its proved block inverse gives
 $r=a+b\sim4b^2$, and
 \[

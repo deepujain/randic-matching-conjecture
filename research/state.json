@@ -24,12 +24,12 @@
     "1140",
     "7778"
   ],
-  "active_agents": 3,
+  "active_agents": 2,
   "owned_numerical_processes": 0,
   "next_open_questions": [
-    "Optimal unrestricted Randi\u0107 asymptotic coefficient",
-    "Independent audit of extremal reduction and hub-degree inflation",
-    "Publication priority and generic-framework overlap"
+    "Optimal unrestricted Randi\u0107 asymptotic coefficient via adaptive trimming or direct weights",
+    "Optimal harmonic absolute additive error",
+    "Publication priority of universal lower bounds"
   ],
   "novelty_audit": {
     "decision": "superseded_for_research_effort_by_user_reopening_and_substantive_strengthening",
@@ -47,8 +47,9 @@
   "overnight_state": "research/overnight-state.json",
   "harmonic_bounds": {
     "finite": "F <= ceil(H)(ceil(H)+1)/2",
-    "asymptotic": "H >= 2sqrt(2)sqrt(F)-O(F^(1/4))",
-    "rank_asymptotic": "H >= 2sqrt(rank(A))-O(rank(A)^(1/4))",
-    "leading_coefficients": "optimal; publication priority unconfirmed"
+    "asymptotic": "H >= sqrt(8F)-285",
+    "rank_asymptotic": "H >= 2sqrt(rank(A))-285",
+    "leading_coefficients": "optimal; publication priority unconfirmed",
+    "additive_constant": "285 conservative, not optimal"
   }
 }

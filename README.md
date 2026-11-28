@@ -10,7 +10,7 @@ Here R is the ordinary Randić index, A the ordinary adjacency matrix, and ν th
 
 **[Visual explanation](https://deepujain.github.io/graph-conjecture-lab/)** · [Constant-one proof](CONSTANT-ONE.md) · [Extremal families](STRONGER-RESULT.md) · [Paper PDF](output/pdf/manuscript.pdf) · [Manuscript source](manuscript.tex)
 
-The harmonic-index branch also proves **H ≥ 2√(2ν_f) − O(ν_f^(1/4))**, with the best possible asymptotic leading coefficient, and **H ≥ 2√rank(A) − O(rank(A)^(1/4))**, also with best possible leading coefficient. Here H sums 2/[d(u)+d(v)] over edges. These statements need the error term; they are not claimed as exact finite inequalities without it. See the [complete harmonic proof](HARMONIC-BOUND.md).
+The harmonic-index branch also proves **H ≥ 2√(2ν_f) − 285**, with the best possible asymptotic leading coefficient, and **H ≥ 2√rank(A) − 285**, also with best possible leading coefficient. Here H sums 2/[d(u)+d(v)] over edges. The absolute error 285 is conservative; it is not claimed optimal. Published examples show that no absolute additive error below 3 can work. See the [complete harmonic proof](HARMONIC-BOUND.md).
 
 ![Graph counterexample and research summary.](data/visual-checkpoint.png)
 
@@ -28,7 +28,7 @@ The proofs here establish the correct power scale: rank is always at most 2 time
 
 The key proof idea is to distribute limited weight over links, with each dot allowed at most one unit in total. The new step accounts for both this distribution and the links left over. Keeping both contributions avoids the slack in the earlier argument. A determinant argument connects rank to such a distribution. The result is an analytical bound for every graph.
 
-The harmonic score weights links using the sum of their endpoints' neighbor counts. Its proof separates dots with few, intermediate, and many neighbors. Almost all matching weight can be kept among the first group; each dot in the last group costs almost two units of harmonic score. Balancing those costs gives the best possible leading coefficient as matching size grows. Published graph families attain that coefficient; the contribution being assessed is the lower-bound proof.
+The harmonic score weights links using the sum of their endpoints' neighbor counts. Its proof keeps matching weight among dots with fewer neighbors, then assigns an effective weight to each remaining dot. Charging their links directly gives the best possible leading coefficient with a fixed error, even as matching size grows. Published graph families attain that coefficient; the contribution being assessed is the lower-bound proof.
 
 ## Manuscript status
 
@@ -38,7 +38,7 @@ The harmonic score weights links using the sum of their endpoints' neighbor coun
 
 **Overnight checkpoint:** the user reopened the direction, and a substantive strengthening now proves the general constant-one inequality, including fractional matchings. Three delegate roles checked the proof; exact finite diagnostics checked all 33,868 labeled graphs through order six. The [overnight plan](research/OVERNIGHT-PLAN.md) and reports preserve the derivation, rejected shortcuts, and checks. The paper also contains the stronger asymptotic estimate R≥1+(3/2)ν_f^(2/3)−√(1+3ν_f^(2/3)).
 
-The next [checkpoint](research/OVERNIGHT-CHECKPOINT-2.md) proves the general harmonic bound with its optimal asymptotic coefficient, after a separate adversarial review. A [restricted Randić theorem](research/overnight-asymptotic-next.md) reaches the known family coefficient when a sublinear hub set accounts for almost all edges across a partition. That result has an [independent mathematical review](research/overnight-structural-review.md) and [literature comparison](research/overnight-structural-literature.md); the unrestricted sharp Randić coefficient remains open here.
+The second [checkpoint](research/OVERNIGHT-CHECKPOINT-2.md) proved the general harmonic bound with its optimal asymptotic coefficient, after a separate adversarial review. The [third checkpoint](research/OVERNIGHT-CHECKPOINT-3.md) replaces the growing harmonic error by an absolute constant. A [restricted Randić theorem](research/overnight-asymptotic-next.md) reaches the known family coefficient when a sublinear hub set accounts for almost all edges across a partition. That result has an [independent mathematical review](research/overnight-structural-review.md) and [literature comparison](research/overnight-structural-literature.md); the unrestricted sharp Randić coefficient remains open here. The [reviewed fixed-selection counterexample](research/overnight-selected-budget.md) rules out one proposed transfer step without refuting that conjectured coefficient.
 
 The [earlier audit](research/NOVELTY-AUDIT-DECISION.md) remains relevant to inherited constructions and rank ingredients. The stronger proof supersedes its decision against further mathematical work, but does not establish originality or authorize submission. Overnight follow-ups are scheduled until 08:00 America/Los_Angeles on 28 November; scheduled opportunities and actual running workers are distinct.
 
