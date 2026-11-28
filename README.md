@@ -10,17 +10,19 @@ Here R is the ordinary Randić index, A the ordinary adjacency matrix, and ν th
 
 **[Visual explanation](https://deepujain.github.io/graph-conjecture-lab/)** · [Constant-one proof](CONSTANT-ONE.md) · [Extremal families](STRONGER-RESULT.md) · [Paper PDF](output/pdf/manuscript.pdf) · [Manuscript source](manuscript.tex)
 
-The strongest current Randić bound is
+The strongest reviewed continuation now improves the universal error to **O(ν_f^(11/27))**, with an absolute constant, in the [complete supplement](research/overnight-randic-below-five-ninths.md). It has [two](research/overnight-randic-below-five-ninths-review.md) [independent continuation audits](research/overnight-randic-below-five-ninths-second-review.md), using the separately [audited all-hub estimate](research/overnight-randic-next-hub-scale-review.md). The 17-page paper currently contains the preceding four-ninths theorem below; consolidation of this stronger continuation is pending. See [checkpoint 21](research/OVERNIGHT-CHECKPOINT-21.md) for the exact dependency chain and limits.
+
+The bound proved completely in the current paper is
 
 \[
 R \ge \frac{3}{2^{1/3}}\nu_f^{2/3} - O(\nu_f^{4/9}),
 \]
 
-with an absolute constant. The leading coefficient, approximately **2.38110**, is best possible, attained asymptotically by a known matched bipartite family. The universal error improves the preceding O(ν_f^(1/2)) result. A known family requires an error of at least order ν_f^(1/3); proving that scale sufficient remains open.
+with an absolute constant. The leading coefficient, approximately **2.38110**, is best possible, attained asymptotically by a known matched bipartite family. This paper result improves the preceding O(ν_f^(1/2)) result; the reviewed supplement above is stronger. A known family requires an error of at least order ν_f^(1/3); proving that scale sufficient remains open.
 
 The [new finite payment](research/overnight-randic-reciprocal-moments.md), with [first](research/overnight-randic-reciprocal-moments-review.md) and [second](research/overnight-randic-reciprocal-moments-second-review.md) independent audits, uses actual hub degrees and pays the matching exception with its exact Cauchy gap and an explicitly stated fraction of unused edge weight. This preserves the full retained-matching leading coefficient. A [finite cutoff schedule](research/overnight-randic-additive-tail-schedule.md), with [first](research/overnight-randic-additive-tail-schedule-review.md) and [second](research/overnight-randic-additive-tail-schedule-second-review.md) independent audits, counts all original matching loss. An earlier matching supplies only structural information about the graph; a fresh restriction starts with the smaller loss budget required by the new theorem.
 
-The **seventeen-page paper** contains the complete proof, including the preceding square-root result needed for that structural witness. Its integration has [two](research/overnight-manuscript-four-ninths-review.md) [audits](research/overnight-manuscript-four-ninths-second-review.md). The explicit existence constants and thresholds are enormous and have no practical numerical claim. See [checkpoint 20](research/OVERNIGHT-CHECKPOINT-20.md) for acceptance, hashes and limitations. **Historical novelty remains unconfirmed.**
+The **seventeen-page paper** contains the complete proof, including the preceding square-root result needed for that structural witness. Its integration has [two](research/overnight-manuscript-four-ninths-review.md) [audits](research/overnight-manuscript-four-ninths-second-review.md). The explicit existence constants and thresholds are enormous and have no practical numerical claim. See [checkpoint 20](research/OVERNIGHT-CHECKPOINT-20.md) for acceptance, hashes and limitations. **Historical novelty remains unconfirmed.** The [new bounded source comparison](research/overnight-four-ninths-priority.md) records four targeted queries, primary-source comparisons and remaining coverage gaps; a search miss is not novelty certification.
 
 For the harmonic index H, the paper proves **H ≥ √(8ν_f) − 185/6** for every graph and the sharp eventual bound **H > √(8ν_f) − 31/8 whenever ν_f ≥ 7,777,636**. The universal asymptotic additive error is exactly **31/8**; a connected full-rank family approaches it. The same asymptotic constant holds for 2√rank(A)−H. The finite error 31/8 at every smaller matching mass remains unresolved. Read the [harmonic proof](HARMONIC-BOUND.md) and [finite-threshold audit](research/overnight-harmonic-stopping-schedule-review.md).
 

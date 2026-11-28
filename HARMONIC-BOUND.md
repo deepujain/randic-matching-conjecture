@@ -285,3 +285,10 @@ For k≥5, neither H≤sqrt(8F) nor H≤sqrt(8F)−3 has been shown to guarantee
 
 
 The [degree-five refinement](research/overnight-harmonic-degree-five-boundary.md), with [independent audit](research/overnight-harmonic-degree-five-boundary-review.md), makes failure more restrictive. With no unprotected leaf, a failed twin deletion forces some common neighbor to have original degree at least 34 and more than half its neighbors of degree two. Thus a strict deletion is safe if every common neighbor has degree at most 33, or if each has at most half degree-two neighbors. A disjoint original-edge payment tracks the protected boundary's escaping matching mass and its actual partner-degree moment. Neither global low-deficit promise has been proved to force these sufficient conditions; the unresolved moment is retained explicitly.
+
+
+## 15. Residual harmonic payment with recomputation charged
+
+The [residual certificate](research/overnight-harmonic-residual-boundary.md), with [independent audit](research/overnight-harmonic-residual-boundary-review.md), reserves an edge set P and restricts the same original fractional matching to its complement Q. Its exact identity is H(G)=H_P(original)+H((V,Q))−I_P, where I_P sums every one- and two-endpoint degree-change cost. If retained mass f≥7,777,636, the existing eventual theorem gives H(G)>H_P(original)+sqrt(8f)−31/8−I_P. Reserved edges are used once.
+
+For the incident edges of a comparison vertex s, the lost matching mass is at most one. If F≥7,777,637, d(s)≥34, more than half its neighbors have degree two, and the exact surviving-edge inflation I_s≤1/18, then H(G)>sqrt(8F)−3. The inflation condition has not been proved from a global low deficit. This is a conditional exclusion, with the residual-mass threshold and actual recomputation cost retained, rather than a safe-deletion theorem or an all-mass 31/8 result.

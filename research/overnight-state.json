@@ -103,19 +103,19 @@
   ],
   "max_numerical_processes": 2,
   "roles": {
-    "fresh_referee": {
-      "assignment": "25 minute below-five-ninths hub-threshold exploration",
-      "report": "research/overnight-randic-below-five-ninths.md",
+    "classical_equivalents": {
+      "assignment": "20 minute independent repeated-improvement audit when stable",
+      "report": "research/overnight-randic-repeated-hub-improvement-review.md",
       "state_at_dispatch": "running"
     },
-    "classical_equivalents": {
-      "assignment": "25 minute original unclipped hub-credit exploration",
-      "report": "research/overnight-randic-unclipped-hub-credit.md",
+    "fresh_referee": {
+      "assignment": "20 minute second all-hub input audit, then independent repeated-improvement audit",
+      "report": "research/overnight-randic-next-hub-scale-second-review.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "20 minute bounded new four-ninths priority comparison, maximum4newqueries",
-      "report": "research/overnight-four-ninths-priority.md",
+      "assignment": "25 minute repeated fixed-round improvement exploration, no endpoint inference",
+      "report": "research/overnight-randic-repeated-hub-improvement.md",
       "state_at_dispatch": "running"
     }
   },
@@ -178,7 +178,10 @@
     "Degree-five twin deletion failure forces neighbor degree at least34 and majority degree-two boundary; disjoint original-edge escape payment proved, global low deficit unresolved",
     "Aggregate actual-neighbor exception paid by4eta times matching Cauchy gap and explicit rho surplus fraction, preserving full scalar leading coefficient",
     "Universal R>=K_*F^(2/3)-O(F^(4/9)) via independent old structural witness and fresh optimum finite schedule, cumulative loss<117F^(7/9); two independent schedule audits",
-    "Seventeen-page manuscript integrates full four-ninths proof; native compiler and warning-free export passed, every rendered page inspected"
+    "Seventeen-page manuscript integrates full four-ninths proof; native compiler and warning-free export passed, every rendered page inspected",
+    "Reserved original cross index bounds all threshold hubs by D+C E under explicit h<=B/2 and positive volume hypotheses; general C depends on cross-volume coefficient",
+    "Universal R>=K_*F^(2/3)-O(F^(11/27)) via old4/9 structural state, adaptive preliminary restrictions and complete fresh-optimum finite schedule; two continuation audits",
+    "Exact harmonic residual identity with explicit matching loss and recomputation inflation; conditional low-deficit exclusion only, inflation control unresolved"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -194,11 +197,11 @@
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 108,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-20.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-21.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T14:13:30.669476+00:00",
+  "updated_at_utc": "2026-11-28T14:32:19.388615+00:00",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -282,13 +285,18 @@
     "research/overnight-randic-additive-tail-schedule-second-review.md",
     "research/overnight-manuscript-four-ninths-review.md",
     "research/overnight-manuscript-four-ninths-second-review.md",
-    "research/overnight-randic-reciprocal-moments-second-review.md"
+    "research/overnight-randic-reciprocal-moments-second-review.md",
+    "research/overnight-randic-next-hub-scale-review.md",
+    "research/overnight-randic-below-five-ninths-review.md",
+    "research/overnight-randic-below-five-ninths-second-review.md",
+    "research/overnight-harmonic-residual-boundary-review.md"
   ],
   "pending_integration": [
-    "Four-ninths proof, source chain and final manuscript003bdd9e have passed exact-source audits;17page PDF/UI validated, ready for publication",
-    "Next-hub-scale and harmonic residual supplement audits underway; no further universal exponent or global harmonic theorem promoted",
-    "Soft structure reports remain unintegrated; no new claim relies on them"
+    "Reviewed11/27 supplement promoted,17pagepaper4/9 unchanged pending final consolidation",
+    "Repeated outer-round proof is unreviewed exploration; do not infer endpoint by limit",
+    "Unclipped hub-credit has independent PASS report but lead integration pending; not used in11/27 proof",
+    "Soft-structure reports remain unintegrated; no claim relies on them"
   ],
-  "latest_published_checkpoint": "46680dda28531418e12cd176f23ebeea997a1f17",
-  "last_pages_deployment": "Checkpoint19 run46152647957 completed success at46680dda28531418e12cd176f23ebeea997a1f17"
+  "latest_published_checkpoint": "fb76af85703e528701e27cb54e3ed535953c571b",
+  "last_pages_deployment": "Checkpoint20 run46153644775 completed success atfb76af85703e528701e27cb54e3ed535953c571b"
 }
