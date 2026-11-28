@@ -16,6 +16,37 @@ Here R is the ordinary Randić index, A the ordinary adjacency matrix, and ν th
 
 A weighted-edge certificate of total mass F satisfies F²≤Rm. A matching supplies F=ν; a nonsingular principal minor supplies F=rank(A)/2. Combining this with the classical estimate m≤2R² proves the bounds. A matched construction has rank of order t³ and R of order t², proving the exponent is optimal. Its bipartite double cover preserves that obstruction. The earlier [degree-threshold proof](UPPER-BOUND.md) is retained as an independent, weaker route.
 
+## Problem and solution in plain words
+
+Think of a graph as dots joined by links. The Randić index R adds a score for each link, giving smaller scores to links between dots that have many neighbors. Adjacency rank measures how many linearly independent rows there are in the graph's connection table. The question is how large that rank can be when R is fixed.
+
+Some proposed answers said rank is at most a fixed multiple of R. An exact 147-dot example has rank 145 and R=36, so even the proposed bound rank≤4R fails: 145 is greater than 144. Families of examples make rank/R grow without bound.
+
+The proofs here establish the correct power scale: rank is always at most 2√2 times R√R, and some families require growth of that order. Thus the exponent 3/2 is best possible. This does not determine the best general multiplicative constant or establish that this result is new to the literature.
+
+The key proof idea is to distribute limited weight over links, with each dot allowed at most one unit in total. A determinant argument turns rank into such a distribution. Two elementary inequalities then connect its total weight to R and the number of links. This gives a bound for every graph, rather than evidence from examples alone.
+
+## Manuscript status
+
+[Weighted-edge bounds for adjacency rank and the Randić index](manuscript.tex) is a compiled research draft with proofs, constructions, finite witnesses, and references. The [main proof](FRACTIONAL-BOUND.md) is also readable directly on GitHub. No exported PDF is included.
+
+**It is not yet submission-ready.** Publication priority remains unconfirmed, and the draft has not received external human review or proof-assistant verification. The result should be described as a proved deduction in this checkpoint with unresolved novelty, not a verified first-ever solution.
+
+## Agent-assisted research workflow
+
+The research round used one lead and three parallel delegates, followed by targeted follow-up checks. Each delegate owned separate report files; the lead integrated the accepted findings and published the repository.
+
+| Role | Actual contribution | Evidence |
+| --- | --- | --- |
+| Research lead | Selected targets, developed the stronger weighted-edge proof and full-rank family, integrated certificates, manuscript, and visualization | [Main proof](FRACTIONAL-BOUND.md), [families](STRONGER-RESULT.md) |
+| Literature researcher | Located published windmill and corona constructions; checked definitions, the classical edge bound, and the matching conjecture's wording | [Prior-art report](research/literature-independent.md) |
+| Mathematical reviewer | Independently inspected registry records and graph data, derived rank certificates, and challenged the general and bipartite proofs | [Review report](research/review-independent.md) |
+| Exploration mathematician / certificate engineer | Investigated a separate bipartite-corona construction, checked a deterministic parameter range, and audited the stronger proof | [Exploration report](research/exploration-independent.md) |
+
+The sequence was: preserve the source statements; check prior art; explore structural graph families; derive an analytical proof; request adversarial review; verify explicit witnesses by exact algebra and a separate finite-field rank calculation; integrate only supported claims. Agent agreement was not treated as proof. Finite computations certify the saved examples; the written argument establishes the universal theorem.
+
+All delegates inherited the session's default model without overrides. Exact provider/model identifiers were unavailable in the collaboration records, so no specific model version is claimed. These were independent agent checks, not external human refereeing. The [round record](research/round-2.md) preserves the briefs, ownership, limits, and outcome.
+
 ## Exact counterexamples
 
 The work began with a structural screen of the Duhamel–Cazenave registry. The following witnesses refute **three distinct inequalities across six syntactic rows** marked open in the preserved snapshot:
