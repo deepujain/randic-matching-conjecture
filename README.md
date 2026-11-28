@@ -1,8 +1,10 @@
-# Randić and harmonic bounds for fractional matchings
+# Randić Matching Conjecture
+
+Randić and harmonic bounds for fractional matchings.
 
 How small can a graph's degree-weighted edge scores be when its matching size is fixed? This project develops analytical lower bounds, identifies sharp scales using credited graph families, and derives consequences for adjacency rank. Its goal is a reproducible mathematical argument with explicit limits on validity, novelty and usefulness.
 
-**[Paper PDF](output/pdf/manuscript.pdf)** · [Visual explanation](https://deepujain.github.io/graph-conjecture-lab/) · [Current claims](CLAIMS.md) · [Full critical review and comments](research/FULL-REVIEW.md) · [LaTeX source](manuscript.tex)
+**[Paper PDF](output/pdf/manuscript.pdf)** · [Visual explanation](https://deepujain.github.io/randic-matching-conjecture/) · [Current claims](CLAIMS.md) · [Full critical review and comments](research/FULL-REVIEW.md) · [LaTeX source](manuscript.tex)
 
 ## Strongest current results
 
@@ -98,7 +100,7 @@ python3 -m unittest -v test_verifiers.py
 
 The fixed-witness programs check explicit edge lists, connectivity, degree-weight sums and integer inverse or determinant certificates, plus separate finite-field elimination. The constant-one diagnostic checks all 33,868 labeled graphs through order six using rational rank, exact double-cover matching and rational lower intervals for radicals. Finite checks do not prove universal theorems. Assertion-based programs reject optimized Python so disabled assertions cannot produce a success report.
 
-The first two commands regenerate deterministic witnesses/receipts. The fractional and harmonic diagnostics also record current script hashes and timings; to preserve their historical receipts, pass `--output /path/to/new-receipt.json`. Defaults are anchored to the script directory, while an explicit relative output remains relative to the caller. The [current verification manifest](data/review-verification.json) records this revision's hashes, commands, results and measured verification times. Earlier receipts keep their own provenance.
+The first two commands regenerate deterministic witnesses/receipts. The fractional and harmonic diagnostics also record current script hashes and timings; to preserve their historical receipts, pass `--output /path/to/new-receipt.json`. Defaults are anchored to the script directory, while an explicit relative output remains relative to the caller. The [full-review verification snapshot](data/review-verification.json) records the reviewed revision's hashes, commands, results and measured verification times, before the repository naming and link updates. Earlier receipts keep their own provenance.
 
 Browser checks require Playwright and Chrome: `node test_ui.cjs` (or set `PLAYWRIGHT_MODULE` to the installed module path). They compare every drawn edge against saved certificates and check exact displays, switching, accessible descriptions and all mobile selections. The visualization itself has no external dependencies. The native LaTeX editor compiles/previews the standalone source; with Tectonic installed, export using `tectonic --outdir output/pdf manuscript.tex`. The delivered PDF is rendered and visually inspected.
 

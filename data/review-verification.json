@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "purpose": "Current revision verification, not a universal-proof or novelty certificate",
+  "purpose": "Historical full-review verification snapshot before repository rename; hashes refer to the reviewed revision, not later presentation changes",
   "baseline_revision": "b6f3e8fda0069f2159b952b09a56f2eae3918d17",
   "verified_at_utc": "2026-11-28T18:03:50.471638+00:00",
   "runtime": {
