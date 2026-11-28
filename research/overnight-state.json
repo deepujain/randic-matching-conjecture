@@ -47,25 +47,29 @@
   "max_numerical_processes": 2,
   "roles": {
     "classical_equivalents": {
-      "assignment": "independent audit of general harmonic degree-prefix theorem",
-      "report": "research/overnight-harmonic-review.md",
+      "assignment": "original-weight Randi\u0107 three-scale inequalities",
+      "report": "research/overnight-randic-three-scale.md",
       "state_at_dispatch": "running"
     },
     "fresh_referee": {
-      "assignment": "fresh-context audit of constant-one manuscript",
-      "report": "research/overnight-fresh-referee.md",
+      "assignment": "indirect harmonic-framework prior-art implication audit",
+      "report": "research/overnight-harmonic-framework.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "harmonic-index primary literature comparison",
-      "report": "research/overnight-harmonic-literature.md",
+      "assignment": "independent audit of extremal localization/reduction lemmas",
+      "report": "research/overnight-extremal-reduction-review.md",
       "state_at_dispatch": "running"
     }
   },
   "accepted_new_claims": [
     "R >= nu_f^(2/3) for all finite simple graphs",
     "nu <= R^(3/2), rank(A) <= 2 R^(3/2); uniform coefficients sharp",
-    "R >= 1 + (3/2) nu_f^(2/3) - sqrt(1+3 nu_f^(2/3))"
+    "R >= 1 + (3/2) nu_f^(2/3) - sqrt(1+3 nu_f^(2/3))",
+    "F <= ceil(H)(ceil(H)+1)/2 for all finite simple graphs",
+    "H >= 2sqrt(2)sqrt(F)-O(F^(1/4)); leading coefficient optimal",
+    "H >= 2sqrt(rank(A))-O(rank(A)^(1/4)); leading coefficient optimal",
+    "Sharp structural Randi\u0107 asymptotic coefficient under explicit small-hub cross-edge hypotheses"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -76,16 +80,23 @@
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 60,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-1.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-2.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T06:49:22Z",
+  "updated_at_utc": "2026-11-28T07:04:18.338967+00:00",
   "completed_branch_reviews": [
-    "research/overnight-structural-review.md"
+    "research/overnight-structural-review.md",
+    "research/overnight-harmonic-review.md",
+    "research/overnight-harmonic-constants-review.md",
+    "research/overnight-harmonic-literature.md",
+    "research/overnight-structural-literature.md",
+    "research/overnight-checkpoint-2-review.md"
   ],
   "pending_integration": [
-    "Sharp structural asymptotic constant; independently reviewed, targeted literature audit pending",
-    "General harmonic square-root theorem; independent audit and literature check pending"
-  ]
+    "Independent audit of extremal localization/reduction lemmas",
+    "Possible unrestricted Randi\u0107 sharp-coefficient progress remains exploratory"
+  ],
+  "latest_published_checkpoint": "7607b3c4c6fd6e5d70d185c12fc9668f89dd6909",
+  "last_pages_deployment": "success at7607b3c4c6fd6e5d70d185c12fc9668f89dd6909"
 }

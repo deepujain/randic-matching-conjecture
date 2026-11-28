@@ -27,9 +27,9 @@
   "active_agents": 3,
   "owned_numerical_processes": 0,
   "next_open_questions": [
-    "Optimal general asymptotic coefficient",
-    "Sharp constants under structural hypotheses",
-    "Publication priority of constant-one fractional matching proof"
+    "Optimal unrestricted Randi\u0107 asymptotic coefficient",
+    "Independent audit of extremal reduction and hub-degree inflation",
+    "Publication priority and generic-framework overlap"
   ],
   "novelty_audit": {
     "decision": "superseded_for_research_effort_by_user_reopening_and_substantive_strengthening",
@@ -44,5 +44,11 @@
     ],
     "report": "research/NOVELTY-AUDIT-DECISION.md"
   },
-  "overnight_state": "research/overnight-state.json"
+  "overnight_state": "research/overnight-state.json",
+  "harmonic_bounds": {
+    "finite": "F <= ceil(H)(ceil(H)+1)/2",
+    "asymptotic": "H >= 2sqrt(2)sqrt(F)-O(F^(1/4))",
+    "rank_asymptotic": "H >= 2sqrt(rank(A))-O(rank(A)^(1/4))",
+    "leading_coefficients": "optimal; publication priority unconfirmed"
+  }
 }

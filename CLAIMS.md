@@ -5,6 +5,9 @@
 | ν²≤Rm and rank(A)²≤4Rm | Weighted Cauchy–Schwarz and a principal-minor permutation certificate | Independently audited by Mathematical Reviewer and Exploration Researcher; FRACTIONAL-BOUND.md |
 | General ν_f≤R^(3/2), ν≤R^(3/2), rank(A)≤2R^(3/2) | Complementary weights, constrained scalar minimum, classical order bound and exact SOS identity | Three bounded agent checks; CONSTANT-ONE.md; uniform coefficients one and two sharp by K₂ |
 | General asymptotic refinement | R≥1+(3/2)ν_f^(2/3)−√(1+3ν_f^(2/3)) | Split inequality plus mixed bound and scalar minimization; no optimal asymptotic coefficient claim |
+| Harmonic finite bound | ν_f≤ceil(H)[ceil(H)+1]/2 | Original-degree prefix charging; independently reviewed; HARMONIC-BOUND.md |
+| Harmonic optimal asymptotic coefficient | H≥2√(2ν_f)−O(ν_f^(1/4)); rank consequence H≥2√rank(A)−O(rank(A)^(1/4)) | Three degree scales, retained fractional mass and disjoint edge charges; independent adversarial PASS; published families attain both leading coefficients |
+| Randić sharp structural coefficient | R≥[3/2^(1/3)−o(1)]ν_f^(2/3) if a partition has h=o(ν_f) hubs and e(H)+e(L)=o(m) | Independently reviewed finite parameter lemma; sharp inside the stated regime only; research/overnight-asymptotic-next.md |
 | Bipartite ν≤R^(3/2), rank(A)≤2R^(3/2) | Spectral symmetry improves m≤R² | Mathematical Reviewer audited; K₂ gives optimal uniform constants, not an asymptotic constant result |
 | Exponent 3/2 cannot be lowered | Explicit matched-join family with rank~t³ and R~3t²/2 | Two algebraic audits; connected, nonsingular, perfect matching; double cover extends to bipartite graphs |
 | Three distinct linear registry inequalities fail | Explicit integer/rational witnesses for coefficients 3, 2+√2, and 4 | Source rows independently matched to recovered CSV; finite certificates independently inspected |

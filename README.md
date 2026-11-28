@@ -1,4 +1,4 @@
-# The Randić index and fractional matchings
+# Randić and harmonic bounds for fractional matchings
 
 Every finite simple graph satisfies
 
@@ -9,6 +9,8 @@ R\ge\nu_f(G)^{2/3},\qquad \nu(G)\le R^{3/2},\qquad \operatorname{rank}(A)\le2R^{
 Here R is the ordinary Randić index, A the ordinary adjacency matrix, and ν the maximum matching size. Explicit connected graphs with nonsingular adjacency and perfect matchings show that the power **3/2 cannot be lowered**. Here ν_f is the fractional matching number. The uniform constants one and two are sharp for all graphs, attained by a single edge. Optimal asymptotic multipliers remain open here.
 
 **[Visual explanation](https://deepujain.github.io/graph-conjecture-lab/)** · [Constant-one proof](CONSTANT-ONE.md) · [Extremal families](STRONGER-RESULT.md) · [Paper PDF](output/pdf/manuscript.pdf) · [Manuscript source](manuscript.tex)
+
+The harmonic-index branch also proves **H ≥ 2√(2ν_f) − O(ν_f^(1/4))**, with the best possible asymptotic leading coefficient, and **H ≥ 2√rank(A) − O(rank(A)^(1/4))**, also with best possible leading coefficient. Here H sums 2/[d(u)+d(v)] over edges. These statements need the error term; they are not claimed as exact finite inequalities without it. See the [complete harmonic proof](HARMONIC-BOUND.md).
 
 ![Graph counterexample and research summary.](data/visual-checkpoint.png)
 
@@ -26,13 +28,17 @@ The proofs here establish the correct power scale: rank is always at most 2 time
 
 The key proof idea is to distribute limited weight over links, with each dot allowed at most one unit in total. The new step accounts for both this distribution and the links left over. Keeping both contributions avoids the slack in the earlier argument. A determinant argument connects rank to such a distribution. The result is an analytical bound for every graph.
 
+The harmonic score weights links using the sum of their endpoints' neighbor counts. Its proof separates dots with few, intermediate, and many neighbors. Almost all matching weight can be kept among the first group; each dot in the last group costs almost two units of harmonic score. Balancing those costs gives the best possible leading coefficient as matching size grows. Published graph families attain that coefficient; the contribution being assessed is the lower-bound proof.
+
 ## Manuscript status
 
-[A constant-one Randić bound for fractional matchings](output/pdf/manuscript.pdf) is a four-page research draft with proofs, constructions, finite witnesses, and references. The [LaTeX source](manuscript.tex) and [main proof](CONSTANT-ONE.md) are also readable directly on GitHub.
+[Randić and harmonic bounds for fractional matchings](output/pdf/manuscript.pdf) is a research draft with proofs, constructions, finite witnesses, and references. The [LaTeX source](manuscript.tex), [Randić proof](CONSTANT-ONE.md), and [harmonic proof](HARMONIC-BOUND.md) are also readable directly on GitHub.
 
 **It is not yet submission-ready.** Publication priority remains unconfirmed, and the draft has not received external human review or proof-assistant verification. The result should be described as a proved deduction in this checkpoint with unresolved novelty, not a verified first-ever solution.
 
 **Overnight checkpoint:** the user reopened the direction, and a substantive strengthening now proves the general constant-one inequality, including fractional matchings. Three delegate roles checked the proof; exact finite diagnostics checked all 33,868 labeled graphs through order six. The [overnight plan](research/OVERNIGHT-PLAN.md) and reports preserve the derivation, rejected shortcuts, and checks. The paper also contains the stronger asymptotic estimate R≥1+(3/2)ν_f^(2/3)−√(1+3ν_f^(2/3)).
+
+The next [checkpoint](research/OVERNIGHT-CHECKPOINT-2.md) proves the general harmonic bound with its optimal asymptotic coefficient, after a separate adversarial review. A [restricted Randić theorem](research/overnight-asymptotic-next.md) reaches the known family coefficient when a sublinear hub set accounts for almost all edges across a partition. That result has an [independent mathematical review](research/overnight-structural-review.md) and [literature comparison](research/overnight-structural-literature.md); the unrestricted sharp Randić coefficient remains open here.
 
 The [earlier audit](research/NOVELTY-AUDIT-DECISION.md) remains relevant to inherited constructions and rank ingredients. The stronger proof supersedes its decision against further mathematical work, but does not establish originality or authorize submission. Overnight follow-ups are scheduled until 08:00 America/Los_Angeles on 28 November; scheduled opportunities and actual running workers are distinct.
 
@@ -82,7 +88,7 @@ python3 research/exploration-check.py
 
 The fixed-witness verifiers check explicit edge lists, connectivity, every degree-weight contribution, and integer inverse or determinant certificates, plus finite-field elimination. The new constant-one diagnostic instead enumerates small labeled graphs with rational rank, exact double-cover matching, and rational lower intervals for radicals. Exact values and SHA-256 hashes are saved under data/. The two main verifiers reject optimized Python, which would disable assertions. They regenerate fixed witnesses; they are not arbitrary-certificate ingestion services. The universal inequality is proved analytically; finite verification is for the explicit examples.
 
-Optional visual checks require Playwright and Chrome: `node test_ui.cjs`. The explanation itself has no external dependencies. The manuscript compiled successfully in the built-in LaTeX editor. The PDF was exported with Tectonic and all four rendered pages were visually inspected. With Tectonic available, reproduce it with `tectonic --outdir output/pdf manuscript.tex`.
+Optional visual checks require Playwright and Chrome: `node test_ui.cjs`. The explanation itself has no external dependencies. The manuscript compiled successfully in the built-in LaTeX editor. The current six-page PDF was exported with Tectonic and every rendered page was visually inspected. With Tectonic available, reproduce it with `tectonic --outdir output/pdf manuscript.tex`.
 
 ## Evidence
 
@@ -90,6 +96,7 @@ Optional visual checks require Playwright and Chrome: `node test_ui.cjs`. The ex
 - [Fresh-context proof audit](research/overnight-fresh-referee.md)
 - [Exact diagnostic review](research/overnight-verifier-review.md) and [enumeration receipt](data/constant-one-verification.json)
 - [Stronger-result literature audit](research/overnight-constant-one-literature.md)
+- [Harmonic proof review](research/overnight-harmonic-review.md), [sharp-constant review](research/overnight-harmonic-constants-review.md), and [literature audit](research/overnight-harmonic-literature.md)
 
 - [Independent mathematical review](research/review-independent.md)
 - [Independent prior-art audit](research/literature-independent.md)

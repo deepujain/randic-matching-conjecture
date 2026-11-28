@@ -6,7 +6,7 @@
 \newtheorem{lemma}{Lemma}
 \newtheorem{corollary}{Corollary}
 \DeclareMathOperator{\rank}{rank}
-\title{A constant-one Randi\'c bound\\for fractional matchings}
+\title{Randi\'c and harmonic bounds\\for fractional matchings}
 \author{}
 \date{Research checkpoint, 28 November 2026}
 \begin{document}
@@ -21,6 +21,11 @@ families show that the power $3/2$ cannot be lowered. We also prove
 $R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}$.
 The constant-one statement implies the stronger value suggested after
 Conjecture 9 in the inspected 2024 version of Akbari et al.
+For the ordinary harmonic index $H$, a degree-prefix argument gives
+$F\le\lceil H\rceil(\lceil H\rceil+1)/2$. A three-scale refinement proves
+$H\ge2\sqrt{2F}-O(F^{1/4})$, with optimal asymptotic leading coefficient
+by a published join family. Consequently $H\ge2\sqrt r-O(r^{1/4})$,
+again with optimal leading coefficient.
 Classical ingredients and constructions are credited. Publication priority
 remains unconfirmed; this is a research draft, not a refereed paper.
 \end{abstract}
@@ -164,6 +169,125 @@ The graphs are connected and nonsingular. The power $3/2$ is therefore
 necessary even in this restricted class; this does not establish an
 optimal asymptotic multiplier.
 
+\section{The harmonic index}
+Write $H=\sum_{uv\in E}2/(d_u+d_v)$, using original graph degrees.
+This is the ordinary harmonic index, distinct from $R$.
+
+\begin{theorem}\label{harmonic}
+Every finite simple graph satisfies
+\[
+ F\le\frac{\lceil H\rceil(\lceil H\rceil+1)}2,
+ \qquad H\ge2\sqrt{2F}-O(F^{1/4}).
+\]
+The error constant is absolute. The asymptotic leading coefficient
+$2\sqrt2$ is optimal, even for connected graphs with perfect matchings.
+Also $H\ge2\sqrt r-O(r^{1/4})$, with optimal leading coefficient two.
+\end{theorem}
+
+Remove isolates. For a nonempty graph, every edge satisfies
+$d_u+d_v\le m+1$, so $H\ge2m/(m+1)\ge1$.
+Order vertices by nonincreasing degree. For an integer $1\le k<n$,
+let $X$ be the first $k$ vertices, $Y$ the rest, and $D$ the largest
+degree in $Y$. Split $H=H_X+H_Y$ into edges touching $X$ and those
+inside $Y$. A cross edge contributes at least $1/d_u$ for its endpoint
+$u\in X$. An internal edge of $X$ loses at most $1/D$ relative to
+its two endpoint charges, since
+\[
+ \frac1{d_u}+\frac1{d_v}-\frac2{d_u+d_v}
+ \le\frac1{\min(d_u,d_v)}\le\frac1D.
+\]
+Each vertex's total endpoint charge is one. Hence
+\begin{equation}\label{prefix}
+ H_X\ge k-\frac{e(X)}D\ge k-\frac{k(k-1)}{2D}.
+\end{equation}
+Fractional matching mass touching $X$ is at most $k$; the remaining
+mass is at most $e(Y)\le DH_Y$. Thus
+\begin{equation}\label{prefixmass}
+ F\le D(H-k)+\frac{k(k+1)}2.
+\end{equation}
+Take $k=\lceil H\rceil$. If $k<n$, discard the nonpositive first term;
+if $k\ge n$, use $F\le n/2$ directly. The edgeless case has $H=F=0$.
+This proves the ceiling assertion and the convenient consequence
+\begin{equation}\label{coarseH}
+ F<\frac{(H+1)(H+2)}2\le3H^2 \quad(H\ge1).
+\end{equation}
+
+To sharpen the coefficient, first note that at most $3H$ vertices have
+degree greater than $3H$. Indeed take $k=\lceil2H\rceil$. If $k\ge n$
+there are at most $3H$ vertices in total. Otherwise \eqref{prefix} gives
+\[
+ D\le\frac{k(k-1)}{2(k-H)}\le2H+1\le3H,
+\]
+so every vertex of degree greater than $3H$ lies in the first $k$.
+
+Assume $H\ge36$ and $F>3H$. Partition vertices by original degree:
+\[
+ B=\{d\le3H\},\quad M=\{3H<d\le H^{3/2}\},\quad
+ A=\{d>H^{3/2}\},\qquad h=|A|.
+\]
+Zero fractional matching weights on edges touching $A\cup M$.
+At most $3H$ mass is lost, leaving mass $P\ge F-3H>0$ inside $B$.
+The graph and its degrees are unchanged. Let $H_B$ be the harmonic
+contribution of all edges inside $B$, and $\ell_v\le1$ the retained
+fractional load. Then $\sum_B\ell_v=2P$ and
+$e(B)\le3HH_B\le3H^2$. Split each original degree into neighbors in
+$B,M,A$. The reciprocal factor for weighted Cauchy is bounded by
+\[
+ T_B=\frac12\sum_{v\in B}\ell_vd_v
+ \le e(B)+\frac12\sum_{v\in M}d_v+hP
+ \le hP+K,\qquad K=3H^2+\frac32H^{5/2}.
+\]
+Here $|M|\le3H$ controls the medium-degree volume. Weighted Cauchy gives
+$P^2\le H_BT_B$, whence
+\begin{equation}\label{productH}
+ hH_B\ge P-\frac{H_BK}{P}
+ \ge F-3H-\frac{HK}{F-3H}.
+\end{equation}
+
+Each $u\in A$ has at most $3H$ neighbors outside $B$. Its harmonic
+contribution toward $B$ is therefore at least
+\[
+ \frac{2(d_u-3H)}{d_u+3H}\ge2-\frac{12}{\sqrt H}=:a_H\ge0.
+\]
+These cross edges and the edges contributing to $H_B$ are disjoint.
+Thus $H\ge a_Hh+H_B$ and $H^2\ge4a_HhH_B$. Together with
+\eqref{productH} this proves the finite estimate
+\begin{equation}\label{finiteH}
+ H^2\ge4\left(2-\frac{12}{\sqrt H}\right)
+ \left(F-3H-\frac{H(3H^2+\frac32H^{5/2})}{F-3H}\right)
+\end{equation}
+whenever $H\ge36$ and $F>3H$; a negative bracket is harmless.
+
+Graphs with $H\ge3\sqrt F$ already satisfy the desired asymptotic bound.
+In the remaining class, \eqref{coarseH} gives
+$\sqrt{F/3}\le H<3\sqrt F$. Uniformly in that class as $F\to\infty$,
+$a_H=2-O(F^{-1/4})$ and $HK/(F-3H)=O(F^{3/4})$.
+Equation~\eqref{finiteH} yields
+$H^2\ge8F-O(F^{3/4})$, so
+$H\ge2\sqrt{2F}-O(F^{1/4})$. Increasing the absolute error constant
+handles bounded small $F$. No integrality of $F$ was used.
+
+For sharpness take even $b\to\infty$, $a=4b^2$, and add a matching only
+inside the $a$-part of $K_{a,b}$. This join construction and its harmonic
+formula are published in B\i y\i ko\u glu~\cite{biy}:
+\[
+ H=\frac{a}{2(b+1)}+\frac{2ab}{a+b+1}=4b+O(1).
+\]
+It has a perfect matching: match the $b$-part across to $b/2$ original
+matched pairs, then retain the other $a$-part pairs. Hence
+$F=(a+b)/2\sim2b^2$, proving $H/\sqrt F\to2\sqrt2$.
+The proof applies to any feasible mass, including the rank certificate
+$r/2$, giving the rank bound. For its sharpness use the both-parts-matched
+construction with the same $a=4b^2$. Its proved block inverse gives
+$r=a+b\sim4b^2$, and
+\[
+ H=\frac{a}{2(b+1)}+\frac{b}{2(a+1)}+
+       \frac{2ab}{a+b+2}=4b+O(1).
+\]
+Thus $H/\sqrt r\to2$, completing Theorem~\ref{harmonic}.
+The leading coefficients cannot be used without an error term for every
+finite graph; a single edge already excludes that interpretation.
+
 \section{Literature scope and reproducibility}
 Conjecture 9 of the inspected 2024 version of Akbari et al.~\cite{akb}
 asks for $R\ge c\nu^{2/3}$ with an absolute $c>0$, and the following
@@ -195,6 +319,14 @@ not the proof of the universal theorem.
 Independent agent audits are correlated checks, not external human
 refereeing. No proof-assistant verification, submission or novelty
 certification is claimed.
+For the harmonic results, maximum matching, fractional maximum matching,
+and minimum maximal matching are distinct parameters. The published
+construction~\cite{biy} concerns the last one. Our lower-bound deductions
+concern fractional maximum matching; that difference alone does not
+establish novelty. A targeted literature audit found no direct predecessor,
+but generic graph-parameter frameworks and incomplete citation coverage
+remain explicit priority risks. The sharp harmonic proof uses symbolic
+degree estimates; small-graph diagnostics for $R$ are not its proof.
 
 \begin{thebibliography}{9}
 \bibitem{akb} S. Akbari, S. Ghasemi Nezhad, R. Ghazizadeh, J. Haslegrave,
@@ -208,5 +340,10 @@ fractional matching number}, Discrete Mathematics 345(8) (2022), 112919,
 MATCH Communications in Mathematical and in Computer Chemistry 47 (2003), 7--23.
 \bibitem{caz} T. Cazenave, \emph{Lemmas and Conjectures in Spectral Graph
 Theory}, \href{https://arxiv.org/abs/2611.03879v1}{arXiv:2611.03879v1}, 2026.
+\bibitem{biy} T. B\i y\i ko\u glu, \emph{A Note on the TxGraffiti
+Conjecture about Harmonic Index and Minimum Maximal Matching Number},
+MATCH Communications in Mathematical and in Computer Chemistry 96
+(2026), 1097--1099,
+\href{https://doi.org/10.46793/match.96-3.28425}{doi:10.46793/match.96-3.28425}.
 \end{thebibliography}
 \end{document}
