@@ -103,19 +103,19 @@
   ],
   "max_numerical_processes": 2,
   "roles": {
-    "fresh_referee": {
-      "assignment": "20 minute degree-five harmonic low-deficit boundary exploration",
-      "report": "research/overnight-harmonic-degree-five-boundary.md",
-      "state_at_dispatch": "running"
-    },
     "classical_equivalents": {
-      "assignment": "20 minute independent quadratic small-branch selector exploration",
-      "report": "research/overnight-randic-quadratic-branch.md",
+      "assignment": "25 minute conditional additive-payment cutoff schedule exploration",
+      "report": "research/overnight-randic-additive-tail-schedule.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "20 minute independent quadratic small-branch audit after exact source delivery",
-      "report": "research/overnight-randic-quadratic-branch-review.md",
+      "assignment": "25 minute actual-neighbor reciprocal-moment and paid additive certificate exploration",
+      "report": "research/overnight-randic-reciprocal-moments.md",
+      "state_at_dispatch": "running"
+    },
+    "fresh_referee": {
+      "assignment": "25 minute residual harmonic boundary certificate exploration",
+      "report": "research/overnight-harmonic-residual-boundary.md",
       "state_at_dispatch": "running"
     }
   },
@@ -172,7 +172,10 @@
     "Finite old-surplus count permits lower-threshold5/9 normalization positivity; no new remainder exponent",
     "Weighted top-k row loaded tail bounded by spectral gap; all-row volume by gap plus unloaded debt, exact partial loads",
     "Protected harmonic false twins of degree at most four guarantee same-F outside-support H-nonincreasing deletion, strict for positive degree",
-    "Exact paired original cross/hub payment with quadratic debt feedback under explicit hypotheses; large branch and matching-exception times surplus half-power barrier remain"
+    "Exact paired original cross/hub payment with quadratic debt feedback under explicit hypotheses; large branch and matching-exception times surplus half-power barrier remain",
+    "Exact actual-neighbor matching exception retains same old surplus and nonnegative unused remainders; sharp-family scale one-third, uniform rate unproved",
+    "Finite quadratic small-branch selector at B=T F^(3/5) from explicit old-state hypotheses; same branch promise false below3/5 on sharp family",
+    "Degree-five twin deletion failure forces neighbor degree at least34 and majority degree-two boundary; disjoint original-edge escape payment proved, global low deficit unresolved"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -188,11 +191,11 @@
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 108,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-18.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-19.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T13:32:24.419275+00:00",
+  "updated_at_utc": "2026-11-28T14:01:24.372176+00:00",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -267,13 +270,16 @@
     "research/overnight-manuscript-half-direct-second-review.md",
     "research/overnight-randic-weighted-row-frontier-review.md",
     "research/overnight-harmonic-low-deficit-twins-review.md",
-    "research/overnight-randic-top-hub-payment-review.md"
+    "research/overnight-randic-top-hub-payment-review.md",
+    "research/overnight-randic-matching-exception-frontier-review.md",
+    "research/overnight-randic-quadratic-branch-review.md",
+    "research/overnight-harmonic-degree-five-boundary-review.md"
   ],
   "pending_integration": [
-    "Main fourteen-page manuscript/PDF unchanged; new weighted rows, harmonic degree-four deletion and top-hub payment accepted as reviewed supplements",
-    "Matching-exception source b82265aa4c95e344ba7adc42d2d9ba67d76da4369866470b4f5ed9bde51fd229 completed, audit queued behind current degree-five task; quadratic selector audit assigned; no claim promoted",
-    "Soft structure reports pending integration; no new claim relies on them"
+    "Current main14page paper/PDF unchanged; three newly audited notes accepted as supplements",
+    "Reciprocal additive payment, conditional cutoff schedule and residual harmonic boundary are unreviewed active explorations; no universal improvement promoted",
+    "Soft-structure reports remain unintegrated; no claim relies on them"
   ],
-  "latest_published_checkpoint": "7ac357e0f230142827b7ac03783ec0e6b474dfc8",
-  "last_pages_deployment": "Checkpoint17 run46147808535 completed success at7ac357e0f230142827b7ac03783ec0e6b474dfc8, independently read back"
+  "latest_published_checkpoint": "0f41f1074b50e1eaf9cdf004c850682e0920eadc",
+  "last_pages_deployment": "Checkpoint18 run46150252773 completed success at0f41f1074b50e1eaf9cdf004c850682e0920eadc"
 }
