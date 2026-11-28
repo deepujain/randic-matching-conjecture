@@ -7,13 +7,13 @@ Let G be a finite simple undirected graph, with original degrees d(v), harmonic 
 maximum fractional matching mass F, and real adjacency rank r. The ordinary harmonic index here is different from the Randić index R. This note establishes
 
     F <= ceil(H)[ceil(H)+1]/2,
-    H >= 2sqrt(2) sqrt(F) - 285.
+    H >= 2sqrt(2) sqrt(F) - 185/6.
 
-The second statement has an explicit absolute error, valid for every graph. The constant 285 is conservative and is not claimed optimal. Its leading coefficient 2sqrt(2) is optimal as F tends to infinity. Consequently
+The second statement has an explicit absolute error, valid for every graph. The constant 185/6 is conservative and is not claimed optimal. Its leading coefficient 2sqrt(2) is optimal as F tends to infinity. Consequently
 
-    H >= 2sqrt(r) - 285,
+    H >= 2sqrt(r) - 185/6,
 
-with optimal leading coefficient two. These are asymptotic statements, not finite bounds without an error term. A single edge has H=F=1 and r=2.
+with optimal leading coefficient two. These are finite bounds with an additive error; their leading coefficients are asymptotically optimal. A single edge has H=F=1 and r=2.
 
 The construction attaining the leading coefficient is published prior art. The lower-bound proof and literature comparisons are retained in the overnight reports. Publication priority remains unconfirmed; no external human referee or proof-assistant verification is claimed.
 
@@ -42,61 +42,127 @@ For a nonempty graph, d(u)+d(v)<=m+1 on every edge, so H>=2m/(m+1)>=1. Since cei
 
 In particular H>=sqrt(F/3). This coarse scale will be used below.
 
-## 2. Few vertices have very large degree
+## 2. A cutoff with controlled count
 
-Put k=ceil(2H). If k>=n, there are at most 3H vertices in total. Otherwise (1) and H>=H_A imply
+Edgeless graphs satisfy the theorem directly. Otherwise `H>=1`. All degrees below are original graph degrees, including after fractional matching weights are removed. Set
 
-    D <= k(k-1)/[2(k-H)] <= 2H+1 <= 3H.
+    Q=5H/3,   K=Q+1,   D=25H/12+5/4.
 
-Thus in every case at most 3H vertices have degree greater than 3H.
+Then
 
-## 3. Retain matching mass and use effective hub weights
+    |{v:d_v>D}| <= K,   Q <= 4D/5.                    (2)
 
-Let A={d>3H}, B=V\A, and k=|A|<=3H. Zero fractional matching weights on edges touching A. The retained mass P satisfies P>=F-3H and its support lies within B. The graph and all degrees are unchanged.
+To prove the count, order vertices by decreasing degree after discarding isolated vertices and set `j=ceil(5H/3)`. If `j>=n`, then `n<=j<=K`. Otherwise the degree-prefix lemma above, with next degree `D_j`, gives
 
-Let y be the full original harmonic contribution of edges within B. Their harmonic weights are at least 1/(3H), so e(B)<=3H y. For P>0, define
+    H >= j-j(j-1)/(2D_j),
+    D_j <= j(j-1)/[2(j-H)]
+        <= [(5H/3)+1](5H/3)/[2(2H/3)]
+        = D.
 
-    w = sum_(u in A) min{1,d(u)/(2P)}.
+Hence every vertex of degree above `D` is among the first `j<=K` positions. The second part of (2) follows immediately from the displayed formulas.
 
-If ell_v is the retained load at v, then ell_v<=1 and sum_B ell_v=2P. The reciprocal factor for weighted Cauchy obeys
+## 3. Effective hubs and retained mass
 
-    T=(1/2)sum_B ell_v d(v) <= e(B)+Pw.
+Let `A={v:d_v>D}`, `B=V\A`, and `k=|A|<=K`. Start with an optimal fractional matching and zero its weights on edges meeting `A`. The retained feasible fractional matching has mass
 
-The neighbors within B contribute at most e(B). Each u in A contributes at most half of min{d(u),2P}, since its adjacent retained loads total at most both its degree and the total load. Weighted Cauchy therefore gives
+    P >= F-k >= F-K.                                  (3)
 
-    P^2 <= y[e(B)+Pw],
-    wy >= P-3H y^2/P.                                 (3)
+This follows by summing matching capacities over `A`; each removed edge is counted at least once. Suppose `P>0`. Write `ell_v` for the retained load on `v in B`, and `y` for the full original harmonic contribution of `E(B)`. Thus `0<=ell_v<=1`, `sum_B ell_v=2P`, `y>0`, and
 
-## 4. Pay for every effective hub
+    e(B) <= Dy.
 
-A vertex of A with degree d has at most 3H neighbors outside B, so its cross-edge harmonic contribution is at least
+Define the effective hub count
 
-    c(d)=2(d-3H)/(d+3H).
+    w=sum_{u in A}min{1,d_u/(2P)}.
 
-If 2P>=3H, then for d>=3H,
+The reciprocal factor in weighted Cauchy satisfies
 
-    c(d) >= 2min{1,d/(2P)}-6H/P.                       (4)
+    T=(1/2)sum_{v in B}ell_v d_v <= e(B)+Pw.
 
-On [3H,2P], c(d)-d/P is concave, so its minimum is at an endpoint: the values are -3H/P and -12H/(2P+3H)>=-6H/P. Beyond 2P, monotonicity gives (4). Summing over at most 3H hubs, on cross edges disjoint from E(B), yields
+The internal-neighbor term is at most `e(B)`. A fixed `u in A` contributes at most `(1/2)min{d_u,2P}` to the remaining degree sum. Weighted Cauchy and the retained edge weights being at most one now imply
 
-    H >= y+2w-epsilon,        epsilon=18H^2/P.
+    P^2 <= yT <= Dy^2+Pwy,
+    w >= P/y-Dy/P.                                    (4)
 
-Thus (H+epsilon)^2>=(y+2w)^2>=8wy. Using (3), y<=H and F<=P+3H, then expanding, proves
+No induced-subgraph degrees have replaced original degrees in this argument.
 
-    8F <= H^2+60H^3/P+324H^4/P^2+24H,                 (5)
+## 4. A multiplicative hub charge
 
-whenever P>0 and 2P>=3H. For nonempty graphs with F>=9H/2, replacing P in the denominators by F-3H gives a finite bound involving only F and H.
+For `u in A`, at most `k-1<=K-1=Q` of its neighbors are outside `B`. Every neighbor in `B` has degree at most `D`. Its harmonic contribution on cross edges to `B` is therefore at least
 
-For the absolute error, only H<sqrt(8F) needs consideration. If H>=200, then P>=F-3H>H^2/8-3H>=(11/100)H^2, so (5) applies and
+    c(d_u)=2(d_u-Q)/(d_u+D).
 
-    8F <= H^2+(6264/11)H+3240000/121
-        < H^2+570H+285^2 = (H+285)^2.
+Assume now that `P>=4D`, and put
 
-If H<200, the ceiling bound gives sqrt(8F)<2sqrt((H+1)(H+2))<2H+3, hence the deficit is less than 203. Edgeless graphs are immediate. This proves H>=sqrt(8F)-285 universally. No finite computation is used in the proof.
+    alpha=2(2P-Q)/(2P+D),   0<alpha<2.
 
-The earlier [three-scale argument](research/overnight-harmonic-constants.md) gave the same leading coefficient with a growing error. Effective weights account for intermediate degrees directly and replace that error by a constant.
+For every real `d>=D`,
 
-## 5. Sharpness and rank
+    c(d) >= alpha min{1,d/(2P)}.                       (5)
+
+Here is a full scalar verification. On `[D,2P]`, the ratio of the left side to `d/(2P)` equals
+
+    g(d)=4P(d-Q)/[d(d+D)].
+
+The sign of its derivative is the sign of `-d^2+2Qd+QD`. That polynomial has exactly one positive root, and the derivative changes there from positive to negative. Thus `g` has no interior minimum, and it suffices to compare endpoints. At `2P`, `g(2P)=alpha`. At `D`, put `x=P/D>=4` and `r=Q/D<=4/5`; the assertion `g(D)>=alpha` is equivalent to
+
+    x(1-r)(2x+1) >= 2x-r.
+
+The left side minus the right side decreases with `r`, since its coefficient of `r` is `1-x(2x+1)<0`. At `r=4/5`, it equals
+
+    (2x^2-9x+4)/5=(2x-1)(x-4)/5 >= 0.
+
+For `d>=2P`, the function `c(d)` increases, so `c(d)>=c(2P)=alpha`. This proves (5), including the endpoint `P=4D`.
+
+Cross edges attached to different vertices of `A` are distinct and are disjoint from `E(B)`. Summing (5) gives
+
+    H >= y+alpha w.
+
+Using (4),
+
+    H >= (1-alpha D/P)y+alpha P/y.
+
+Both coefficients are positive: `alpha<2` and `P>=4D` give `1-alpha D/P>1/2`. The arithmetic-geometric mean inequality therefore yields
+
+    H^2 >= 4alpha P-4alpha^2D.
+
+Finally,
+
+    4alpha P=8P-8P(Q+D)/(2P+D) >= 8P-4(Q+D),
+    4alpha^2D <= 16D,
+
+so
+
+    H^2 >= 8P-4Q-20D.                                 (6)
+
+Unlike the earlier additive charge estimate, the loss in (6) is linear in the cutoff parameters.
+
+## 5. The finite envelope and all boundary cases
+
+If `F>=10H+6`, then `F-K>=4D`, because
+
+    K+4D=10H+6.
+
+Thus (3) ensures the assumptions `P>=4D>0` used above. From (3) and (6),
+
+    8F <= H^2+8K+4Q+20D
+        = H^2+(185/3)H+33,
+
+proving (1). Since `33<(185/6)^2`, its right side is at most `(H+185/6)^2`.
+
+If `F<10H+6`, then
+
+    8F < 80H+48 < (H+21)^2,
+
+where the second strict inequality follows from
+
+    (H+21)^2-(80H+48)=(H-19)^2+32>0.
+
+Since `21<185/6`, this case also gives the announced universal constant. This split covers `P=0` and every case in which the assumptions used to divide by `P,y` were not established. The edgeless case was handled before defining the partition. No finite numerical check is used in the proof.
+
+Via the known inequality `r<=2F` for adjacency rank, the same result gives `H>=2sqrt(r)-185/6`. This is a consequence of the established bridge, not a new rank-to-matching claim.
+
+## 6. Sharpness and rank
 
 Take even b tending to infinity and a=4b^2. Start with K_(a,b), add a perfect matching inside its a-side, and leave its b-side independent. This is the published join construction of Bıyıkoğlu, [MATCH 96 (2026), 1097-1099](https://match.pmf.kg.ac.rs/electronic_versions/Match96/n3/match96n3_1097-1099.pdf). Direct edge counting gives
 
@@ -109,6 +175,20 @@ The published rank bridge r<=2F has a self-contained certificate in [CONSTANT-ON
     H=a/[2(b+1)]+b/[2(a+1)]+2ab/(a+b+2)=4b+O(1).
 
 Hence H/sqrt(r)->2. This construction pattern is also prior art; the parameter choice demonstrates sharpness of the stated bound.
+
+## 7. Exact lower obstruction and a sharp restricted family
+
+Use a matching core of even size a=4b², a b-clique joined completely to that core, and one private leaf per hub. The core edges plus the hub-leaf edges form a perfect matching, so F=(a+2b)/2. Direct edge counting gives
+
+    H=a/[2(b+1)]+2ab/(a+2b+1)
+       +b(b-1)/[2(a+b)]+2b/(a+b+1)
+     =4b-23/8+O(1/b).
+
+Since sqrt(8F)=4b+1+O(1/b), the deficit tends to 31/8. The adjacency matrix has full rank: leaf equations kill hub coordinates in a kernel vector, the invertible matching core kills core coordinates, and hub equations kill the leaves. Thus r=a+2b=2F and the rank deficit has the same limit.
+
+The universal optimal additive constant is consequently between **31/8 and 185/6**, for either fractional matching or rank. It is not determined here. The independently reviewed [family extension](research/overnight-harmonic-family-extension.md) proves 31/8 is exactly optimal within the specified family with even a≥b+1, arbitrary hub graph and arbitrary independent satellites adjacent only to hubs. This is not a reduction of all graphs to that family.
+
+The [68-vertex certificate](data/harmonic-witness-verification.json) separately disproves error 3 using an exact edge list and matching, checked by two independent exact procedures. The [source supplement](research/overnight-harmonic-finite-envelope.md) and its [review](research/overnight-harmonic-finite-envelope-review.md) preserve the improved finite proof; the earlier 285 proof remains in its historical report.
 
 ## Evidence and open limits
 

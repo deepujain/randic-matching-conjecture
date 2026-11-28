@@ -10,7 +10,7 @@ Here R is the ordinary Randić index, A the ordinary adjacency matrix, and ν th
 
 **[Visual explanation](https://deepujain.github.io/graph-conjecture-lab/)** · [Constant-one proof](CONSTANT-ONE.md) · [Extremal families](STRONGER-RESULT.md) · [Paper PDF](output/pdf/manuscript.pdf) · [Manuscript source](manuscript.tex)
 
-The harmonic-index branch also proves **H ≥ 2√(2ν_f) − 285**, with the best possible asymptotic leading coefficient, and **H ≥ 2√rank(A) − 285**, also with best possible leading coefficient. Here H sums 2/[d(u)+d(v)] over edges. The absolute error 285 is conservative; it is not claimed optimal. Published examples show that no absolute additive error below 3 can work. See the [complete harmonic proof](HARMONIC-BOUND.md).
+The harmonic-index branch also proves **H ≥ 2√(2ν_f) − 185/6**, with the best possible asymptotic leading coefficient, and **H ≥ 2√rank(A) − 185/6**, also with best possible leading coefficient. Here H sums 2/[d(u)+d(v)] over edges. The additive error 185/6 is conservative. A connected full-rank family proves that every universal additive error is at least 31/8; the optimal value remains open. See the [complete harmonic proof](HARMONIC-BOUND.md).
 
 ![Graph counterexample and research summary.](data/visual-checkpoint.png)
 
@@ -42,11 +42,13 @@ The second [checkpoint](research/OVERNIGHT-CHECKPOINT-2.md) proved the general h
 
 The [earlier audit](research/NOVELTY-AUDIT-DECISION.md) remains relevant to inherited constructions and rank ingredients. The stronger proof supersedes its decision against further mathematical work, but does not establish originality or authorize submission. Overnight follow-ups are scheduled until 08:00 America/Los_Angeles on 28 November; scheduled opportunities and actual running workers are distinct.
 
-The [finite-error supplement](research/overnight-harmonic-finite-envelope.md) now improves the conservative harmonic error to **185/6**, with [independent review](research/overnight-harmonic-finite-envelope-review.md). It also proves that the optimal additive error is at least **31/8**. An exact [68-vertex certificate](data/harmonic-witness-verification.json) disproves error 3. The current PDF retains its valid 285 proof pending a consolidated update; the stronger supplement and its checks are captured in [checkpoint 4](research/OVERNIGHT-CHECKPOINT-4.md).
+The [finite-error supplement](research/overnight-harmonic-finite-envelope.md) now improves the conservative harmonic error to **185/6**, with [independent review](research/overnight-harmonic-finite-envelope-review.md). It also proves that the optimal additive error is at least **31/8**. An exact [68-vertex certificate](data/harmonic-witness-verification.json) disproves error 3. The current manuscript and six-page PDF now include this stronger proof and a 31/8 lower obstruction; the original supplement and its checks are captured in [checkpoint 4](research/OVERNIGHT-CHECKPOINT-4.md).
 
-A further [family theorem](research/overnight-harmonic-extremal-family.md), with [independent audit](research/overnight-harmonic-extremal-family-review.md), proves that **31/8 is exactly optimal within a specified family**: an even matching core of size a≥b²+1 fully joined to b arbitrary hubs, with arbitrary independent satellites adjacent to hubs. A connected full-rank sequence approaches this deficit. This does not determine the best constant for all graphs.
+A further [extended family theorem](research/overnight-harmonic-family-extension.md), with [independent audit](research/overnight-harmonic-family-extension-review.md), proves that **31/8 is exactly optimal within a specified family**: an even matching core of size a≥b+1 fully joined to b arbitrary hubs, with arbitrary independent satellites adjacent to hubs. A connected full-rank sequence approaches this deficit. This does not determine the best constant for all graphs.
 
 A seeded [outside-family exploration](research/harmonic-outside-search-plan.md) evaluated 4,443 local moves across 18 starts and found no improvement over the starting scores. The [exact run record](research/harmonic-outside-search-run.json) preserves the seeds and rational values. This narrow negative result is not a proof of a universal 31/8 bound.
+
+The [local-payment ledger](research/overnight-local-payment-peeling.md) and [its audit](research/overnight-local-payment-peeling-review.md) establish a terminal index comparison and controlled first-wave loss. A subsequently [reviewed layered obstruction](research/overnight-payment-cascade.md) shows that repeating this particular deletion rule can lose almost all matching mass. It closes that proof route under the current hypotheses; it does not refute the broader sharp-constant conjecture. [Checkpoint 6](research/OVERNIGHT-CHECKPOINT-6.md) records the integration and current boundaries.
 
 ## Agent-assisted research workflow
 

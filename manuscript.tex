@@ -177,9 +177,10 @@ This is the ordinary harmonic index, distinct from $R$.
 Every finite simple graph satisfies
 \[
  F\le\frac{\lceil H\rceil(\lceil H\rceil+1)}2,
- \qquad H\ge2\sqrt{2F}-285.
+ \qquad H\ge2\sqrt{2F}-\frac{185}{6}.
 \]
-The additive constant is conservative. The asymptotic leading coefficient
+The additive constant is conservative; every universal additive constant
+must be at least $31/8$. The asymptotic leading coefficient
 $2\sqrt2$ is optimal, even for connected graphs with perfect matchings.
 Also $H\ge2\sqrt r-O(1)$, with optimal leading coefficient two.
 \end{theorem}
@@ -212,70 +213,70 @@ This proves the ceiling assertion and the convenient consequence
  F<\frac{(H+1)(H+2)}2\le3H^2 \quad(H\ge1).
 \end{equation}
 
-To sharpen the coefficient, first note that at most $3H$ vertices have
-degree greater than $3H$. Indeed take $k=\lceil2H\rceil$. If $k\ge n$
-there are at most $3H$ vertices in total. Otherwise \eqref{prefix} gives
+For a sharper finite bound set
 \[
- D\le\frac{k(k-1)}{2(k-H)}\le2H+1\le3H,
+ Q=5H/3,\qquad K=Q+1,\qquad D=25H/12+5/4.
 \]
-so every vertex of degree greater than $3H$ lies in the first $k$.
-
-Set $A=\{d>3H\}$, $B=V\setminus A$, so $k=|A|\le3H$.
-Zero fractional matching weights on edges touching $A$, retaining
-mass $P\ge F-3H$ inside $B$. All degrees remain original degrees.
-Let $\ell_v\le1$ be the retained loads, and let $y$ be the full harmonic
-contribution of $E(B)$. Then $\sum_B\ell_v=2P$ and $e(B)\le3Hy$.
-For $P>0$, define an effective hub count
+At most $K$ vertices have degree greater than $D$. Indeed take
+$j=\lceil5H/3\rceil$. If $j\ge n$ the assertion is immediate;
+otherwise \eqref{prefix} bounds the next degree by
 \[
- w=\sum_{u\in A}\min\{1,d_u/(2P)\}.
+ \frac{j(j-1)}{2(j-H)}\le
+ \frac{(5H/3+1)(5H/3)}{2(2H/3)}=D.
 \]
-The reciprocal factor in weighted Cauchy satisfies
+Also $Q\le4D/5$. Let $X=\{d>D\}$ and $Y=V\setminus X$.
+Zero optimal fractional matching weights on edges touching $X$;
+the retained mass $P$ satisfies $P\ge F-K$. Degrees remain original.
+Let $y$ be the harmonic contribution of $E(Y)$, and $\ell_v\le1$
+the retained loads. For $P>0$, define
 \[
- T=\frac12\sum_{v\in B}\ell_vd_v\le e(B)+Pw.
+ w=\sum_{u\in X}\min\{1,d_u/(2P)\},\qquad
+ T=\frac12\sum_{v\in Y}\ell_vd_v\le e(Y)+Pw.
 \]
-Indeed the $B$-neighbor part is at most $e(B)$, while each $u\in A$
-contributes at most $\frac12\min\{d_u,2P\}$. Thus
+The internal-neighbor part is at most $e(Y)$, and each $u\in X$
+contributes at most $\frac12\min\{d_u,2P\}$. Since $e(Y)\le Dy$,
+weighted Cauchy gives
 \begin{equation}\label{productH}
- P^2\le yT\le y(3Hy+Pw),\qquad wy\ge P-3Hy^2/P.
+ P^2\le yT\le Dy^2+Pwy,\qquad w\ge P/y-Dy/P.
 \end{equation}
 
-The cross-edge contribution of a hub of degree $d>3H$ is at least
-$c(d)=2(d-3H)/(d+3H)$: it has at most $3H$ neighbors outside $B$,
-and all $B$ degrees are at most $3H$. If $2P\ge3H$, then
+Assume $P\ge4D$. A hub of degree $d>D$ has at most $Q$ neighbors
+outside $Y$, so its cross contribution is at least
 \[
- c(d)\ge2\min\{1,d/(2P)\}-6H/P.
+ c(d)=\frac{2(d-Q)}{d+D}.
 \]
-On $[3H,2P]$, the concave function $c(d)-d/P$ has endpoint values
-$-3H/P$ and $-12H/(2P+3H)\ge-6H/P$.
-For $d\ge2P$, monotonicity gives the same bound. These cross edges
-are disjoint from $E(B)$, so
+Put $\alpha=2(2P-Q)/(2P+D)$, so $0<\alpha<2$. We claim
+\begin{equation}\label{chargeH}
+ c(d)\ge\alpha\min\{1,d/(2P)\}\quad(d\ge D).
+\end{equation}
+On $[D,2P]$ the ratio $4P(d-Q)/[d(d+D)]$ has derivative of the
+sign of $-d^2+2Qd+QD$, hence no interior minimum. At $2P$ it is
+$\alpha$. At $D$, write $x=P/D\ge4$ and $q=Q/D\le4/5$.
+The required comparison becomes
 \[
- H\ge y+2w-\epsilon,\qquad\epsilon=18H^2/P.
+ x(1-q)(2x+1)\ge2x-q.
 \]
-Consequently $(H+\epsilon)^2\ge(y+2w)^2\ge8wy$.
-Using \eqref{productH}, $y\le H$, and $P\ge F-3H$, then expanding,
-gives the finite estimate
+The difference decreases with $q$; at $q=4/5$ it equals
+$(2x-1)(x-4)/5\ge0$. For $d\ge2P$, monotonicity of $c$
+proves \eqref{chargeH}.
+
+The cross edges are distinct and disjoint from $E(Y)$. Therefore
+\[
+ H\ge y+\alpha w\ge(1-\alpha D/P)y+\alpha P/y.
+\]
+The coefficients are positive, so AM--GM and $\alpha<2$ give
+\[
+ H^2\ge4\alpha P-4\alpha^2D\ge8P-4Q-20D.
+\]
+Here $4\alpha P=8P-8P(Q+D)/(2P+D)\ge8P-4(Q+D)$.
+If $F\ge10H+6=K+4D$, then $P\ge4D$ and hence
 \begin{equation}\label{finiteH}
- 8F\le H^2+60H^3/P+324H^4/P^2+24H,
- \qquad P>0,\quad 2P\ge3H.
+ 8F\le H^2+8K+4Q+20D=H^2+\frac{185}{3}H+33
+       <(H+185/6)^2.
 \end{equation}
-For nonempty graphs, a bound involving only $F,H$ follows when $F\ge9H/2$ by replacing
-$P$ in the denominators by $F-3H$.
-
-For a universal additive constant, the case $H\ge\sqrt{8F}$ is immediate.
-Otherwise $F>H^2/8$. If $H\ge200$, then
-\[
- P\ge F-3H>H^2/8-3H\ge(11/100)H^2,
-\]
-so the hypotheses of \eqref{finiteH} hold. Hence
-\[
- 8F\le H^2+\frac{6264}{11}H+\frac{3240000}{121}
-      <H^2+570H+285^2=(H+285)^2.
-\]
-If $H<200$, the ceiling bound gives
-$\sqrt{8F}<2\sqrt{(H+1)(H+2)}<2H+3$, so the deficit is less than
-$203<285$. The edgeless case is direct. This proves the absolute error
-bound without asymptotic assumptions. The constant $285$ is not optimized.
+If $F<10H+6$, then $8F<80H+48<(H+21)^2$, since the last
+difference is $(H-19)^2+32>0$. Together with the edgeless case,
+this proves the asserted universal error, without a numerical assumption.
 
 For sharpness take even $b\to\infty$, $a=4b^2$, and add a matching only
 inside the $a$-part of $K_{a,b}$. This join construction and its harmonic
@@ -287,7 +288,7 @@ It has a perfect matching: match the $b$-part across to $b/2$ original
 matched pairs, then retain the other $a$-part pairs. Hence
 $F=(a+b)/2\sim2b^2$, proving $H/\sqrt F\to2\sqrt2$.
 The proof applies to any feasible mass, including the rank certificate
-$r/2$, giving $H\ge2\sqrt r-285$. For its sharpness use the both-parts-matched
+$r/2$, giving $H\ge2\sqrt r-185/6$. For its sharpness use the both-parts-matched
 construction with the same $a=4b^2$. Its proved block inverse gives
 $r=a+b\sim4b^2$, and
 \[
@@ -297,6 +298,30 @@ $r=a+b\sim4b^2$, and
 Thus $H/\sqrt r\to2$, completing Theorem~\ref{harmonic}.
 The leading coefficients cannot be used without an error term for every
 finite graph; a single edge already excludes that interpretation.
+
+\subsection{A lower obstruction to the additive constant}
+Take an even matching core of size $a=4b^2$, join every core vertex
+to a $b$-clique, and attach one private leaf to each hub. The core
+matching and hub-leaf edges form a perfect matching, so
+$F=(a+2b)/2$. Core, hub and leaf degrees are respectively $b+1$,
+$a+b$, and one. Thus
+\[
+ H=\frac{a}{2(b+1)}+\frac{2ab}{a+2b+1}
+       +\frac{b(b-1)}{2(a+b)}+\frac{2b}{a+b+1}
+   =4b-\frac{23}{8}+O(1/b).
+\]
+Since $\sqrt{8F}=4b+1+O(1/b)$, the deficit tends to $31/8$.
+These graphs are nonsingular: in any adjacency kernel vector, the leaf
+equations first force hub coordinates to vanish; the invertible core
+matching then kills core coordinates, and hub equations kill leaf
+coordinates. Consequently $r=a+2b=2F$, and $2\sqrt r-H$ has the
+same limit. The best universal additive constant for either parameter
+therefore lies in $[31/8,185/6]$; its value is unresolved.
+This is a variant of the attributed join constructions, with no priority
+claim. The repository additionally proves that $31/8$ is best possible
+throughout the specified matching-core family with even $a\ge b+1$,
+arbitrary hub graph, and arbitrary independent satellites adjacent only
+to hubs. That class-restricted theorem is not a reduction of all graphs.
 
 \section{Literature scope and reproducibility}
 Conjecture 9 of the inspected 2024 version of Akbari et al.~\cite{akb}

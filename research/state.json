@@ -1,5 +1,5 @@
 {
-  "round": "3",
+  "round": "overnight checkpoint6",
   "status": "active_overnight_campaign",
   "publication_priority": "unconfirmed",
   "independent_agent_review": "passed",
@@ -47,12 +47,13 @@
   "overnight_state": "research/overnight-state.json",
   "harmonic_bounds": {
     "finite": "F <= ceil(H)(ceil(H)+1)/2",
-    "asymptotic": "H >= sqrt(8F)-285",
-    "rank_asymptotic": "H >= 2sqrt(rank(A))-285",
+    "asymptotic": "H >= sqrt(8F)-185/6",
+    "rank_asymptotic": "H >= 2sqrt(rank(A))-185/6",
     "leading_coefficients": "optimal; publication priority unconfirmed",
-    "additive_constant": "285 conservative, not optimal",
+    "additive_constant": "185/6 conservative, not optimal",
     "reviewed_supplement": "H >= sqrt(8F)-185/6",
     "additive_constant_interval": "31/8 <= optimal C <= 185/6",
-    "paper_status": "Current PDF retains valid285 proof pending consolidated update"
+    "paper_status": "Current manuscript and PDF contain185/6 proof and31/8 lower obstruction",
+    "restricted_family": "Exact31/8 for matching core even a>=b+1, arbitrary hubs and independent satellites"
   }
 }
