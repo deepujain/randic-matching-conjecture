@@ -20,7 +20,7 @@ The constants one and two are sharp uniformly, by a single edge; explicit
 families show that the power $3/2$ cannot be lowered. We also prove
 $R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}$.
 A paid-edge comparison further proves the sharp asymptotic coefficient
-$R\ge(3/2^{1/3})F^{2/3}-O(F^{1/2})$
+$R\ge(3/2^{1/3})F^{2/3}-O(F^{4/9})$
 with an absolute constant, via uniformly controlled finite adaptive iteration.
 The constant-one statement implies the stronger value suggested after
 Conjecture 9 in the inspected 2024 version of Akbari et al.
@@ -492,6 +492,194 @@ The sharp family in Theorem~\ref{sharpR} has
 $K_*F^{2/3}-R=t+1/8+O(1/t)\sim(2F)^{1/3}$, so a universal
 error $o(F^{1/3})$ is impossible. The sufficiency of $O(F^{1/3})$
 remains open here.
+
+\subsection{An additive exception and a four-ninths remainder}
+The square-root estimate also supplies an independent structural witness.
+Using it only for graph parameters allows a fresh matching restriction with
+smaller total loss.
+\begin{theorem}\label{fourR}
+There is an absolute constant $C$ such that every finite simple graph satisfies
+\[
+ R\ge K_*F^{2/3}-CF^{4/9}.
+\]
+\end{theorem}
+\begin{proof}
+We first refine the finite payment. All quantities refer to original degrees
+and a feasible retained matching of mass $f>0$, supported on degrees at most
+$D<B$. At nonisolated $v\in N$, put
+\[
+ \alpha_v=\frac{2\sqrt{c_v}}{\sqrt{d_v}+\sqrt{c_v}},\qquad
+ \lambda_v=\frac1{c_v}\sum_{u\in H_0\cap N(v)}\frac1{\sqrt{d_u}},\qquad
+ \chi_v=\frac{1-\alpha_v}{\sqrt B}+\alpha_v\lambda_v.
+\]
+At $c_v=0$ set $\alpha_v=\lambda_v=0$. Then
+$0\le\chi_v\le B^{-1/2}$. Let $X$ be the actual original cross index,
+$\widetilde X=\sum_{uv\text{ cross}}(d_uc_v)^{-1/2}$, with $u\in H_0$,
+and let $R_{HH}$ be the original hub-internal contribution.
+The cross inflation at $v$ is exactly
+$q_v\alpha_v\lambda_v/(2\sqrt{d_v})$. Exact unused endpoint accounting gives
+\[
+ R=U+\widetilde X+R_{HH}+Z-\epsilon+\mathcal G+\Xi,
+ \qquad \epsilon=\frac12\sum_v\frac{\ell_v\chi_v}{\sqrt{d_v}},
+\]
+where $Z$ is precisely the preceding positive surplus, and
+\[
+ \mathcal G=\frac12\sum_v\frac{(q_v-\ell_v)\alpha_v}{\sqrt{d_v}}
+                         (B^{-1/2}-\lambda_v)\ge0,
+ \qquad
+ \Xi=\frac12\sum_{v\in N}\sum_{w\in N(v)\cap N}
+ \frac{1-z_{vw}}{\sqrt{d_v}}(d_w^{-1/2}-B^{-1/2})\ge0.
+\]
+Indeed $1-\alpha_v=q_v/(\sqrt{d_v}+\sqrt{c_v})^2$; substitution
+reduces the non-$\Xi$ unused payment at $v$ to
+$(q_v-\ell_v)/(2\sqrt{Bd_v})-q_v\alpha_v\lambda_v/(2\sqrt{d_v})$.
+Thus no used coefficient or unused surplus is spent twice.
+
+Write $\tau=T/f$, $g=U-f^2/T$, $\eta=\sqrt{D/B}$ and
+$r_*=\tau^2/(8D)$. The exact identity
+\[
+ g=\sum_e z_e\frac{(\sqrt{d_ud_v}-\tau)^2}
+                         {\tau^2\sqrt{d_ud_v}}
+\]
+shows that edges incident to $\{d\le2r_*\}$ have total used index at most
+$4g$, because their degree product square root is at most $\tau/2$.
+Their entire exception is at most $4\eta g$; counting each such edge
+once includes both endpoint shares. At loaded vertices with $d_v>2r_*$
+and $c_v<r_*$, one has $q_v>d_v/2$ and
+$\epsilon_v/Z_v\le16\ell_v/d_v<8/r_*$.
+At the remaining vertices $c_v\ge r_*$, the $\alpha_v\lambda_v$ term
+is at most the original cross contribution divided by $2r_*$.
+The other term is exactly $(\ell_v/q_v)Z_v$.
+For $q_v>Q$ it costs at most $Z_v/Q$; for $q_v\le Q$ its sum is at most
+$fQ/(\sqrt B r_*^{3/2})$, using $\sum_v\ell_v=2f$.
+For any $Q\ge1$ this proves
+\begin{equation}\label{addex}
+ \epsilon\le4\eta g+\epsilon_*+\omega Z,\qquad
+ \epsilon_*:=\frac{X}{2r_*}+\frac{fQ}{\sqrt B r_*^{3/2}},\qquad
+ \omega:=\frac8r_*+\frac1Q.
+\end{equation}
+The available surplus is now explicitly $(1-\omega)Z$.
+
+For $c>0$, let $e_H=e(H_0)$, let $\sigma$ be the largest singular value
+of the cross zero-one matrix, and put
+\[
+ \lambda_H=\sqrt{\frac{c}{c+2e_H}},\qquad
+ P=(e_H/\sqrt c-R_{HH})_+.
+\]
+The degree-vector spectral bound and reciprocal Cauchy give
+$\widetilde X\ge\lambda_Hc/\sigma\ge\lambda_H\sqrt c$.
+Since $1-\lambda_H\le e_H/c$, we have
+$\widetilde X+R_{HH}\ge\sqrt c-P$.
+With $\beta=1-\omega>0$, square completion gives
+\[
+ \sqrt c+\beta Z\ge\sqrt Y-\frac{2\sqrt{DB}}\beta.
+\]
+Use $2T=Y-(J+Q_0)$ as before. If $4\eta\le1$, the full-leading slack
+\begin{equation}\label{addslack}
+ E:=R+\epsilon_*+P+\frac{2\sqrt{DB}}\beta-K_*f^{2/3}
+ \ge(1-4\eta)g+\frac{2f^2(J+Q_0)}{Y^2}\ge0
+\end{equation}
+follows. Here $U-4\eta g=f^2/T+(1-4\eta)g$ retains coefficient one
+on the scalar leading term. The same surplus and hub-internal contribution
+have each been paid once.
+
+We next fix the partition independently of the matchings to be restricted.
+It suffices again to consider $R\le K_*F^{2/3}$, so $m\le18F^{4/3}$.
+The preceding finite schedule at $B_0=M_0F^{2/3}$ supplies a witness at
+$D_w=A F^{1/3}$, with loss at most $117F^{5/6}$.
+For all sufficiently large $F$, its original quantities satisfy, with fixed
+absolute constants $C_K,C_H,C_Z$,
+\begin{equation}\label{oldwitness}
+ c_0\ge F^{4/3}/12,\quad Q_{0,w}\le C_KF^{7/6},\quad
+ h_0\le C_HF^{1/2},\quad Z_0\le C_ZF^{1/2}.
+\end{equation}
+For completeness, \eqref{halfslack} bounds its slack by $O(F^{1/2})$;
+the simultaneous debt bounds $Q_{0,w}$, and \eqref{loadedrows} bounds
+$h_0$. Completing the earlier surplus square using only $Z_0/2$ gives
+$Z_0\le2E_0+4\kappa^2\sqrt{D_wB_0}=O(F^{1/2})$.
+Also $Y_0\ge2f_w^2/R\ge F^{4/3}/6$ for large $F$, while
+$S_0^2\le8\sqrt{D_wB_0}Z_0Y_0=O(F^{7/3})$.
+Thus $S_0=o(F^{4/3})$ and $c_0=Y_0-S_0\ge F^{4/3}/12$ eventually.
+Every constant and threshold here is fixed before the new schedule.
+
+Choose a sufficiently large fixed $T_0\ge64$ and set
+\[
+ B=T_0F^{5/9},\qquad H_*=C_H+32C_Z\sqrt{M_0/T_0}\le T_0/2.
+\]
+For large $F$, $D_w<B\le B_0/2$ and $B\ge2h_0$.
+A newly admitted hub $v$ has $q_{0,v}>d_v/2$, so its own old surplus
+summand is greater than $\sqrt B/(32\sqrt{B_0})$.
+Summing these distinct terms counts all new hubs and gives
+\[
+ h\le h_0+32Z_0\sqrt{B_0/B}\le H_*F^{5/9}\le B/2.
+\]
+Keep the old witness only for the following cross-count argument.
+Its loaded vertices remain nonhubs, and their loaded incidences into hubs
+increase as the threshold decreases. Hence, for all large $F$,
+\[
+ c\ge c_0-Q_{0,w}\ge F^{4/3}/24,\qquad
+ P\le\frac{h^2}{2\sqrt c}\le3H_*^2F^{4/9}.
+\]
+This uses $Z_0$ to bound a graph parameter, not as a second credit in
+\eqref{addslack}. The witness supplies no matching mass to the new schedule.
+
+Fix a fresh original optimum, always restricted by original degree, and use
+$D=F^{1/3}s$, $1\le s\le F^{2/9}$ and $Q=4$.
+Assuming only $f\ge F/2$, Cauchy and $U\le R$ give
+$\tau\ge f/R\ge F^{1/3}/6$, and thus
+\[
+ r_*\ge F^{1/3}/(288s)\ge F^{1/9}/288,\qquad
+ \eta=T_0^{-1/2}F^{-1/9}\sqrt s\le1/8.
+\]
+For all sufficiently large $F$, $r_*\ge32$, $\omega\le1/2$ and
+$1-4\eta\ge1/2$, uniformly over this whole range. Moreover
+\[
+ \epsilon_*\le432sF^{1/3}
+       +4(288s)^{3/2}T_0^{-1/2}F^{2/9}.
+\]
+Each term is bounded by a fixed constant times $F^{4/9}\sqrt s$.
+The same holds for $P$ and $2\sqrt{DB}/\beta$.
+Consequently, for one absolute $C_E$,
+\[
+ 0\le E\le3\ell F^{-1/3}+C_EF^{4/9}\sqrt s,
+ \qquad \ell=F-f.
+\]
+The proof of \eqref{tailR} applies to \eqref{addslack}, with
+$1-4\eta\ge1/2$ replacing $A_0$; its tail coefficient is still at most
+$279936F^{2/3}$. Also $\tau\le36F^{1/3}$.
+
+Initialize this new restriction directly at
+$D_0=F^{5/9}=F^{1/3}s_0$, $s_0=F^{2/9}$.
+Degree counting gives $\ell_0\le36F^{7/9}$.
+Choose $G\ge10^6(1+C_E)$ and $A_1=G^4$.
+For $s_{\rm next}\ge288$, the tail estimate and the last slack bound imply,
+with $L=\ell/F^{7/9}$,
+\[
+ L_{\rm next}\le(1+G/s_{\rm next})L
+                            +G\sqrt s/s_{\rm next}.
+\]
+Indeed the coefficients before choosing $G$ are $839808$ and $279936C_E$.
+For $F\ge A_1^9$, start at $s_0\ge A_1^2$, repeatedly replace $s$ by
+$s^{2/3}$ while $s>A_1^{3/2}$, then append $A_1$.
+The finite geometric-sum argument used for \eqref{halfrecurrence} gives
+$\sum1/s_{\rm next}<3/A_1$, $G\sum\sqrt s/s_{\rm next}<3$ and
+amplification less than three. Thus every valid prefix has $L<117$.
+This validates $f\ge F/2$ inductively, since
+$117F^{7/9}<F/2$ for all sufficiently large $F$.
+All earlier loss is included in $L$; the old witness's mass is never inserted.
+
+At the final $s=A_1$, rearrange the exact slack definition and retain
+its nonpositive $-E$ term to obtain
+\[
+ K_*F^{2/3}-R
+ \le3\ell F^{-1/3}+\epsilon_*+P+2\sqrt{DB}/\beta-E
+ \le[351+C_E\sqrt{A_1}]F^{4/9}.
+\]
+All thresholds above are finite and absolute, and the schedule is finite
+for each graph with bounds uniform in its length. Increase the absolute
+coefficient to cover the remaining bounded interval of $F$ using $R\ge0$;
+$F=0$ is immediate. This proves the theorem.
+\end{proof}
 
 \section{Why the power cannot be lowered}
 For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.

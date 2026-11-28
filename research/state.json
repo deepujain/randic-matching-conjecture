@@ -1,5 +1,5 @@
 {
-  "round": "overnight checkpoint19",
+  "round": "overnight checkpoint20",
   "status": "active_overnight_campaign",
   "publication_priority": "unconfirmed",
   "independent_agent_review": "passed",
@@ -53,7 +53,7 @@
     "additive_constant": "185/6 conservative, not optimal",
     "reviewed_supplement": "H >= sqrt(8F)-185/6",
     "additive_constant_interval": "31/8 <= optimal C <= 185/6",
-    "paper_status": "Fourteen-page PDF includes complete direct-row square-root remainder and unchanged finite harmonic threshold proof",
+    "paper_status": "Seventeen-page PDF adds full four-ninths Randi\u0107 proof; finite harmonic threshold7,777,636 unchanged",
     "restricted_family": "Exact31/8 for matching core even a>=b+1, arbitrary hubs and independent satellites",
     "conditional_degree_class": "Exact31/8 if b>=3 selected vertices have degree>=4b^2 and complement internal maximum degree<=b^2; arbitrary internal edges and cross neighborhoods",
     "universal_asymptotic_deficit": "Sharp31/8 for limsup(sqrt(8F)-H) and limsup(2sqrt(r)-H)",
@@ -64,9 +64,9 @@
     "local_positive_reduction": "Outside fixed saturated optimum support, independent false-twin module of degree k<=4 and size>=k+1 guarantees same-F nonincreasing deletion; strict for k>=1",
     "degree_five_boundary": "Failed protected degree-five twin deletion requires witness degree>=34 and more than half degree-two neighbors; no global low-deficit implication"
   },
-  "randic_asymptotic": "Sharp R>=3/2^(1/3) F^(2/3)-O(F^(1/2)); absolute constant, complete fourteen-page manuscript with simpler direct loaded-row proof",
+  "randic_asymptotic": "Sharp R>=3/2^(1/3) F^(2/3)-O(F^(4/9)); absolute constant, complete seventeen-page manuscript with additive matching-gap/surplus payment and fresh finite schedule",
   "randic_stability": "Necessary endpoint-degree concentration and specified cross edges within o(c) symmetric difference of one complete bipartite graph; not full-graph classification; cross-rectangle side sizes asymptotic to2^(1/3)F^(1/3),2F",
   "randic_restricted_correction": "O_(Q,d)(F^(1/3)) for fractional-perfect n-vertex cores of average internal degree<=Q, arbitrary1<=b<=n hubs and at mostd missing hub neighbors per core vertex, Q,d fixed",
   "randic_growing_average_core": "Absolute one-third correction with coefficient1 on(2F)^(1/3) under explicit unused-core payment; sufficient b>=4,n>=b^3,K<=b^2/4",
-  "randic_finite_frontier": "Actual-neighbor same-surplus identity and finite3/5 small-branch selector independently audited; no improved universal exponent yet"
+  "randic_finite_frontier": "Actual-neighbor aggregate payment independently audited, universal4/9schedule has two audits; improved hub/residual harmonic notes separate"
 }
