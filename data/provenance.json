@@ -1,0 +1,10 @@
+{
+  "source": "https://www.lamsade.dauphine.fr/~cazenave/papers/preuves_spectrales.zip",
+  "paper": "https://arxiv.org/abs/2611.03879v1",
+  "entry": "preuves_spectrales/index_conjectures.csv",
+  "entry_sha256": "0fe17238cd725ea6237bb24d18c6da48e9d17488b26d79c682ed8c8bcad46aec",
+  "entry_crc32_validated": true,
+  "archive_download": "Partial ZIP download; selected entry complete and CRC checked. Full archive not retained or validated.",
+  "row_count": 305755,
+  "open_rows": 14150
+}

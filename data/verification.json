@@ -1,0 +1,33 @@
+{
+  "arithmetic": "exact integers, fractions, and F_101; no floating point",
+  "review_status": "Two algorithms in one authored program; no independent human or proof-assistant review claimed",
+  "witnesses": [
+    {
+      "k": 36,
+      "vertices": 72,
+      "edges": 666,
+      "integer_inverse_rank": 72,
+      "mod_101_rank": 72,
+      "randic_exact": "47/2",
+      "three_randic_exact": "141/2",
+      "rank_minus_three_randic": "3/2",
+      "refutes_1128_and_equivalent_6055": true,
+      "witness_sha256": "909f4499469ead7918812bec153b0a3a13835d81c23c67ed0659f0f649fcffa0"
+    },
+    {
+      "k": 144,
+      "vertices": 288,
+      "edges": 10440,
+      "integer_inverse_rank": 288,
+      "mod_101_rank": 288,
+      "randic_exact": "167/2",
+      "three_randic_exact": "501/2",
+      "rank_minus_three_randic": "75/2",
+      "refutes_1128_and_equivalent_6055": true,
+      "refutes_6072": true,
+      "sqrt2_comparison_rational": "242/167",
+      "sqrt2_comparison_squared": "58564/27889",
+      "witness_sha256": "a937f08295ae301b696029e3bf5e66f1579cd85023a7bbb6db5bdf99a834f914"
+    }
+  ]
+}
