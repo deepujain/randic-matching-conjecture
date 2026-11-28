@@ -104,18 +104,18 @@
   "max_numerical_processes": 2,
   "roles": {
     "classical_equivalents": {
-      "assignment": "25min symbolic harmonic small-hub frontier exploration",
-      "report": "research/overnight-harmonic-small-hub-frontier.md",
+      "assignment": "25min explore alternate harmonic greedy stopping schedules",
+      "report": "research/overnight-harmonic-stopping-schedule.md",
       "state_at_dispatch": "running"
     },
     "fresh_referee": {
-      "assignment": "25min zero-one rectangle stability exploration from spectralrankone",
-      "report": "research/overnight-randic-rectangle-stability.md",
+      "assignment": "25min independent finite-stage adaptive iteration audit",
+      "report": "research/overnight-randic-iterated-remainder-review.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "20min Randi\u0107 finite-remainder frontier exploration",
-      "report": "research/overnight-randic-remainder-frontier.md",
+      "assignment": "20min bounded source comparison of new binary rectangle lemma, at most2newqueries",
+      "report": "research/overnight-rectangle-priority.md",
       "state_at_dispatch": "running"
     }
   },
@@ -149,7 +149,11 @@
     "Finite31/8 for disjoint positive-degree regular cores completely joined to hubs whena>=b+K, including odd core order",
     "Nonregular fractional-perfect-core surplus certificate and sufficient classK<=b\u00b2,a>=2b\u00b2+b-1; exact designated-envelope obstruction",
     "Sharp Randi\u0107 remainder improved toabsolute O(F^(4/7)); two independent audits",
-    "Necessary near-sharp endpoint degree concentration for any chosen optimal fractional matching and originalcrossmatrix relativeFrobenius rankone"
+    "Necessary near-sharp endpoint degree concentration for any chosen optimal fractional matching and originalcrossmatrix relativeFrobenius rankone",
+    "Strict harmonic31/8 for F>=44180100 via terminal greedy count51; independent audit",
+    "Zero-one rectangle lemma with symmetric-difference <=4g-2g\u00b2/c; yields cross-only complete-bipartite edit stability for sharp sequences",
+    "Retained positive unused-credit certificate valid at zero cross count, with explicit Cauchy/AMGM debts and finite weighted tail",
+    "Adaptive two-stage sharp Randi\u0107 error O(F^(64/117)); two independent exact-source audits, all original matching mass counted"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -165,11 +169,11 @@
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 108,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-12.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-13.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T10:31:06.691027+00:00",
+  "updated_at_utc": "2026-11-28T11:01:39.341658+00:00",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -210,13 +214,18 @@
     "research/overnight-harmonic-nonregular-envelope-review.md",
     "research/overnight-harmonic-threshold-improvement-review.md",
     "research/overnight-randic-sharp-stability-review.md",
-    "research/overnight-randic-sharp-stability-second-review.md"
+    "research/overnight-randic-sharp-stability-second-review.md",
+    "research/overnight-harmonic-small-hub-frontier-review.md",
+    "research/overnight-randic-rectangle-stability-review.md",
+    "research/overnight-randic-remainder-frontier-review.md",
+    "research/overnight-randic-adaptive-remainder-review.md",
+    "research/overnight-randic-adaptive-remainder-second-review.md"
   ],
   "pending_integration": [
-    "Final manuscript/PDF consolidation of finite harmonic threshold,compression,coreextensions,and improved Randi\u0107 remainder/stability",
-    "Soft structure report/audit pending integration; no claim relies on it",
-    "Current bounded smallhub,rectangle,remainder explorations in progress"
+    "Final manuscript/PDF consolidation: finite harmonic44180100threshold,compression,coreclasses,adaptive64/117error,andcrossrectangle stability",
+    "Soft structure report/audit pending integration; no new claim relies on it",
+    "Candidate finite-stage iterated remainder source d5d55c40 under independent audit; no endpoint8/15 theorem claimed"
   ],
-  "latest_published_checkpoint": "d40dc9e1b126804e1ff24dcb984185e139085031",
-  "last_pages_deployment": "success run46133727042 atd40dc9e1b126804e1ff24dcb984185e139085031"
+  "latest_published_checkpoint": "725c0dfbd8a8efb614070100d04c2b5bb1d40e83",
+  "last_pages_deployment": "queued run46135664653 at725c0dfbd8a8efb614070100d04c2b5bb1d40e83"
 }

@@ -1,5 +1,5 @@
 {
-  "round": "overnight checkpoint12",
+  "round": "overnight checkpoint13",
   "status": "active_overnight_campaign",
   "publication_priority": "unconfirmed",
   "independent_agent_review": "passed",
@@ -53,14 +53,14 @@
     "additive_constant": "185/6 conservative, not optimal",
     "reviewed_supplement": "H >= sqrt(8F)-185/6",
     "additive_constant_interval": "31/8 <= optimal C <= 185/6",
-    "paper_status": "Ten-page PDF proves sharp Randi\u0107 coefficient with3/5error and harmonic asymptotic31/8; improved4/7error,finite900millionthreshold,compressionandcoreextensions are reviewed supplements",
+    "paper_status": "Ten-page PDF retains sharp coefficient with3/5error; stronger64/117error,crossrectangle,andfinite44180100threshold are reviewed supplements",
     "restricted_family": "Exact31/8 for matching core even a>=b+1, arbitrary hubs and independent satellites",
     "conditional_degree_class": "Exact31/8 if b>=3 selected vertices have degree>=4b^2 and complement internal maximum degree<=b^2; arbitrary internal edges and cross neighborhoods",
     "universal_asymptotic_deficit": "Sharp31/8 for limsup(sqrt(8F)-H) and limsup(2sqrt(r)-H)",
     "asymptotic_additive_interval": "Exactly31/8; both upper theorem and fullrank matching lower sequence proved",
-    "eventual_finite": "H>sqrt(8F)-31/8 forF>=9*100^4=900000000",
+    "eventual_finite": "H>sqrt(8F)-31/8 for F>=44180100",
     "bounded_mass_compression": "Same F, no larger H, at most B(2F) vertices; impractical finite reduction"
   },
-  "randic_asymptotic": "Sharp R>=3/2^(1/3) F^(2/3)-O(F^(4/7)); two independent audits; priorPDF contains3/5error",
-  "randic_stability": "Sharp-sequence endpointdegree concentration and specifiedcrossmatrix relativeFrobeniusrankone; necessary only"
+  "randic_asymptotic": "Sharp R>=3/2^(1/3) F^(2/3)-O(F^(64/117)); two independent audits; current PDF retains earlier3/5error",
+  "randic_stability": "Necessary endpoint-degree concentration and specified cross edges within o(c) symmetric difference of one complete bipartite graph; not full-graph classification"
 }
