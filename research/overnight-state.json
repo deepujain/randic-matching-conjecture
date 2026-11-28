@@ -104,18 +104,18 @@
   "max_numerical_processes": 2,
   "roles": {
     "classical_equivalents": {
-      "assignment": "20 minute independent hub-loss frontier audit; symbolic only",
-      "report": "research/overnight-randic-hub-loss-frontier-review.md",
-      "state_at_dispatch": "running"
+      "assignment": "Cover-frontier independent audit completed; awaiting next independent bounded review",
+      "report": "research/overnight-harmonic-cover-frontier-review.md",
+      "state_at_dispatch": "completed"
     },
     "fresh_referee": {
-      "assignment": "25 minute half-integral cover harmonic frontier exploration; symbolic only",
-      "report": "research/overnight-harmonic-cover-frontier.md",
+      "assignment": "25 minute finite joint hub-loss and loaded cross-incidence exploration; symbolic only",
+      "report": "research/overnight-randic-joint-incidence.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "25 minute endpoint certificate improvement or precise barrier; symbolic only",
-      "report": "research/overnight-randic-endpoint-barrier.md",
+      "assignment": "25 minute controlled harmonic local-compression exploration; symbolic only",
+      "report": "research/overnight-harmonic-local-compression.md",
       "state_at_dispatch": "running"
     }
   },
@@ -156,7 +156,11 @@
     "Adaptive two-stage sharp Randi\u0107 error O(F^(64/117)); two independent exact-source audits, all original matching mass counted",
     "Finite fixed-stage R remainder O_epsilon(F^(8/15+epsilon)); complete proof integrated in thirteen-page paper",
     "Strict harmonic31/8 for F>=7777636; complete finite proof integrated in paper",
-    "Near-sharp original cross-rectangle side sizes asymptotic to2^(1/3)F^(1/3) and2F; cross-only conclusion"
+    "Near-sharp original cross-rectangle side sizes asymptotic to2^(1/3)F^(1/3) and2F; cross-only conclusion",
+    "Absolute uniform endpoint R>=K_*F^(2/3)-O(F^(8/15)); two source audits and integrated proof",
+    "Finite O_Q(F^(1/3)) Randi\u0107 correction for bounded-average-degree fractional-perfect cores completely joined to b<=n arbitrary hubs",
+    "Original hub-volume alternative and zero-cost hub payment obstruction; no exponent improvement",
+    "Scalar payment and separate-envelope8/15 barrier; no graph-theoretic8/15 lower obstruction"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -172,11 +176,11 @@
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 108,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-14.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-15.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T11:38:36.484788+00:00",
+  "updated_at_utc": "2026-11-28T12:02:50.095241+00:00",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -228,14 +232,20 @@
     "research/overnight-harmonic-stopping-schedule-review.md",
     "research/overnight-randic-rectangle-side-sizes-review.md",
     "research/overnight-manuscript-quantitative-randic-review.md",
-    "research/overnight-manuscript-finite-harmonic-review.md"
+    "research/overnight-manuscript-finite-harmonic-review.md",
+    "research/overnight-randic-endpoint-remainder-review.md",
+    "research/overnight-randic-endpoint-remainder-second-review.md",
+    "research/overnight-randic-core-correction-review.md",
+    "research/overnight-randic-hub-loss-frontier-review.md",
+    "research/overnight-randic-endpoint-barrier-review.md",
+    "research/overnight-manuscript-endpoint-review.md",
+    "research/overnight-manuscript-endpoint-second-review.md"
   ],
   "pending_integration": [
-    "Uniform endpoint8/15 source93338550 has two PASS audits; lead manuscript integration pending",
-    "Hub-loss frontier candidate pending independent audit",
-    "Compression, extended core classes and cross-rectangle structure remain supplements",
+    "Cover rigidity source390cdc8b has independent PASS audit266d1816; lead read complete, publication deferred alongside local compression frontier",
+    "Core correction, hub alternative, endpoint barrier and earlier structural results are supplements; endpoint now in paper",
     "Soft structure reports pending integration; no new claim relies on them"
   ],
-  "latest_published_checkpoint": "ef425085cde971cda100e5a60295d13afee92368",
-  "last_pages_deployment": "Checkpoint13 ef425085 successfully deployed by run46138047670; checkpoint14 publication pending"
+  "latest_published_checkpoint": "933eda65566c624e7da993609c8a3ec66eca621a",
+  "last_pages_deployment": "Checkpoint14 successfully deployed by run46140906855 at933eda65566c624e7da993609c8a3ec66eca621a"
 }
