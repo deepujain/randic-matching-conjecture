@@ -20,8 +20,10 @@ The constants one and two are sharp uniformly, by a single edge; explicit
 families show that the power $3/2$ cannot be lowered. We also prove
 $R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}$.
 A paid-edge comparison further proves the sharp asymptotic coefficient
-$R\ge(3/2^{1/3})F^{2/3}-O(F^{4/9})$
-with an absolute constant, via uniformly controlled finite adaptive iteration.
+$R\ge(3/2^{1/3})F^{2/3}-O_\varepsilon(F^{1/3+\varepsilon})$
+for every fixed $\varepsilon>0$, via finite adaptive iteration with
+constants depending on $\varepsilon$. The uniform one-third endpoint
+remains open.
 The constant-one statement implies the stronger value suggested after
 Conjecture 9 in the inspected 2024 version of Akbari et al.
 For the ordinary harmonic index $H$, a degree-prefix argument gives
@@ -680,6 +682,389 @@ for each graph with bounds uniform in its length. Increase the absolute
 coefficient to cover the remaining bounded interval of $F$ using $R\ge0$;
 $F=0$ is immediate. This proves the theorem.
 \end{proof}
+
+% Insert after the proof of Theorem \ref{fourR}; all notation agrees with
+% the finite additive payment leading to \eqref{addslack}.
+\begin{lemma}[Reserved cross index and all threshold hubs]\label{allhubR}
+In the setting of \eqref{addslack}, assume $c>0$, $f>0$,
+$1\le D<B$, $4\eta\le1$ and $\beta>0$. Let $\mathcal M$ be the
+cross zero-one matrix, with rows $H_0$ and columns $N$, and put
+\[
+ g_{\rm sp}=c-\sigma^2\ge0,\qquad
+ C_u=\sum_{v:\,uv\text{ cross}}\ell_v.
+\]
+Then the same slack in \eqref{addslack} satisfies the stronger simultaneous
+bound
+\begin{equation}\label{addslackspectral}
+ E\ge(1-4\eta)g+\frac{2f^2(J+Q_0)}{Y^2}
+                  +\frac{\lambda_Hg_{\rm sp}}{2\sqrt c}\ge0.
+\end{equation}
+Let $k$ be the maximum $c_v$ over positive-load columns, taking $k=0$
+if there is no positive-load cross incidence. Choose $I\subseteq H_0$
+to be $k$ rows of greatest $C_u$. Then
+\[
+ k\le\max\{0,\lfloor D\rfloor-1\},\qquad
+ \sum_{u\notin I}C_u\le g_{\rm sp}.
+\]
+Define
+\[
+ X_{IL}=\sum_{\substack{u\in I,\ v\in N\\uv\in E}}
+              \frac{\ell_v}{\sqrt{d_uc_v}},\qquad
+ X_{\rm rest}=\widetilde X-X_{IL},\qquad
+ C_{\rm rest}=1+\frac{Y^2}{f^2\sqrt c}+\frac4{\lambda_H}.
+\]
+All edge denominators here are positive. The remainder includes every full
+modified cross row outside $I$, and
+\begin{equation}\label{reservedcrossbound}
+ 0\le X_{\rm rest}\le C_{\rm rest}E.
+\end{equation}
+If additionally $h\le B/2$, then every original threshold hub is counted by
+\begin{equation}\label{allhubbound}
+ h\le k+\sqrt2\,C_{\rm rest}E
+       \le D+\sqrt2\,C_{\rm rest}E.
+\end{equation}
+The actual surplus also satisfies
+\begin{equation}\label{actualsurplusupper}
+ Z\le\frac{2E}{\beta}+\frac{4\sqrt{DB}}{\beta^2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Since $c>0$, also $\sigma>0$. The degree-vector estimate already used
+above gives $\widetilde X\ge\lambda_Hc/\sigma$. Applying
+$(1-t)^{-1/2}\ge1+t/2$ with $t=g_{\rm sp}/c$ gives
+\[
+ \widetilde X+R_{HH}
+ \ge\sqrt c-P+\frac{\lambda_Hg_{\rm sp}}{2\sqrt c}.
+\]
+Indeed $1-\lambda_H\le e_H/c$, and clipping the allowance to
+$P=(e_H/\sqrt c-R_{HH})_+$ only weakens that lower bound.
+The original paid inequality before square completion is
+\begin{equation}\label{reservedpreledger}
+ R+\epsilon_*\ge\frac{f^2}{T}+(1-4\eta)g
+                       +\widetilde X+R_{HH}+\beta Z.
+\end{equation}
+Inserting the last hub estimate and repeating the same surplus completion
+and scalar minimization proves \eqref{addslackspectral}. In particular,
+\begin{equation}\label{reserveddebts}
+ Q_0\le\frac{EY^2}{2f^2},\qquad
+ g_{\rm sp}\le\frac{2\sqrt c\,E}{\lambda_H}.
+\end{equation}
+
+We prove the weighted top-row assertion directly. Every positive-load
+vertex has an internal matching neighbor, so its original degree is at
+least $c_v+1$; this proves the bound on $k$. Put
+$V_\ell=\mathcal M\operatorname{diag}(\sqrt{\ell_v})$ and omit its
+zero-load columns. On the remaining columns use the positive vector
+$t_v=\sqrt{\ell_v}$. Direct multiplication gives
+\[
+ \frac{[(V_\ell^{\mathsf T}V_\ell)t]_v}{t_v}
+       =\sum_{u:\,uv\in E}C_u\le\sum_{u\in I}C_u,
+\]
+since that column has at most $k$ neighbors. Conjugation by the positive
+diagonal matrix with entries $t_v$ bounds the spectral radius by the
+maximum row sum, hence
+$\|V_\ell\|_2^2\le\sum_{u\in I}C_u$.
+If there are no such columns, this assertion is immediate.
+Furthermore
+\[
+ \mathcal M\mathcal M^{\mathsf T}-V_\ell V_\ell^{\mathsf T}
+   =\mathcal M\operatorname{diag}(1-\ell_v)\mathcal M^{\mathsf T}
+   \succeq0
+\]
+has trace exactly $Q_0$, so its largest eigenvalue is at most $Q_0$.
+Consequently
+\[
+ \sigma^2\le\sum_{u\in I}C_u+Q_0,\qquad
+ c=Q_0+\sum_uC_u,
+\]
+which proves $\sum_{u\notin I}C_u\le g_{\rm sp}$, including zero rows
+and partial loads. Set
+\[
+ C_I=\sum_{u\in I}C_u,\qquad
+ \mathcal Q_I=c-C_I
+    =Q_0+\sum_{u\notin I}C_u\le Q_0+g_{\rm sp}.
+\]
+
+If $C_I>0$, weighted reciprocal Cauchy gives
+\[
+ X_{IL}\ge\frac{C_I^2}
+ {\displaystyle\sum_{\substack{u\in I,\ v\in N\\uv\in E}}
+                         \ell_v\sqrt{d_uc_v}}.
+\]
+The denominator is $x^{\mathsf T}\mathcal M y$, where
+$x_u=\mathbf1_I(u)\sqrt{d_u}$ and $y_v=\ell_v\sqrt{c_v}$.
+Since
+\[
+ \|x\|_2^2\le c+2e_H,\quad \|y\|_2^2\le c,\quad
+ \|\mathcal M\|_2\le\sqrt c,
+\]
+it is at most $c\sqrt{c+2e_H}$. Thus
+\[
+ X_{IL}\ge\lambda_H\sqrt c(C_I/c)^2
+        \ge\lambda_H\sqrt c
+                      -\frac{2\lambda_H\mathcal Q_I}{\sqrt c}.
+\]
+For $C_I=0$ the last inequality follows from nonnegativity, without a
+zero-over-zero quotient. Add the original $R_{HH}$ and use
+$1-\lambda_H\le e_H/c$ once to obtain
+\[
+ X_{IL}+R_{HH}\ge\sqrt c-P-\frac{2\mathcal Q_I}{\sqrt c}.
+\]
+Insert this estimate into \eqref{reservedpreledger}, retaining
+$X_{\rm rest}$. The same surplus square and scalar minimum now give
+\[
+ E\ge(1-4\eta)g+\frac{2f^2(J+Q_0)}{Y^2}
+                         +X_{\rm rest}-\frac{2\mathcal Q_I}{\sqrt c}.
+\]
+Hence \eqref{reserveddebts} implies
+\[
+ X_{\rm rest}\le E+\frac{2(Q_0+g_{\rm sp})}{\sqrt c}
+                    \le C_{\rm rest}E.
+\]
+These are simultaneous inequalities for the same actual slack; substituting
+upper bounds for its debts does not retain them again as positive credit.
+In both derivations $R_{HH}$ is paid once through $P$, and the same surplus
+is used once with its already reduced coefficient $\beta$.
+
+For the hub count, write $a_u=d_N(u)$ and $p_u=d_{H_0}(u)$.
+If $h\le B/2$, simplicity and the original threshold give
+\[
+ a_u>B-h+1\ge B/2\ge h,\qquad d_u=a_u+p_u\le2a_u.
+\]
+Every cross column has $c_v\le h$, so each entire modified cross row is
+at least
+\[
+ \frac{a_u}{\sqrt{d_uh}}\ge\sqrt{\frac{a_u}{2h}}
+                            \ge\frac12\sqrt{\frac Bh}.
+\]
+Here $h>0$ follows from $c>0$. All $h-k$ rows outside $I$ are wholly
+contained in $X_{\rm rest}$. Therefore
+$h-k\le2\sqrt{h/B}\,X_{\rm rest}\le\sqrt2 C_{\rm rest}E$,
+proving \eqref{allhubbound}.
+
+Finally, before completing the surplus square, the original paired hub
+payment and $f^2/T+\sqrt Y\ge K_*f^{2/3}$ imply
+\[
+ E\ge\beta Z+\frac{2L_0}{\beta}-\frac{S_0}{\sqrt Y}
+   \ge\beta Z+\frac{2L_0}{\beta}-\sqrt{8L_0Z}
+   =\left(\sqrt{\beta Z}-\sqrt{\frac{2L_0}{\beta}}\right)^2,
+ \qquad L_0=\sqrt{DB}.
+\]
+Taking square roots and using $(x+y)^2\le2x^2+2y^2$ proves
+\eqref{actualsurplusupper}. This bounds the actual same surplus and does
+not restore its spent fraction $\omega Z$.
+\end{proof}
+
+\subsection{Every fixed exponent above one-third}
+The preceding structural witness can be regenerated with a smaller error
+exponent. All constants below may depend on the fixed exponent.
+\begin{theorem}\label{epsilonR}
+For every $\varepsilon>0$ there is a finite constant $C_\varepsilon$ such
+that every finite simple graph satisfies
+\[
+ R\ge K_*F^{2/3}-C_\varepsilon F^{1/3+\varepsilon}.
+\]
+\end{theorem}
+\begin{proof}
+We prove a finite interface improvement. As before, assume $F\ge1$ and
+$R\le K_*F^{2/3}<3F^{2/3}$, so $m\le18F^{4/3}$.
+Fix $0<\delta\le1/9$. Suppose an old feasible witness, above a fixed
+finite threshold, has fixed positive constants satisfying
+\begin{equation}\label{outerinterface}
+\begin{gathered}
+ D_o=d_oF^{1/3},\quad B_o=t_oF^{1/3+2\delta},\quad
+ c_o\ge c_*F^{4/3},\quad Q_{0,o}\le k_oF^{1+\delta},\\
+ Z_o\le z_oF^{1/3+\delta},\qquad h_o\le h_*F^{1/3+\delta}.
+\end{gathered}
+\end{equation}
+These are actual old quantities, used only to constrain the graph.
+The terminal state of Theorem~\ref{fourR} supplies this interface at
+$\delta=1/9$, after Lemma~\ref{allhubR}: its $E$ and $\sqrt{DB}$ are
+$O(F^{4/9})$, giving actual $Z_o=O(F^{4/9})$ and
+$Q_{0,o}=O(F^{10/9})$. Its preexisting $h_o=O(F^{5/9})$ and
+$c_o\ge F^{4/3}/24$ first establish $\lambda_H\ge1/\sqrt2$
+for large $F$, and only then the lemma sharpens $h_o$ to $O(F^{4/9})$.
+Thus $c_*=1/24$ is admissible at this initial stage.
+
+Put
+\[
+ d=2\delta/3,\quad e=1/3+d,\quad b=1/3+2d,\quad
+ a_0=2/3-d,\quad M_\ell=2/3+d.
+\]
+In particular $0<d\le2/27$, $a_0>b$, and $4d\le e$.
+Choose a fixed multiplier
+\[
+ T_0\ge\max\{64,2d_o,4h_*,(128z_o\sqrt{t_o})^{2/3}\},\qquad
+ B_{\rm low}=T_0F^b,
+\]
+and set $H_*=h_*+32z_o\sqrt{t_o/T_0}\le T_0/2$.
+Require $F^d\ge T_0/t_o$. Then $D_o<B_{\rm low}\le B_o$ and
+$B_{\rm low}\ge4h_o$, the latter because $b-(1/3+\delta)=\delta/3>0$.
+Every newly admitted old nonhub has more than half its original degree
+inside the old nonhub set. Its own old $Z_o$ summand exceeds
+$\sqrt{B_{\rm low}}/(32\sqrt{B_o})$. Distinct summands therefore count
+all the new vertices and give
+\[
+ h(B_{\rm low})\le h_o+32Z_o\sqrt{B_o/B_{\rm low}}
+ \le H_*F^b\le B_{\rm low}/2,
+\]
+using $1/3+\delta+((1/3+2\delta)-b)/2=b$.
+No old surplus is added as credit to any new payment.
+
+For every admitted current cutoff $F^{1/3}\le D\le F^{a_0}$, use
+\[
+ B(D)=\max\{64D,B_{\rm low}\},\qquad
+ B_{\max}=(T_0+64)F^{a_0}.
+\]
+Threshold monotonicity gives $h(B(D))\le B(D)/2$.
+Old loaded vertices remain nonhubs. A threshold increase can remove
+old loaded incidences only from at most $h_o$ old hub rows, each of
+original degree at most $B_{\max}$; a decrease removes none.
+Consequently, uniformly in $D$,
+\begin{equation}\label{outercross}
+ c(B(D))\ge c_o-Q_{0,o}-h_oB_{\max}\ge c'F^{4/3},
+ \qquad c'=c_*/2,
+\end{equation}
+provided
+\[
+ F^{1/3-\delta}\ge4k_o/c_*,\qquad
+ F^{1/3-\delta+d}\ge4h_*(T_0+64)/c_*.
+\]
+Both exponents are positive. This proves cross positivity before
+any new slack is used, including at thresholds above $B_o$.
+Simplicity also gives the uniform paired allowance
+\[
+ P\le\frac{h(B_{\rm low})^2}{2\sqrt c}
+ \le p_*F^{4d}\le p_*F^e,\qquad
+ p_*=H_*^2/(2\sqrt{c'}).
+\]
+
+Start a fresh original optimum and restrict this same optimum throughout
+this outer step. Write $\ell=F-f$ for its entire loss and $s=D/F^{1/3}$.
+Assuming $f\ge F/2$ before a current invocation, $B\ge64D$ gives
+$\eta\le1/8$, while $\tau\ge f/R\ge F^{1/3}/6$ gives
+\[
+ r_*\ge F^{2/3}/(288D)\ge F^d/288.
+\]
+Require $F^d\ge9216$. Thus $r_*\ge32$, $\beta\ge1/2$ and
+$1-4\eta\ge1/2$, throughout the admitted range. With $Q=4$,
+\eqref{addex} and $X\le R$ imply
+\[
+ \epsilon_*\le[432+288^{3/2}/2]D,\qquad
+ 2\sqrt{DB}/\beta\le32D+4\sqrt{T_0}F^e\sqrt s.
+\]
+Define fixed constants
+\[
+ C_D=464+288^{3/2}/2,\quad C_L=4\sqrt{T_0}+p_*,\quad
+ C_E=C_D+C_L,\quad J_*=279936C_E.
+\]
+The actual current slack and original mass loss obey
+\begin{equation}\label{outercost}
+ 0\le E\le3\ell F^{-1/3}+C_DD+C_LF^e\sqrt s.
+\end{equation}
+For $D\le F^b$, $D\le F^e\sqrt s$, so the last two terms are at most
+$C_EF^e\sqrt s$. The tail proof of \eqref{tailR} still has coefficient
+at most $279936F^{2/3}$, and $\tau\le m/f\le36F^{1/3}$.
+Every next cutoff at least $288F^{1/3}$ is thus legitimate.
+
+Here the initial cutoff is larger than $F^b$, so preliminary restrictions
+must be paid. Let
+\[
+ N=\left\lceil(a_0-b)/d\right\rceil,\qquad
+ a_i=\max\{b,a_0-id\},\quad D_i=F^{a_i}\quad(0\le i\le N).
+\]
+This is a finite ladder for fixed $d$. Its last exponent is exactly $b$,
+and every decrement, including the last clipped one, is at most $d$.
+The initial restriction loses at most $2m/D_0\le36F^{M_\ell}$.
+At $D_i$, the non-$D$ cost in \eqref{outercost} has exponent
+$(a_i+b)/2\le a_i$. The next restriction therefore satisfies
+\[
+ \ell_{\rm next}\le
+ [1+839808F^{1/3-a_{i+1}}]\ell
+       +J_*F^{a_i+2/3-a_{i+1}}.
+\]
+Require $F^{2d}\ge839808$. Since $a_{i+1}\ge b$, the multiplicative
+increment is at most one and the next cutoff exceeds $288F^{1/3}$.
+Since $a_i-a_{i+1}\le d$, the forcing exponent is at most $M_\ell$.
+Thus the normalized \emph{total} original loss $L=\ell/F^{M_\ell}$
+satisfies $L_{\rm next}\le2L+J_*$, and every valid preliminary prefix obeys
+\[
+ L\le L_{\rm pre}:=2^N(36+J_*).
+\]
+No optimum is substituted inside this restriction sequence.
+
+At $D_N=F^b$ and below, the partition is fixed at $B_{\rm low}$.
+Put $G=10^6(1+C_E)$ and $A_1=G^4$, and require $F^d\ge A_1$.
+Then $s_N=F^{2d}\ge A_1^2$. The late normalized recurrence is
+\[
+ L_{\rm next}\le(1+G/s_{\rm next})L+G\sqrt s/s_{\rm next}.
+\]
+It uses $e+1/3=M_\ell$. Apply the same finite schedule
+$s\mapsto s^{2/3}$ until $s\le A_1^{3/2}$, then append $A_1$.
+The geometric sums used in Theorem~\ref{fourR} give
+\[
+ \sum1/s_{\rm next}<3/A_1,\qquad
+ G\sum\sqrt s/s_{\rm next}<3,\qquad
+ \prod(1+G/s_{\rm next})<3.
+\]
+Hence every valid late prefix has $L<L_{\rm fin}:=3(L_{\rm pre}+3)$.
+Require also $F^{1/3-d}\ge2L_{\rm fin}$.
+This validates the entire mass bootstrap: the seed loss is at most $F/2$;
+each valid preliminary step leaves loss at most $L_{\rm pre}F^{M_\ell}$,
+and each valid late step leaves loss at most $L_{\rm fin}F^{M_\ell}$,
+both at most $F/2$. Induction therefore licenses every invocation,
+including the terminal one. All other gates were proved uniformly first.
+
+At terminal $D=A_1F^{1/3}$, rearrange the exact slack, retain $-E$,
+then drop it by nonnegativity. Component costs and total loss give
+\[
+ K_*F^{2/3}-R\le C_{\rm new}F^e,\qquad
+ E\le C_{\rm new}F^e,\qquad
+ C_{\rm new}=3L_{\rm fin}+C_E\sqrt{A_1}.
+\]
+These are separate consequences of the actual slack definition.
+The same terminal witness has completion scale
+$\sqrt{A_1T_0}F^e$, so Lemma~\ref{allhubR} and the unloaded debt give
+\[
+ Z\le[4C_{\rm new}+16\sqrt{A_1T_0}]F^e,\qquad
+ Q_0\le5832C_{\rm new}F^{1+d}.
+\]
+Before applying the all-hub estimate, require
+$F^{2/3-4d}\ge H_*^2/c'$. The preexisting $h\le H_*F^b$ and
+\eqref{outercross} then give $h^2\le c$, hence
+$\lambda_H\ge1/\sqrt2$. Using the \emph{current} $c'$ in that lemma,
+\[
+ C_{\rm rest}\le1+11664/\sqrt{c'}+4\sqrt2,\qquad
+ h\le[A_1+2C_{\rm rest}C_{\rm new}]F^e.
+\]
+We have regenerated \eqref{outerinterface} with
+\[
+ \delta_{\rm new}=d=2\delta/3,\quad
+ t_{\rm new}=T_0,\quad d_{o,\rm new}=A_1,\quad
+ c_{*,\rm new}=c_*/2,
+\]
+and the displayed finite constants for $Q_0,Z,h$. In particular the
+cross coefficient is carried, not reset to its initial value.
+All threshold powers are positive, including $1/3-\delta$,
+$1/3-\delta+d$, $d$, $2d$, $1/3-d$ and $2/3-4d$.
+Their finite maximum with the old threshold gives a new fixed threshold.
+For the numerical bound, $R\ge0$ covers the remaining bounded $F$
+interval after enlarging the coefficient. The structural interface
+is needed only above its threshold.
+
+Starting at $\delta_0=1/9$, a fixed finite number $k$ of these proved
+implications gives $\delta_k=(2/3)^k/9$ and a finite constant $C_k$.
+Each step uses the old witness only for graph structure and proves all
+losses from a fresh original optimum separately. For fixed
+$\varepsilon>0$, choose a finite $k$ with $\delta_k\le\varepsilon$.
+Since nonempty graphs have $F\ge1$, this proves the theorem;
+$F=0$ is immediate.
+\end{proof}
+The constants and thresholds depend on $\varepsilon$. Already $N$ grows
+without bound as $d$ decreases and $L_{\rm pre}$ contains $2^N$.
+Taking $k$ to infinity proves no uniform $O(F^{1/3})$ endpoint.
+No choice $k=k(F)$, logarithmic endpoint error, or historical novelty
+is asserted here.
 
 \section{Why the power cannot be lowered}
 For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.

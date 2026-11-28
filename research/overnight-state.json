@@ -104,18 +104,18 @@
   "max_numerical_processes": 2,
   "roles": {
     "classical_equivalents": {
-      "assignment": "20 minute independent repeated-improvement audit when stable",
-      "report": "research/overnight-randic-repeated-hub-improvement-review.md",
+      "assignment": "Second independent uniform-constant frontier audit; fixed-epsilon manuscript audit complete",
+      "report": "research/overnight-randic-uniform-endpoint-frontier-second-review.md",
       "state_at_dispatch": "running"
     },
     "fresh_referee": {
-      "assignment": "20 minute second all-hub input audit, then independent repeated-improvement audit",
-      "report": "research/overnight-randic-next-hub-scale-second-review.md",
+      "assignment": "Independent uniform-constant frontier audit; integrated fixed-epsilon material audit complete",
+      "report": "research/overnight-randic-uniform-endpoint-frontier-review.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "25 minute repeated fixed-round improvement exploration, no endpoint inference",
-      "report": "research/overnight-randic-repeated-hub-improvement.md",
+      "assignment": "Bounded symbolic exploration of the next endpoint obstruction; stable quantitative source under separate audit",
+      "report": "research/overnight-randic-endpoint-next-obstruction.md",
       "state_at_dispatch": "running"
     }
   },
@@ -181,7 +181,8 @@
     "Seventeen-page manuscript integrates full four-ninths proof; native compiler and warning-free export passed, every rendered page inspected",
     "Reserved original cross index bounds all threshold hubs by D+C E under explicit h<=B/2 and positive volume hypotheses; general C depends on cross-volume coefficient",
     "Universal R>=K_*F^(2/3)-O(F^(11/27)) via old4/9 structural state, adaptive preliminary restrictions and complete fresh-optimum finite schedule; two continuation audits",
-    "Exact harmonic residual identity with explicit matching loss and recomputation inflation; conditional low-deficit exclusion only, inflation control unresolved"
+    "Exact harmonic residual identity with explicit matching loss and recomputation inflation; conditional low-deficit exclusion only, inflation control unresolved",
+    "For each fixed epsilon>0, universal R>=K_*F^(2/3)-C_epsilon F^(1/3+epsilon); complete finite interface regeneration with two exact continuation audits and integrated in a 21-page paper; uniform endpoint unproved"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -197,11 +198,11 @@
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 108,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-21.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-22.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T14:32:19.388615+00:00",
+  "updated_at_utc": "2026-11-28T14:42:00Z",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -289,14 +290,18 @@
     "research/overnight-randic-next-hub-scale-review.md",
     "research/overnight-randic-below-five-ninths-review.md",
     "research/overnight-randic-below-five-ninths-second-review.md",
-    "research/overnight-harmonic-residual-boundary-review.md"
+    "research/overnight-harmonic-residual-boundary-review.md",
+    "research/overnight-randic-next-hub-scale-second-review.md",
+    "research/overnight-randic-repeated-hub-improvement-review.md",
+    "research/overnight-randic-repeated-hub-improvement-second-review.md",
+    "research/overnight-manuscript-epsilon-review.md",
+    "research/overnight-manuscript-epsilon-second-review.md"
   ],
   "pending_integration": [
-    "Reviewed11/27 supplement promoted,17pagepaper4/9 unchanged pending final consolidation",
-    "Repeated outer-round proof is unreviewed exploration; do not infer endpoint by limit",
-    "Unclipped hub-credit has independent PASS report but lead integration pending; not used in11/27 proof",
-    "Soft-structure reports remain unintegrated; no claim relies on them"
+    "Twenty-one-page fixed-epsilon manuscript fully audited, compiled and rendered; current publication tracked separately",
+    "Uniform-constant quantitative candidate remains under two independent audits; no F-dependent iteration or endpoint claim promoted",
+    "Unclipped-hub and soft-structure reports remain unintegrated and unused"
   ],
-  "latest_published_checkpoint": "fb76af85703e528701e27cb54e3ed535953c571b",
-  "last_pages_deployment": "Checkpoint20 run46153644775 completed success atfb76af85703e528701e27cb54e3ed535953c571b"
+  "latest_published_checkpoint": "071d60e01f40b6093f934396f8306e0a2ca3da94",
+  "last_pages_deployment": "Checkpoint21 run46155513871 completed success at071d60e01f40b6093f934396f8306e0a2ca3da94"
 }
