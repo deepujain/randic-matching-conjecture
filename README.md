@@ -10,9 +10,9 @@ Let F be the maximum fractional matching mass, R the ordinary Randić index, H t
 
 The strongest reviewed Randić bound is
 
-\[
+$$
 R \ge \frac{3}{2^{1/3}}F^{2/3} - CF^{1/3}[\log(2+F)]^P,
-\]
+$$
 
 where C,P are fixed finite absolute constants, independent of the graph. The leading coefficient, approximately **2.38110**, is best possible. A known construction starts complete bipartite and adds a matching inside its larger part; the resulting graph can contain triangles. It also requires an error of at least order F^(1/3). **A bounded O(F^(1/3)) error is not established here.** The logarithmic factor is not proved necessary, and the constants are enormous and unoptimized. This is asymptotic proof progress, not a practical numerical estimate.
 
@@ -20,18 +20,18 @@ where C,P are fixed finite absolute constants, independent of the graph. The lea
 
 For the harmonic index, the paper proves
 
-\[
+$$
 H\ge\sqrt{8F}-185/6,\qquad
 H>\sqrt{8F}-31/8\quad\text{when }F\ge7{,}777{,}636.
-\]
+$$
 
 The universal asymptotic additive deficit is exactly **31/8**, attained in the limit by a connected full-rank family. The same asymptotic constant holds for 2√r−H. The bound with constant 31/8 at every smaller finite mass remains unproved here. The best constant valid at **all** finite masses lies between 31/8 and 185/6.
 
 The shorter [constant-one proof](CONSTANT-ONE.md) supplies useful uniform bounds:
 
-\[
+$$
 R\ge F^{2/3},\qquad \nu(G)\le R^{3/2},\qquad r\le2R^{3/2}.
-\]
+$$
 
 Here ν is the maximum ordinary matching size. A single edge attains the uniform constants one and two. Families with r of order t³ and R of order t² show that the power 3/2 cannot be lowered. For large rank the sharp asymptotic multiplier in r/R^(3/2) is (2/3)^(3/2), approximately 0.54433; this differs from the uniform constant two.
 

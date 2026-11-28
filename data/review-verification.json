@@ -171,21 +171,28 @@
     "harmonic_graph_unchanged": true
   },
   "document_sha256": {
-    "README.md": "d53e605e0dc08d5e550510a229bc01ec7224447d0e3cdf98c7d928a589418b5a",
+    "README.md": "b916f09b8c790a05950d6ba4eb1e5a5dd326a8352f005c839f3c8f636cc576df",
     "CLAIMS.md": "434876f9581b8686f74f469c2a68b460261bd1d494a5f60fdfe7b23fb571debe",
     "HARMONIC-BOUND.md": "c0d1e5a0acc6f383a39e2f7aab584ec017991a01f56d05f641727ffbe57c2081",
     "STRONGER-RESULT.md": "cd4149af99b020702055b962a7c4eb454011e6c585a9ac16c6bb2480b3077fd7",
     "UPPER-BOUND.md": "1abfd9f7ac676732b9edde930b333c641fa892ff15b629a6c0da9b434f5b59b5",
     "research/README.md": "570530b21d08f09074c812b1399b8c332fa8256559e980ace8c0cd1a2b6be07c",
-    "research/FULL-REVIEW.md": "9aa1ec156a647098393d0cd3768eba02724bdb30615bd6de4d3da4d50e07ec33",
+    "research/FULL-REVIEW.md": "2e6bacab5c688534464cffbe08af44ec1ff0784261bd213fa38e76ff47eeab55",
     "research/FULL-REVIEW-PLAN.md": "da59a37b0e362530218b939e107d22c2a83ea9e635187b99d2276462f31a0ca8",
     "research/full-review-coverage.json": "554de64b2275a127df7e32e26b0647084261c8ca5910014f0a00bdd63bdf7216",
     "research/full-review-code-docs.md": "e86343e70f959f43985155ff9795b608d27673c9f6f2fcf552dfdeb6dcc15987",
     "research/full-review-harmonic-framing.md": "21fd431ba4e05fa4db5e848157773bdf1d004a8a07f75e0bfc7c66bb813680a2",
     "research/full-review-postedit-code.md": "74be725cc26ef90014d93a31527c7daa2e12640b17b67fbdf04642b926d6fc48",
-    "research/full-review-postedit-framing.md": "3c5e4c4dea92c359f47965e2ea9a33f7802ec138c43210192b7c0d59c9f9c6be",
+    "research/full-review-postedit-framing.md": "ebf98cdcb4a1d7a332a518a60ea2ca23a40de261d3776e557792667e5e1ed7fc",
     "research/full-review-postedit-math.md": "832b33ae715b20a9f725c883053d9e0913ff40077adc76c62b6d3bbe573694d7",
     "research/full-review-quantitative.md": "0655d33af128a8f61046ed46f221be4a4af0375f43e326533f38b14f97bba2b7",
     "research/full-review-randic-core.md": "e342e40f4448f10e5817a9e4988356a5bf392dd738e802ac8700c7b7a9bb2371"
+  },
+  "github_readme_render": {
+    "method": "GitHub Markdown API; mode=gfm; context=deepujain/graph-conjecture-lab",
+    "result": "Three display-math renderer elements; all formulas unchanged",
+    "display_math_renderer_count": 3,
+    "initial_defect": "Escaped bracket delimiters produced raw LaTeX paragraphs without math renderer elements",
+    "correction": "Replace only three display delimiter pairs with supported dollar delimiters"
   }
 }

@@ -41,3 +41,9 @@ SHA-256 recorded after inspection:
 | STRONGER-RESULT.md | cd4149af99b020702055b962a7c4eb454011e6c585a9ac16c6bb2480b3077fd7 |
 
 `git diff --check` passed for the current working diff during this inspection. No unresolved content correction was identified within this post-edit assignment. Receipt contents and rendered deliverables remain the lead's separate verification boundary.
+
+## README rendering addendum
+
+Compared the final README working diff against `89754cb`: exactly three display-math delimiter pairs changed from LaTeX bracket delimiters to `$$`. All mathematical expressions, surrounding prose and scope statements are unchanged. This focused presentation correction preserves the preceding content review. New README SHA-256: `b916f09b8c790a05950d6ba4eb1e5a5dd326a8352f005c839f3c8f636cc576df`.
+
+The lead reports that GitHub's real Markdown rendering endpoint now emits three display-math renderer elements; this delegate inspected the exact source diff and hash, without rerunning the remote renderer. No additional mathematical check was needed for the delimiter-only change.

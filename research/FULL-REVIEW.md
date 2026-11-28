@@ -56,3 +56,8 @@ The [current artifact manifest](../data/review-verification.json) records exact 
 The final26-page PDF compiled successfully in the native editor and exported with Tectonic without warnings. All26 rendered pages were inspected for clipping, references, equations and page transitions. The final website screenshot was inspected. The lead directly viewed the official Favaron-Mahéo-Saclé scan at printed14 and19, confirming the two-matched construction attribution and classical order inequality; the earlier delegate's source-access limit remains a historical statement about its own review.
 
 No theorem conclusion, leading coefficient, error exponent or finite threshold was changed. Historical source/PDF hashes and dated reports remain evidence for their own snapshots. Current publication is verified after committing, separately from this non-self-referential artifact manifest.
+
+
+## Final GitHub rendering correction
+
+Checking the actual GitHub-rendered README exposed one additional presentation defect: the three display equations using escaped bracket delimiters rendered as raw LaTeX paragraphs. Their mathematical content was intact, but the public rendering was poor. Only the three delimiter pairs were changed to GitHub-supported dollar delimiters. The real GitHub Markdown endpoint then emitted three display-math renderer elements. The framing reviewer inspected this focused change and appended the final README hash to its report. This correction changes no theorem, formula or prose. The manifest records the actual rendering check.
