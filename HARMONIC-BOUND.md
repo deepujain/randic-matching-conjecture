@@ -196,13 +196,13 @@ The [weighted matching route](research/overnight-harmonic-universal-route.md), w
 
 The private-leaf sequence satisfies this criterion, so 31/8 is exactly best possible within this degree-defined class. No proof that every potential extremal graph admits such a set is supplied. The all-graph bound and optimal-constant interval above remain unchanged.
 
-## 9. A smaller universal asymptotic additive error
+## 9. A preliminary universal asymptotic additive bound
 
 The [greedy degree argument](research/overnight-harmonic-degree-dichotomy.md), with an [independent audit](research/overnight-harmonic-degree-dichotomy-review.md), proves uniformly over all finite simple graphs that
 
     limsup_(F→infinity) [sqrt(8F)−H] <=13/2.
 
-Equivalently, for every epsilon>0 all graphs with sufficiently large F satisfy H≥sqrt(8F)−13/2−epsilon. The corresponding rank deficit has the same upper limit bound as r→infinity, because r≤2F. The exact private-leaf sequence gives a lower limit obstruction of 31/8. Thus the best asymptotic additive errors, for fractional matching or rank, lie in **[31/8,13/2]**.
+Equivalently, for every epsilon>0 all graphs with sufficiently large F satisfy H≥sqrt(8F)−13/2−epsilon. The corresponding rank deficit has the same upper limit bound as r→infinity, because r≤2F. The exact private-leaf sequence gives a lower limit obstruction of 31/8. This preliminary proof places the asymptotic additive errors in [31/8,13/2]; the next section determines them.
 
 The algorithm selects a vertex of current maximum degree until its selected count b≥5 and the remaining internal maximum degree is at most b²−4b. For b≥100, the selected original degrees are at least L=b²−6b+6; the used/unused fractional-weight split and external charge give
 
@@ -212,7 +212,22 @@ The algorithm selects a vertex of current maximum degree until its selected coun
 
 Completing a square bounds the deficit by 2/alpha_b−2b+K_b+b alpha_b, which tends to 13/2. If b stays bounded, the bounded original degrees in the complement instead make H grow linearly with F. The source proves the uniform combination of these branches, including zero retained matching mass.
 
-This does not establish a finite universal error of 13/2 or 7, does not determine the best asymptotic constant, and does not change the finite all-graph interval [31/8,185/6]. The current paper includes this proof and the rank consequence. [Source comparison](research/overnight-weighted-harmonic-source-comparison.md) treats the underlying inequalities as classical and keeps priority unconfirmed.
+This preliminary argument does not establish a finite universal error of 13/2 or 7, and does not change the finite all-graph interval [31/8,185/6]. The current paper includes this proof and the rank consequence. [Source comparison](research/overnight-weighted-harmonic-source-comparison.md) treats the underlying inequalities as classical and keeps priority unconfirmed.
+
+## 10. The sharp universal asymptotic error is 31/8
+
+The [effective cross-volume proof](research/overnight-harmonic-effective-cross-volume.md) and [independent audit](research/overnight-harmonic-effective-cross-volume-review.md) establish
+
+    limsup_(F→infinity) [sqrt(8F)−H] <=31/8,
+    limsup_(r→infinity) [2sqrt(r)−H] <=31/8.
+
+Both constants are exactly best possible, by the connected private-leaf sequence with full adjacency rank. The theorem holds uniformly over all finite simple graphs as the respective parameter grows, with no degree-class restriction. This does not assert the finite all-graph inequality with the same constant.
+
+The new step is stability of the preceding greedy selection. Along any sequence with nonnegative deficit, its exact certificate forces F/b²→2 and retained mass P/b²→2. Keeping the actual weighted cross volume w in the used/unused split then forces w/b→1 and surplus internal edges E=o(b³). Almost every selected vertex consequently has original degree at least (1−o(1))4b². The remaining o(b) vertices retain the greedy lower bound of order b², so all their reciprocal and internal-edge losses are negligible. This reduces the total external loss to 7/8+o(1); the core contribution and AM–GM give the sharp 31/8 bound.
+
+The source explicitly checks boundedness before taking subsequences, zero-denominator limits, the order of the fixed tolerance and graph limits, exceptional incident edges, and the uniform contradiction quantifier. A [manuscript artifact audit](research/overnight-manuscript-sharp-review.md) checks the integrated proof separately.
+
+The exact finite universal constant remains in [31/8,185/6]. No effective rate, extremal classification, historical novelty or external human acceptance is implied by this asymptotic theorem.
 
 ## Evidence and open limits
 

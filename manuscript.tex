@@ -26,9 +26,10 @@ $F\le\lceil H\rceil(\lceil H\rceil+1)/2$. An effective-weight refinement proves
 $H\ge2\sqrt{2F}-O(1)$, with optimal asymptotic leading coefficient
 by a published join family. Consequently $H\ge2\sqrt r-O(1)$,
 again with optimal leading coefficient. A greedy degree-selection argument
-further proves $\limsup_{F\to\infty}(\sqrt{8F}-H)\le13/2$,
-while a connected full-rank sequence has deficit tending to $31/8$.
-The optimal asymptotic additive error remains undetermined.
+first bounds the asymptotic additive error by $13/2$. A stability
+refinement then proves the sharp universal bound
+$\limsup_{F\to\infty}(\sqrt{8F}-H)\le31/8$, also for the rank
+deficit $2\sqrt r-H$. A connected full-rank sequence attains this limit.
 Classical ingredients and constructions are credited. Publication priority
 remains unconfirmed; this is a research draft, not a refereed paper.
 \end{abstract}
@@ -326,7 +327,7 @@ throughout the specified matching-core family with even $a\ge b+1$,
 arbitrary hub graph, and arbitrary independent satellites adjacent only
 to hubs. That class-restricted theorem is not a reduction of all graphs.
 
-\subsection{A smaller universal asymptotic additive error}
+\subsection{A preliminary universal asymptotic additive bound}
 \begin{theorem}\label{asymptoticH}
 Uniformly over finite simple graphs as $F\to\infty$,
 \[
@@ -349,9 +350,10 @@ $L_b$.
 Retain optimal fractional weights only inside $Y=V\setminus X$.
 Their mass $P$ is at least $F-b$. Write $m=e(Y)$ and $E=m-P\ge0$.
 Every original degree in $Y$ is at most $b+\Delta$, where
-$\Delta=\Delta(G[Y])$. The used harmonic weights have sum at least
-$P^2/T$, with $T\le m+bP=(b+1)P+E$. The unused weights have
-sum at least $E/(b+\Delta)$. Consequently, for $P>0$,
+$\Delta=\Delta(G[Y])$. For $P>0$, the used harmonic weights have sum at least $P^2/T$,
+where $T=\frac12\sum_{v\in Y}\ell_vd_v\le m+bP=(b+1)P+E$
+for retained loads $\ell_v$. The unused weights have sum at least
+$E/(b+\Delta)$. Consequently,
 \[
  H_Y\ge\frac{P}{b+1+E/P}+\frac{E}{b+\Delta}
  \ge\frac{P}{b+1}
@@ -408,10 +410,116 @@ The rank conclusion follows from $r\le2F$.
 \end{proof}
 
 The private-leaf sequence above has $r=2F\to\infty$ and deficit
-tending to $31/8$. Thus the best asymptotic additive errors, for either
-parameter, lie in $[31/8,13/2]$. The finite universal interval
-$[31/8,185/6]$ and the sharp conditional class results are distinct.
-No extremal classification or priority claim follows from these intervals.
+tending to $31/8$. This preliminary argument places the asymptotic additive errors for
+either parameter in $[31/8,13/2]$; the next theorem determines them.
+The finite universal interval $[31/8,185/6]$ and the conditional class
+results are distinct. These comparisons do not establish historical priority.
+
+\subsection{The sharp universal asymptotic additive error}
+\begin{theorem}\label{sharpH}
+Uniformly over finite simple graphs,
+\[
+ \limsup_{F\to\infty}(\sqrt{8F}-H)\le\frac{31}{8},\qquad
+ \limsup_{r\to\infty}(2\sqrt r-H)\le\frac{31}{8}.
+\]
+Both asymptotic additive constants are best possible. The finite
+universal inequality with error $31/8$ is not established here.
+\end{theorem}
+\begin{proof}
+Consider any sequence with $F\to\infty$ and nonnegative deficit
+$\sqrt{8F}-H$. Use the greedy partition and notation of the preceding
+proof. Its bounded-count estimate forces $b\to\infty$. Put
+$x=\sqrt F/b$. The exact certificate there and $H\le\sqrt{8F}$ give
+\[
+ (b\alpha_b)x^2+2-K_b/b-\alpha_b\le\sqrt8\,x.
+\]
+As $b\alpha_b\to1$, this first bounds $x$; each subsequential limit
+satisfies $(x-\sqrt2)^2\le0$. Consequently
+\[
+ F/b^2\to2,\qquad P/b^2\to2,\qquad H/b\to4.
+\]
+In particular $P>0$ eventually. Retain the exact weighted cross volume
+\[
+ w=\frac1{2P}\sum_{v\in Y}\ell_v d_X(v),\qquad 0\le w\le b.
+\]
+The reciprocal factor satisfies $T\le m+Pw$. Splitting used and unused
+weights as before gives
+\begin{equation}\label{weightedsharp}
+ H_Y\ge\frac{P}{1+w+E/P}+\frac{E}{b+\Delta}.
+\end{equation}
+The unused term alone, $H=O(b)$ and $b+\Delta\le b^2-3b$ imply
+$E=O(b^3)$, hence $m=O(b^3)$. The preceding external estimate now
+gives $H_X\ge2b-O(1)$, so $\limsup H_Y/b\le2$.
+
+Set $v=w/b\in[0,1]$ and $e=E/(Pb)\ge0$; both are bounded.
+Dividing \eqref{weightedsharp} by $b$ yields
+\[
+ \frac{H_Y}{b}\ge\frac{P/b^2}{1/b+v+e}
+                  +\frac{(P/b^2)e}{1-3/b}.
+\]
+For any convergent subsequence of $(v,e)$, its limiting sum $v+e$
+cannot vanish, since the first term would diverge. At its limit,
+\[
+ \frac1{v+e}+e\le1,\qquad
+ \frac1{v+e}+e\ge\frac1{1+e}+e
+                =1+\frac{e^2}{1+e}\ge1.
+\]
+Thus every limit is $(v,e)=(1,0)$, proving
+\[
+ w/b\to1,\qquad E=o(b^3),\qquad m=o(b^3).
+\]
+
+Write $w=\sum_{u\in X}c_u$, where
+$c_u=(2P)^{-1}\sum_{v\in N(u)\cap Y}\ell_v
+\le\min\{1,d_u/(2P)\}$.
+For fixed $0<\eta<1$, at most $(b-w)/\eta=o(b)$ selected vertices
+have $d_u<(1-\eta)2P$. Call them bad. The good selected vertices
+have original degree at least $(1-\eta)2P\sim4(1-\eta)b^2$;
+the bad ones still have degree at least $L_b\sim b^2$.
+It follows, by first taking the graph limit and then $\eta\downarrow0$,
+that
+\[
+ \limsup 2b\sum_{u\in X}\frac1{d_u}\le\frac12.
+\]
+For clarity keep the individual-degree version of the external estimate:
+\[
+ H_X\ge2b-2b\sum_{u\in X}\frac1{d_u}
+ -\sum_{uz\in E(X)}\left(\frac2{d_u}+\frac2{d_z}
+                          -\frac2{d_u+d_z}\right)
+ -4m\sum_{u\in X}\frac1{d_u^2}.
+\]
+Its kernel decreases in both arguments. At most $o(b^2)$ internal
+edges meet a bad vertex, and their kernels are at most $3/L_b$,
+so their total is $o(1)$. The remaining at most $b(b-1)/2$ edges
+have kernel at most $3/[(1-\eta)2P]$. Thus the kernel sum has
+limsup at most $3/8$ after $\eta\downarrow0$. The final term is
+at most $4mb/L_b^2=o(1)$. Therefore
+\[
+ H_X\ge2b-7/8-o(1).
+\]
+The earlier used/unused estimate also gives $H_Y\ge P/(b+1)$.
+Using $P\ge F-b$ and AM--GM,
+\[
+ \begin{aligned}
+ H&\ge\frac{F-b}{b+1}+2b-\frac78-o(1)\\
+  &=\frac F{b+1}+2(b+1)-\frac{31}{8}
+        +\frac1{b+1}-o(1)\\
+  &\ge\sqrt{8F}-\frac{31}{8}-o(1).
+ \end{aligned}
+\]
+If the uniform conclusion failed, some fixed positive tolerance would
+provide graphs with arbitrarily large $F$ and deficit above
+$31/8$ plus that tolerance. They form a nonnegative-deficit sequence
+contradicting this estimate. Negative-deficit graphs need no bound.
+The rank conclusion follows from $r\le2F$, and the private-leaf
+sequence with $r=2F$ proves sharpness for both parameters.
+\end{proof}
+
+Theorem~\ref{sharpH} determines the optimal asymptotic additive error.
+It does not imply the finite universal bound with the same constant,
+an effective convergence rate, a full extremal classification, or
+historical novelty. The finite universal interval remains
+$[31/8,185/6]$.
 
 \section{Literature scope and reproducibility}
 Conjecture 9 of the inspected 2024 version of Akbari et al.~\cite{akb}

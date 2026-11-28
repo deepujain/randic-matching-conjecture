@@ -104,18 +104,18 @@
   "max_numerical_processes": 2,
   "roles": {
     "classical_equivalents": {
-      "assignment": "25min symbolic existence of soft structured minimizer or degree-floor repair; no numerics",
-      "report": "research/overnight-soft-structure-existence.md",
+      "assignment": "20min bounded primary-source/priority comparison of sharp universal harmonic theorem",
+      "report": "research/overnight-sharp-harmonic-priority.md",
       "state_at_dispatch": "running"
     },
     "fresh_referee": {
-      "assignment": "25min symbolic effective cross-volume improvement beyond13/2; no numerics",
-      "report": "research/overnight-harmonic-effective-cross-volume.md",
+      "assignment": "25min symbolic bounded fractional-matching regime toward finite31/8",
+      "report": "research/overnight-harmonic-bounded-mass.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "independent adversarial candidate sharp universal asymptotic31/8 audit",
-      "report": "research/overnight-harmonic-effective-cross-volume-review.md",
+      "assignment": "second independent eventual strict finite31/8 audit",
+      "report": "research/overnight-harmonic-finite-second-review.md",
       "state_at_dispatch": "running"
     }
   },
@@ -139,7 +139,8 @@
     "Maximal pointwise near-original-hub admission can inflate induced R by unbounded factor; global batch admission remains open",
     "Sharp conditional H > sqrt(8F)-31/8 for b>=3 hubs of original minimum degree>=4b^2 and complement internal maximum degree<=b^2; no universal partition theorem",
     "Universal asymptotic limsup(sqrt(8F)-H)<=13/2 and limsup(2sqrt(r)-H)<=13/2; no finite universal13/2 or7 claim",
-    "Soft variational minimum and batch balance plus independent rounding E[R_sample]<=L/(L-1)R_x; conditional structural bridge only, existence unproved"
+    "Soft variational minimum and batch balance plus independent rounding E[R_sample]<=L/(L-1)R_x; conditional structural bridge only, existence unproved",
+    "Sharp universal asymptotic harmonic additive error31/8 for fractional matching and rank; two independent source audits and manuscript audit; finite allgraph31/8 not claimed"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -155,11 +156,11 @@
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
   "numerical_unmetered_conservative_charge_seconds": 108,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-8.md",
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-9.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T09:33:17.070776+00:00",
+  "updated_at_utc": "2026-11-28T09:42:04.713681+00:00",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -184,13 +185,18 @@
     "research/overnight-harmonic-universal-route-review.md",
     "research/overnight-harmonic-degree-dichotomy-review.md",
     "research/overnight-manuscript-asymptotic-review.md",
-    "research/overnight-batch-partition-review.md"
+    "research/overnight-batch-partition-review.md",
+    "research/overnight-harmonic-effective-cross-volume-review.md",
+    "research/overnight-harmonic-sharp-second-review.md",
+    "research/overnight-manuscript-sharp-review.md"
   ],
   "pending_integration": [
-    "Candidate universal asymptotic31/8 effective-cross-volume source delivered; independent audit pending, NOT accepted",
-    "Soft structural existence branch and quantitative harmonic stability active",
-    "Priority remains unconfirmed; source comparison stresses classical tools"
+    "Quantitative harmonic rate source and independent role audit delivered; lead integration pending",
+    "Eventual finite31/8 source and first independent PASS audit delivered; second audit active; lead integration pending",
+    "Soft variance/structure source and PASS role audit delivered with protection-scope clarification; lead integration pending",
+    "Bounded-matching-mass harmonic exploration active",
+    "Sharp-result priority/source comparison active with bounded new-query allowance"
   ],
-  "latest_published_checkpoint": "b55a6757fc8929ee29790d8066ac9fada67a0dbb",
+  "latest_published_checkpoint": "9b812cc1f35347c5e3cf582c5a70f1fda783a664",
   "last_pages_deployment": "success atb55a6757fc8929ee29790d8066ac9fada67a0dbb"
 }
