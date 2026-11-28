@@ -259,6 +259,12 @@ Here Phi_1 is the explicit virtual degree-one envelope in the source. If a≥b+1
 
 These are structured-class results. Exact protected-matching examples show that deleting unsupported core edges, completing a satellite neighborhood, or imposing only a≥b+K on a nonregular core can invalidate the needed envelope. None is a counterexample to the 31/8 inequality itself; the source and audit identify exactly which comparison fails. Compression alone does not supply a universal reduction to these classes.
 
+## 13. Two precise limits of structural reduction
+
+The [cover-rigidity analysis](research/overnight-harmonic-cover-frontier.md), with [independent audit](research/overnight-harmonic-cover-frontier-review.md), shows that optimizing an optimal half-integral cover cannot always expose its hidden high-degree core vertices. In the specified nonregular family, every optimal cover keeps them at one-half; forcing one or both to one costs exactly one-half or one in the cover objective. This blocks that unpaid repartition, not the harmonic inequality.
+
+The [false-twin compression obstruction](research/overnight-harmonic-local-compression.md), with [audit](research/overnight-harmonic-local-compression-review.md), is stronger than a single failed deletion. A five-hub family with protected length-two arms and identical degree-five twins has the property that **every proper induced subgraph preserving F has larger H**, even after changing the protected optimum. A concrete instance has F=170 and its only proper same-F reduction raises H by exactly 29/77572. An unbounded version rules out unconditional induced compression to 2F+o(F) vertices with no increase in H. It does not contradict the existing much larger finite compression bound. These graphs are far from sharp for the 31/8 inequality; they do not refute it or exclude a reduction with additional low-deficit hypotheses.
+
 ## Evidence and open limits
 
 - [Degree-prefix derivation](research/overnight-harmonic-next.md) and [independent review](research/overnight-harmonic-review.md).
