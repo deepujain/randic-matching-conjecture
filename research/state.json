@@ -29,5 +29,18 @@
     "Optimal general coefficient for rank at exponent 3/2",
     "General matching constant c=1",
     "Publication history and novelty of the integrated deductions"
-  ]
+  ],
+  "novelty_audit": {
+    "decision": "no_go_novelty_promotion_or_broad_search",
+    "retain": "candidate_short_note",
+    "central_duplicate": "not_located_in_accessible_sources",
+    "known_rank_bridge": "Chen-Guo 2022",
+    "known_both_parts_matched_pattern": "Favaron-Maheo-Sacle 2003 p14",
+    "remaining_limits": [
+      "Recent subcubic citing paper full text inaccessible",
+      "Semantic Scholar rate-limited",
+      "No exhaustive bibliographic coverage or external human review"
+    ],
+    "report": "research/NOVELTY-AUDIT-DECISION.md"
+  }
 }

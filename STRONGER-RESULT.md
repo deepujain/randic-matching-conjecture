@@ -33,6 +33,8 @@ Taking even s≥2, a=s³,b=s−1, gives rank=s³+1 and R=3s²/2−s. Consequentl
 
 ## Family 2: match both parts to obtain full rank
 
+The construction pattern is published prior art: Favaron, Mahéo and Saclé, [MATCH 47 (2003), printed p.14](https://match.pmf.kg.ac.rs/electronic_versions/Match47/match47_7-23.pdf), use K_(3q,2q) with matchings inside both classes. The rank certificate and parameter sequence below are deductions here; this is not a new graph operation.
+
 Take even a,b≥2 and add a perfect matching in **each** part of K_{a,b}. Its adjacency matrix is
 
     A = [ P  J ]

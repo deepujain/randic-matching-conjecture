@@ -78,6 +78,9 @@ immediate. The bipartite matching coefficient one is best possible by $K_2$.
 
 \section{An obstruction to every smaller power}
 For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.
+This construction pattern is prior art: Favaron, Mah\'eo and Sacl\'e~\cite[p.~14]{fms}
+use it with part sizes $3q,2q$. We give a nonsingularity certificate and a
+different parameter sequence here, without claiming a new graph operation.
 Let $P,Q$ be the matching permutations and $J$ the all-ones $a$-by-$b$ matrix.
 Writing $d=ab-1$, direct multiplication verifies
 \[
@@ -129,6 +132,14 @@ bounds in Theorem~\ref{upper} yields the finite refinements
 \]
 The direct proof above keeps the sufficient pure-power deduction self-contained.
 
+The rank bridge $r\le2\nu^*$, where $\nu^*$ is the fractional matching
+number, was established by Chen and Guo~\cite{cg}; our principal-minor
+argument supplies a self-contained proof of that ingredient.
+The spectral edge premise $R\ge m/\rho$ and the triangle-free bound
+$R\ge\sqrt m$ are also classical; see~\cite[Theorems 4.11 and 4.2]{fms}.
+The unresolved priority question concerns the weighted inequality and its
+general matching consequence, not these ingredients or constructions.
+
 Exact certificates, code, source records and independent agent reviews are at
 \url{https://github.com/deepujain/graph-conjecture-lab}.
 Two Python commands check graph identities and exact integer inverse or
@@ -147,5 +158,11 @@ matching number}, \href{https://arxiv.org/abs/2402.12884v2}{arXiv:2402.12884v2},
 weights}, Ars Combinatoria 50 (1998), 225--233.
 \bibitem{caz} T. Cazenave, \emph{Lemmas and Conjectures in Spectral Graph
 Theory}, \href{https://arxiv.org/abs/2611.03879v1}{arXiv:2611.03879v1}, 2026.
+\bibitem{cg} Q.-Q. Chen and J.-M. Guo, \emph{The nullity of a graph with
+fractional matching number}, Discrete Mathematics 345(8) (2022), 112919,
+\href{https://doi.org/10.1016/j.disc.2022.112919}{doi:10.1016/j.disc.2022.112919}.
+\bibitem{fms} O. Favaron, M. Mah\'eo and J.-F. Sacl\'e,
+\emph{The Randi\'c index and other Graffiti parameters of graphs},
+MATCH Communications in Mathematical and in Computer Chemistry 47 (2003), 7--23.
 \end{thebibliography}
 \end{document}

@@ -19,6 +19,8 @@ Consequently F²≤Rm. Taking the indicator weights of a maximum matching proves
 
 ## 2. Rank supplies a certificate of mass r/2
 
+The inequality r≤2ν_f is published prior art: Chen and Guo, *The nullity of a graph with fractional matching number*, Discrete Mathematics 345(8) (2022), 112919, [DOI](https://doi.org/10.1016/j.disc.2022.112919). The statement and attribution are explicit in [Wu and Lu 2025](https://arxiv.org/html/2507.04728v1). The following is a self-contained proof of this known ingredient.
+
 For a real symmetric matrix of rank r, some principal r-by-r minor is nonsingular. One justification is the characteristic polynomial: the coefficient of x^(n−r) is, up to sign, the product of its nonzero eigenvalues, hence nonzero; it is also the signed sum of the principal minors of order r.
 
 Choose such a minor A[S]. In its determinant expansion, some permutation term is nonzero. Since adjacency has zero diagonal, the permutation has no fixed points. It decomposes into cycles of length at least two supported on graph edges.

@@ -32,6 +32,8 @@ The key proof idea is to distribute limited weight over links, with each dot all
 
 **It is not yet submission-ready.** Publication priority remains unconfirmed, and the draft has not received external human review or proof-assistant verification. The result should be described as a proved deduction in this checkpoint with unresolved novelty, not a verified first-ever solution.
 
+**Targeted audit decision: no-go for novelty promotion or a larger experiment campaign; retain as a candidate short note.** The [completed audit](research/NOVELTY-AUDIT-DECISION.md) found specific prior art for the rank-to-fractional-matching step (2022) and the both-parts-matched construction (2003), now credited in the manuscript. No duplicate of the central weighted matching inequality was located, but one recent citing paper was inaccessible in full text and broader coverage remains incomplete. This is neither certified originality nor grounds to label the entire result a rediscovery.
+
 The [skeptical assessment](research/REFEREE-VERDICT.md) recommends retaining the mathematics while holding submission. A fresh proof audit found no error; the main publication blocker is whether the matching bound is already known. The agent workflow and number of registry rows are not mathematical novelty. The review also identified finite improvements from the already cited edge bound: ν²≤2R³−R² and rank(A)²≤8R³−4R², now included in the manuscript. No further broad experiment campaign is justified by this review alone.
 
 ## Agent-assisted research workflow

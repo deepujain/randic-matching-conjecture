@@ -2,6 +2,8 @@
 
 This assessment concerns the manuscript and its exported three-page PDF, reviewed on 27 November 2026. It combines a fresh [mathematical audit](referee-correctness.md), a separate [novelty audit](referee-novelty.md), and the lead's source checks. These are agent assessments, not external human peer review. Shared model ancestry and the lead's authorship limit their independence.
 
+The subsequent [targeted audit](NOVELTY-AUDIT-DECISION.md) found additional specific prior art and records the final no-go decision for novelty promotion and a larger campaign. The dated assessment below is retained as the earlier checkpoint.
+
 ## Verdict
 
 **Keep the mathematical note and certificates. Hold submission and claims of novelty. Do not expand the numerical search on this evidence.** The current draft has a coherent, checkable proof and is not reasonably dismissed as empty generated prose. It has not earned a claim of first discovery, broad impact, or award-level significance.
