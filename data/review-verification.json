@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "purpose": "Current revision verification, not a universal-proof or novelty certificate",
+  "baseline_revision": "b6f3e8fda0069f2159b952b09a56f2eae3918d17",
+  "verified_at_utc": "2026-11-28T18:03:50.471638+00:00",
+  "runtime": {
+    "python": "3.14.7",
+    "dependencies": "standard library for mathematical verifiers; Playwright and Chrome for optional UI; Tectonic for PDF export"
+  },
+  "checks": [
+    {
+      "command": "python3 verify.py",
+      "status": "pass",
+      "process_wall_seconds": 0.4388864999928046,
+      "stdout_sha256": "fac0b428ec94975906281fdd7fd8f4835fbdc96dd1e9ca96bfbc70fc614fc8fa"
+    },
+    {
+      "command": "python3 verify_extensions.py",
+      "status": "pass",
+      "process_wall_seconds": 0.4797602090111468,
+      "stdout_sha256": "443e33b25a7c2a8bd4d2fbe9230a6ced022dc12552454aa74f884521cc1e70b9"
+    },
+    {
+      "command": "python3 verify_constant_one.py --max-n 6 --output <fresh-output.json>",
+      "status": "pass",
+      "process_wall_seconds": 1.4275452080182731,
+      "stdout_sha256": "b1c29295dfe1fe2f568251b993147844a7dbeaae429d76a8ea861da28c083ff3",
+      "result": {
+        "kind": "finite_exact_diagnostic_not_universal_proof",
+        "max_order": 6,
+        "counts_by_order": {
+          "0": 1,
+          "1": 1,
+          "2": 2,
+          "3": 8,
+          "4": 64,
+          "5": 1024,
+          "6": 32768
+        },
+        "total_labeled_graphs": 33868,
+        "randic_lower_endpoint_denominator": "1208925819614629174706176",
+        "fractional_matching_method": "exact bipartite-double-cover augmentation",
+        "rank_method": "rational Gaussian elimination",
+        "radical_method": "integer-square-root rational lower intervals",
+        "nonempty_lower_endpoint_equalities": 35,
+        "sos_identity": "exact_fraction_expansion_passed",
+        "enumeration_sha256": "6605b88c294d2a570f6e921a64874bce49d686148e19a3ae561228c78d08ee0f",
+        "script_sha256": "44144b7bf4b1887dfdc3e85677cc47569a0d848c6b56e6c36ca444e0b81602d2",
+        "seed": null,
+        "deterministic": true,
+        "elapsed_process_wall_seconds": 1.3829323750105686
+      }
+    },
+    {
+      "command": "python3 verify_harmonic_witness.py --output <fresh-output.json>",
+      "status": "pass",
+      "process_wall_seconds": 0.03826270898571238,
+      "stdout_sha256": "bcfd147c99324ef3659c318a2f50cb592d02d952e8933693c1d9adccd314f503",
+      "result": {
+        "kind": "fixed_graph_exact_certificate_not_universal_proof",
+        "degree_histogram": {
+          "4": 4,
+          "5": 60,
+          "67": 4
+        },
+        "connected": true,
+        "fractional_matching_mass": "34",
+        "matching_optimality": "explicit perfect matching and summed vertex capacities",
+        "harmonic_index": "188476/14271",
+        "positive_squared_gap_8F_minus_Hplus3_squared": "1901310431/203661441",
+        "independent_procedures": [
+          "full edge-list degree and harmonic summation",
+          "four edge-class rational formula and symbolic integer certificate"
+        ],
+        "graph_sha256": "feeda86c04ceece969c30a6eaa3197c5e4be38875820db14ea3c9f6b0d2c184b",
+        "script_sha256": "26bc836f70e527717a9ab0ac4b1b77e6a92f3b3cfeb6c3951bf9f6f2c794c4f2",
+        "command": "python3 verify_harmonic_witness.py",
+        "deterministic": true,
+        "seed": null,
+        "internal_verification_wall_seconds": 0.0005237910081632435
+      }
+    },
+    {
+      "command": "python3 research/exploration-check.py",
+      "status": "pass",
+      "process_wall_seconds": 0.05270208299043588,
+      "stdout_sha256": "6ba1bf4278a72e24156c593946740fc4dc9ff7b96a591fafdff15d03f71a8960"
+    },
+    {
+      "command": "python3 research/check_harmonic_finite_envelope.py",
+      "status": "pass",
+      "process_wall_seconds": 0.020572374982293695,
+      "stdout_sha256": "28a62fa962978409c99bce37352eb28fc392b695bab83d73154d32e0fdeef945"
+    },
+    {
+      "command": "python3 -m unittest -v test_verifiers.py",
+      "status": "pass",
+      "process_wall_seconds": 0.4985694159986451,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": "All five final verifier contract tests passed; optimized execution and corrupted inverse rejected at actual boundary."
+    }
+  ],
+  "old_receipts": "Historical timing/script-hash receipts remain unchanged; current results are recorded here. Fresh-output placeholders denote private output files, not tracked historical receipts.",
+  "limitations": [
+    "Numerical enumeration is a finite diagnostic, not universal proof",
+    "Language-model review is correlated; no external human or proof assistant certification",
+    "Historical novelty remains unconfirmed"
+  ],
+  "source_sha256": {
+    "manuscript.tex": "ba876ee0818025c798d7f2b985e7d01b38c3380860fc1bbce05289bdb515dacb",
+    "test_verifiers.py": "200dda825ee83c9d192fa654df4cba021a6307e55605c01a4176b5cc8a710dd9",
+    "verify.py": "cd6375d99034d321d8fd8e8bcea28c4e237cb74aa820f6eced847cecbdae3652",
+    "verify_constant_one.py": "44144b7bf4b1887dfdc3e85677cc47569a0d848c6b56e6c36ca444e0b81602d2",
+    "verify_extensions.py": "d7031557618c59cb8c6e3e12958e055fc9ab82df226de6cec54705672afc9f51",
+    "verify_harmonic_witness.py": "26bc836f70e527717a9ab0ac4b1b77e6a92f3b3cfeb6c3951bf9f6f2c794c4f2",
+    "research/check_harmonic_finite_envelope.py": "c593f7ed3f070d89dc843dbc19b0e369a922f7a97c8c86de806c7fd90ad5e629",
+    "research/exploration-check.py": "fa4a62242e86dcc8477d5c860ad317099fbc64eedd79b9ee884dd1de288e777c",
+    "research/search_harmonic_outside_family.py": "e74eb9a946d49c629f1f8d2c0ce227e9928b80286feb4f75c2b156bdd4f17c5b",
+    "index.html": "0b3ecda6c317b2e8cba761285d0ee750642d8ad62daa5e74f14fbefc7f5177c3",
+    "test_ui.cjs": "45a2e3b12bc6b04634bb9e3fd7a7352a889c8154ae5bc84993eeeba636b998f3"
+  },
+  "artifact_sha256": {
+    "output/pdf/manuscript.pdf": "1888894467c7624a9ca3a4430c1c101c8fa2369c6a18d082b3a7d8eb59239977",
+    "data/visual-checkpoint.png": "f023504e6b2c072e60714d8d6a16f5d4e75cc8a9c903a2f421c08198172cb822",
+    "data/research-progress.svg": "4b35f3299aaf2dea49917b7bad5b3e48a34f431e7ea1f9c53845ecad7af8e6ca"
+  },
+  "pdf": {
+    "pages": 26,
+    "bytes": 222467,
+    "native_compile": "success on final source",
+    "export_command": "tectonic --outdir output/pdf manuscript.tex",
+    "export_result": "success; no compiler warnings",
+    "visual_review": "All26 final rendered pages inspected; no clipping, broken references or equation overflow found."
+  },
+  "browser": {
+    "command": "node test_ui.cjs",
+    "environment": "Playwright module path configured; existing Chrome headless",
+    "result": "All three complete drawn topologies match saved JSON; exact rank/R/bound/gap, switching, descriptions and all mobile selections pass",
+    "negative_checks": [
+      {
+        "mutation": "wrong_edges",
+        "status": "rejected_as_required",
+        "expected_error": "drawn topology disagrees",
+        "process_wall_seconds": 1.1654313750041183
+      },
+      {
+        "mutation": "wrong_gap",
+        "status": "rejected_as_required",
+        "expected_error": "displayed gap",
+        "process_wall_seconds": 0.7516057499742601
+      },
+      {
+        "mutation": "invalid_fraction",
+        "status": "rejected_as_required",
+        "expected_error": "Invalid exact value",
+        "process_wall_seconds": 0.7034953330003191
+      }
+    ],
+    "baseline_mutation_result": "Wrong same-count matching edges passed the old test; final test rejects the same topology error."
+  },
+  "primary_source_inspection": {
+    "source": "https://match.pmf.kg.ac.rs/electronic_versions/Match47/match47_7-23.pdf",
+    "sha256": "d930e5fef9a30b5eb942524c49cf28fa9133c65961263aac6ea5790ef35546b5",
+    "lead_visual_checks": [
+      "Printed14: K_(3q,2q) with perfect matching in each part for evenq>=10",
+      "Printed19: Theorem4.1(1), ordinary Randic >= sqrt(n-1), minimum degree>=1"
+    ]
+  },
+  "historical_certificate_consistency": {
+    "constant_one_stream_unchanged": true,
+    "harmonic_graph_unchanged": true
+  },
+  "document_sha256": {
+    "README.md": "d53e605e0dc08d5e550510a229bc01ec7224447d0e3cdf98c7d928a589418b5a",
+    "CLAIMS.md": "434876f9581b8686f74f469c2a68b460261bd1d494a5f60fdfe7b23fb571debe",
+    "HARMONIC-BOUND.md": "c0d1e5a0acc6f383a39e2f7aab584ec017991a01f56d05f641727ffbe57c2081",
+    "STRONGER-RESULT.md": "cd4149af99b020702055b962a7c4eb454011e6c585a9ac16c6bb2480b3077fd7",
+    "UPPER-BOUND.md": "1abfd9f7ac676732b9edde930b333c641fa892ff15b629a6c0da9b434f5b59b5",
+    "research/README.md": "570530b21d08f09074c812b1399b8c332fa8256559e980ace8c0cd1a2b6be07c",
+    "research/FULL-REVIEW.md": "9aa1ec156a647098393d0cd3768eba02724bdb30615bd6de4d3da4d50e07ec33",
+    "research/FULL-REVIEW-PLAN.md": "da59a37b0e362530218b939e107d22c2a83ea9e635187b99d2276462f31a0ca8",
+    "research/full-review-coverage.json": "554de64b2275a127df7e32e26b0647084261c8ca5910014f0a00bdd63bdf7216",
+    "research/full-review-code-docs.md": "e86343e70f959f43985155ff9795b608d27673c9f6f2fcf552dfdeb6dcc15987",
+    "research/full-review-harmonic-framing.md": "21fd431ba4e05fa4db5e848157773bdf1d004a8a07f75e0bfc7c66bb813680a2",
+    "research/full-review-postedit-code.md": "74be725cc26ef90014d93a31527c7daa2e12640b17b67fbdf04642b926d6fc48",
+    "research/full-review-postedit-framing.md": "3c5e4c4dea92c359f47965e2ea9a33f7802ec138c43210192b7c0d59c9f9c6be",
+    "research/full-review-postedit-math.md": "832b33ae715b20a9f725c883053d9e0913ff40077adc76c62b6d3bbe573694d7",
+    "research/full-review-quantitative.md": "0655d33af128a8f61046ed46f221be4a4af0375f43e326533f38b14f97bba2b7",
+    "research/full-review-randic-core.md": "e342e40f4448f10e5817a9e4988356a5bf392dd738e802ac8700c7b7a9bb2371"
+  }
+}

@@ -1,4 +1,9 @@
 """Deterministic exact-arithmetic certificates for the finite-envelope note."""
+import sys
+
+if not __debug__:
+    sys.exit("Verification requires assertions enabled; run without -O.")
+
 from fractions import Fraction
 from math import sqrt
 from time import perf_counter

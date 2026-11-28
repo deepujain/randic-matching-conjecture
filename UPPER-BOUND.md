@@ -1,5 +1,7 @@
 # A universal bound with the optimal power exponent
 
+Current uniform bounds are ν≤R^(3/2) and rank(A)≤2R^(3/2), proved in [CONSTANT-ONE.md](CONSTANT-ONE.md). The [claim ledger](CLAIMS.md) and [current paper](output/pdf/manuscript.pdf) give the stronger asymptotic conclusions; earlier bounds discussed below retain their historical scope.
+
 Historical first upper-bound argument. [FRACTIONAL-BOUND.md](FRACTIONAL-BOUND.md) improves the constants to ν≤√2R^(3/2) and r≤2√2R^(3/2), using a shorter weighted-edge argument. The degree-threshold proof below remains valid.
 
 For any finite simple graph with at least one edge, let R be its ordinary Randić index, r its real adjacency rank, and ν its maximum matching size. Then

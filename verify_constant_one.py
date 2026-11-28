@@ -129,7 +129,8 @@ def verify(max_n):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--max-n', type=int, default=6)
-    parser.add_argument('--output', default='data/constant-one-verification.json')
+    parser.add_argument('--output', type=Path,
+                        default=Path(__file__).resolve().parent / 'data/constant-one-verification.json')
     args = parser.parse_args()
     require(0 <= args.max_n <= 6, 'bounded verifier supports orders zero through six')
     result = verify(args.max_n)

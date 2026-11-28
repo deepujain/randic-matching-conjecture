@@ -1,5 +1,7 @@
 # No fixed rank–Randić coefficient, even with nonsingular adjacency
 
+Current uniform bounds are ν≤R^(3/2) and rank(A)≤2R^(3/2), proved in [CONSTANT-ONE.md](CONSTANT-ONE.md). The [claim ledger](CLAIMS.md) and [current paper](output/pdf/manuscript.pdf) give the stronger asymptotic conclusions; earlier bounds discussed below retain their historical scope.
+
 This supersedes the initial coefficient-below-four obstruction in `PROOF.md`. It refutes coefficient four too. Mathematical arguments were reviewed by a separate agent; no proof-assistant verification, external referee acceptance, or novelty claim is asserted.
 
 ## Main statement

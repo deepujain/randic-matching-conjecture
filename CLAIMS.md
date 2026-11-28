@@ -1,21 +1,19 @@
-# Claim and evidence ledger
+# Current claims and evidence
 
-| Claim | Mathematical evidence | Review and limit |
+For finite simple undirected graphs, R is the ordinary unordered-edge Randić index, F the maximum fractional matching mass, ν the maximum matching size, H the harmonic index and r the real adjacency rank. Degrees are always those of the original graph in each proof. Isolates are harmless; edgeless cases are handled separately.
+
+| Current conclusion | Scope and evidence | Limit |
 | --- | --- | --- |
-| ν²≤Rm and rank(A)²≤4Rm | Weighted Cauchy–Schwarz and a principal-minor permutation certificate | Independently audited by Mathematical Reviewer and Exploration Researcher; FRACTIONAL-BOUND.md |
-| General ν_f≤R^(3/2), ν≤R^(3/2), rank(A)≤2R^(3/2) | Complementary weights, constrained scalar minimum, classical order bound and exact SOS identity | Three bounded agent checks; CONSTANT-ONE.md; uniform coefficients one and two sharp by K₂ |
-| General asymptotic refinement | R≥1+(3/2)ν_f^(2/3)−√(1+3ν_f^(2/3)) | Split inequality plus mixed bound and scalar minimization; no optimal asymptotic coefficient claim |
-| Harmonic finite bound | ν_f≤ceil(H)[ceil(H)+1]/2 | Original-degree prefix charging; independently reviewed; HARMONIC-BOUND.md |
-| Harmonic optimal asymptotic coefficient | H≥2√(2ν_f)−285; rank consequence H≥2√rank(A)−285 | Effective hub weights, retained fractional mass and disjoint edge charges; independent adversarial PASS; published families attain both leading coefficients |
-| Harmonic finite-error refinement | H≥√(8ν_f)−185/6; optimal additive error lies between 31/8 and 185/6 | Reviewed supplement; explicit 68-vertex error-three counterexample checked from edge list and independent saved JSON; main PDF retains conservative 285 pending consolidation |
-| Randić sharp structural coefficient | R≥[3/2^(1/3)−o(1)]ν_f^(2/3) if a partition has h=o(ν_f) hubs and e(H)+e(L)=o(m) | Independently reviewed finite parameter lemma; sharp inside the stated regime only; research/overnight-asymptotic-next.md |
-| Bipartite ν≤R^(3/2), rank(A)≤2R^(3/2) | Spectral symmetry improves m≤R² | Mathematical Reviewer audited; K₂ gives optimal uniform constants, not an asymptotic constant result |
-| Exponent 3/2 cannot be lowered | Explicit matched-join family with rank~t³ and R~3t²/2 | Two algebraic audits; connected, nonsingular, perfect matching; double cover extends to bipartite graphs |
-| Three distinct linear registry inequalities fail | Explicit integer/rational witnesses for coefficients 3, 2+√2, and 4 | Source rows independently matched to recovered CSV; finite certificates independently inspected |
-| Suggested constant one after Conjecture 9 of inspected 2024 source follows | R≥ν_f^(2/3)≥ν^(2/3) for all graphs | Stronger overnight proof supersedes earlier bipartite restriction; publication priority unconfirmed |
-| Mathematical novelty or publication priority | Not established | Bounded searches and primary-source checks cannot prove absence of later prior work |
-| Formal verification or human referee acceptance | Not provided | Independent agent review and exact finite certificates are distinct forms of evidence |
+| R ≥ [3/2^(1/3)]F^(2/3) − C F^(1/3)[log(2+F)]^P | Fixed finite absolute C,P; complete proof in manuscript Theorem polylogR, with source and integration reviews linked from README | Leading coefficient sharp; constants huge and unoptimized. Bounded O(F^(1/3)) error not established here; log loss not proved necessary. |
+| R ≥ F^(2/3), ν ≤ R^(3/2), r ≤ 2R^(3/2) | Every graph; complementary weights and stated classical inputs; [readable proof](CONSTANT-ONE.md) | Uniform constants one and two sharp at K₂; these differ from asymptotic multipliers. |
+| Power 3/2 and asymptotic rank multiplier (2/3)^(3/2) are sharp | [Matched-join families](STRONGER-RESULT.md), current Randić theorem and known bridge r≤2F | Constructions and bridge have credited prior art; not a new graph operation. |
+| F ≤ ceil(H)[ceil(H)+1]/2 and H ≥ √(8F) − 185/6 | Every graph; [degree-prefix and effective-weight proof](HARMONIC-BOUND.md), manuscript harmonic theorem | 185/6 conservative; best constant valid at every finite mass remains between 31/8 and 185/6. |
+| H > √(8F) − 31/8 for F ≥ 7,777,636 | Full finite proof in manuscript sharpH; rank consequence H>2√r−31/8 for r≥15,555,272 | Same constant at every smaller mass not established here. |
+| Universal asymptotic harmonic deficits are exactly 31/8 | Eventual bound plus a connected full-rank family with r=2F approaching that deficit | Uniform asymptotic statement; not a finite all-mass theorem. |
+| Cross-rectangle stability and one-third errors in specified core classes | [Scoped cross-edge statement](research/overnight-randic-rectangle-stability.md), [restricted cores](research/overnight-randic-incomplete-core.md) | Neither full-graph classification nor universal bounded one-third error. |
+| Three distinct linear registry inequalities fail | Six syntactic rows in [preserved source snapshot](data/source-rows.json); integer/rational witnesses with separate modular elimination | Refutations of snapshot statements; not certification of their later historical disposition or novelty. |
+| Suggested constant one after Conjecture 9 of inspected 2024 source follows | Universal R≥F^(2/3)≥ν^(2/3) | Mathematical implication relative to that version; historical priority unresolved. |
 
-The rank certificate uses fractional edge weights, so it does not rely on the false general statement rank(A)≤2ν (the triangle is a counterexample). Edgeless graphs are handled separately; isolated vertices are harmless. All sums use original-graph degrees and unordered edges counted once.
+The rank bridge uses fractional edge weights; it does not assert the false general statement r≤2ν (a triangle is a counterexample). The strongest current paper includes both 185/6 and the eventual 31/8 theorem. Earlier error 285, restricted leading-coefficient arguments and weaker Randić exponents are historical stages, preserved in the [archive](research/README.md).
 
-Published construction attribution, actual source versions, mathematical deductions and earlier weaker checkpoints are retained rather than overwritten as though the final argument had been known from the start. The main README and manuscript describe the strongest integrated result.
+The [full critical review](research/FULL-REVIEW.md) records sentence/paragraph coverage, comments, accepted changes and verification. Language-model audits are correlated checks. No external human referee acceptance, proof-assistant certification, historical novelty, submission readiness or award significance is established by those checks or by finite computation.

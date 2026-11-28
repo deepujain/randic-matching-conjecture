@@ -24,7 +24,7 @@ $R\ge(3/2^{1/3})F^{2/3}-CF^{1/3}[\log(2+F)]^P$
 with fixed finite absolute $C,P$, via adaptive finite iteration and
 explicit control of every propagated constant and threshold. In particular
 the error is $O_\varepsilon(F^{1/3+\varepsilon})$ for each fixed
-$\varepsilon>0$. The bounded-multiplier one-third endpoint remains open.
+$\varepsilon>0$. A bound with error $O(F^{1/3})$ is not established here.
 The constant-one statement implies the stronger value suggested after
 Conjecture 9 in the inspected 2024 version of Akbari et al.
 For the ordinary harmonic index $H$, a degree-prefix argument gives
@@ -49,6 +49,20 @@ Each unordered edge is counted once. This is the ordinary Randi\'c index,
 not Randi\'c energy. A fractional matching assigns $z_e\ge0$ with
 $\sum_{e\ni v}z_e\le1$ at every vertex. Let $F$ be its maximum total mass,
 and $\nu$ the maximum ordinary matching size. Thus $\nu\le F$.
+
+\paragraph{Objective and organization.}
+We seek sharp lower bounds for the degree-weighted edge scores $R$ and
+$H$ at prescribed fractional matching mass $F$, and then obtain ordinary
+matching and adjacency-rank consequences. The strongest Randi\'c conclusion
+is Theorem~\ref{polylogR}: it has the optimal leading coefficient and a
+fixed logarithmic correction above the necessary one-third error scale.
+Theorem~\ref{sharpH} determines the harmonic asymptotic additive deficit
+and supplies an explicit eventual threshold; it does not determine the best
+constant valid at every finite mass. The uniform bound below is a shorter
+entry point. Its refinements develop the original-degree payment and finite
+iteration needed for the later theorem. Known extremal constructions and
+classical inequalities are inputs; historical priority of the deductions
+remains a separate question.
 
 \begin{theorem}\label{main}
 Every such graph satisfies $R\ge F^{2/3}$. Consequently
@@ -166,10 +180,21 @@ The leading coefficient $3/2^{1/3}$ is best possible.
 We first prove a paid cross-edge comparison, keeping original degrees.
 Fix $B>0$, let $H_0=\{u:d_u>B\}$, $N=V\setminus H_0$,
 $h=|H_0|$ and $c=e(H_0,N)$. Let $z$ be any feasible fractional
-matching supported inside $N$, of positive mass $f$, with loads
-$\ell_v$ and $T=\sum z_{uv}\sqrt{d_ud_v}$. Split the original
-$N$-internal index into used and unused contributions $U,V_0$, and
-write $X$ for the cross contribution. Thus $U\ge f^2/T$.
+matching supported inside $N$, of positive mass $f$. Extend $z$ by zero
+to all other edges and set
+\[
+ \begin{aligned}
+ \ell_v&=\sum_{e\ni v}z_e, &
+ T&=\sum_{uv\in E}z_{uv}\sqrt{d_ud_v},\\
+ U&=\sum_{uv\in E(N)}\frac{z_{uv}}{\sqrt{d_ud_v}}, &
+ V_0&=\sum_{uv\in E(N)}\frac{1-z_{uv}}{\sqrt{d_ud_v}}.
+ \end{aligned}
+\]
+Thus $U,V_0$ are the weighted used and unused contributions to the
+original $N$-internal index. Write $X$ for the original cross contribution;
+weighted Cauchy gives $U\ge f^2/T$. In these Randi\'c partition estimates,
+unqualified vertex sums indexed by $v$ run over $v\in N$ with $d_v>0$,
+and those indexed by $u$ run over $H_0$.
 For $v\in N$, put $c_v=d_{H_0}(v)$ and $q_v=d_N(v)$.
 Replacing only the cross denominator $\sqrt{d_v}$ by $\sqrt{c_v}$
 increases the cross sum at $v$ by at most
@@ -452,7 +477,9 @@ The last intermediate value lies in $(A,A^{3/2}]$; every cutoff
 decreases and stays within the permitted range $[1,F^{1/6}]$.
 Every restriction uses the same original optimum and original degrees.
 
-In reverse order the intermediate endpoints have exponents $(3/2)^r$.
+Let $j$ be the number of intermediate steps and $s_*>A$ their last
+endpoint. In reverse order their endpoints are $s_*^{(3/2)^r}$ for
+$r=0,\ldots,j-1$, hence at least $A^{1+r/2}$.
 The inequality $(3/2)^r\ge1+r/2$ and the exact identity
 $\sqrt s/s_{\rm next}=s_{\rm next}^{-1/4}$ give
 \[
@@ -550,7 +577,8 @@ Their entire exception is at most $4\eta g$; counting each such edge
 once includes both endpoint shares. At loaded vertices with $d_v>2r_*$
 and $c_v<r_*$, one has $q_v>d_v/2$ and
 $\epsilon_v/Z_v\le16\ell_v/d_v<8/r_*$.
-At the remaining vertices $c_v\ge r_*$, the $\alpha_v\lambda_v$ term
+Vertices of zero load contribute no exception. At the remaining loaded
+vertices, $q_v\ge1$ and $c_v\ge r_*$; the $\alpha_v\lambda_v$ term
 is at most the original cross contribution divided by $2r_*$.
 The other term is exactly $(\ell_v/q_v)Z_v$.
 For $q_v>Q$ it costs at most $Z_v/Q$; for $q_v\le Q$ its sum is at most
@@ -1363,7 +1391,9 @@ necessity of a logarithmic loss, or historical priority.
 For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.
 This pattern is prior art: Favaron, Mah\'eo and Sacl\'e~\cite[p.~14]{fms}
 use it with sizes $3q,2q$. Let $P,Q$ be the matching permutations and
-$J$ the all-ones $a$-by-$b$ matrix. With $d=ab-1$,
+$J$ the all-ones $a$-by-$b$ matrix; write $J_a,J_b$ for the square
+all-ones matrices of the indicated orders. The matching permutations
+satisfy $P^2=I_a$ and $Q^2=I_b$. With $d=ab-1$,
 \[
  \begin{pmatrix}P&J\\J^T&Q\end{pmatrix}
  \begin{pmatrix}dP-bJ_a&J\\J^T&dQ-aJ_b\end{pmatrix}=dI.
@@ -1530,13 +1560,16 @@ These graphs are nonsingular: in any adjacency kernel vector, the leaf
 equations first force hub coordinates to vanish; the invertible core
 matching then kills core coordinates, and hub equations kill leaf
 coordinates. Consequently $r=a+2b=2F$, and $2\sqrt r-H$ has the
-same limit. The best universal additive constant for either parameter
-therefore lies in $[31/8,185/6]$; its value is unresolved.
+same limit. The best additive constant valid at every finite mass for
+either parameter therefore lies in $[31/8,185/6]$; its value is not
+determined here.
 This is a variant of the attributed join constructions, with no priority
 claim. The repository additionally proves that $31/8$ is best possible
 throughout the specified matching-core family with even $a\ge b+1$,
 arbitrary hub graph, and arbitrary independent satellites adjacent only
-to hubs. That class-restricted theorem is not a reduction of all graphs.
+to hubs; see the repository note
+\href{https://github.com/deepujain/graph-conjecture-lab/blob/main/research/overnight-harmonic-family-extension.md}{\emph{Harmonic family extension}}.
+That class-restricted theorem is not a reduction of all graphs.
 
 \subsection{The exact eventual finite bound}
 \begin{theorem}\label{sharpH}
@@ -1664,7 +1697,9 @@ In reciprocal variables the kernel is $2r+2s-2rs/(r+s)$; both
 partial derivatives lie in $[0,2]$. Summing its bound
 $3/t+2h_u+2h_v$ over internal-$X$ edges and using
 $\sum h_u=a/L$, equations~\eqref{finitecore}--\eqref{externalfinite}
-yield $H\ge Q(a,E)$, where
+yield $H\ge Q(a,E)$ after discarding the nonnegative term
+$3b/(4P)$ from the resulting lower bound. Thus the internal loss
+$(7b^2-3b)/(4P)$ is weakened to $7b^2/(4P)$, and
 \[
  \begin{aligned}
  Q(a,E)={}&\frac{P}{b+1-a+E/P}+\frac{E}{b^2-5b}+2b
@@ -1722,7 +1757,8 @@ The rank consequence follows from $r\le2F$, and the connected
 private-leaf sequence above attains deficit $31/8$ with $r=2F$.
 \end{proof}
 
-The finite universal additive constant remains in $[31/8,185/6]$.
+The best additive constant valid at every finite mass remains in
+$[31/8,185/6]$.
 The theorem supplies the exact eventual bound and determines its
 asymptotic additive constant, without resolving the finite conjecture
 below the displayed threshold or establishing historical novelty.
@@ -1745,7 +1781,17 @@ art; the rank and registry applications are deductions here.
 
 Proofs, certificates, source records and agent reports are available at
 \url{https://github.com/deepujain/graph-conjecture-lab}.
-The new finite diagnostic uses rational elimination, exact matching in
+The repository's versioned artifact manifest
+\begin{quote}
+\path{data/review-verification.json}
+\end{quote}
+records the reviewed manuscript, PDF and executable-source SHA-256 hashes,
+the baseline revision, commands and current verification results. Repository
+history identifies the revision containing that manifest; historical receipts
+remain tied to their own source hashes.
+
+The scripts require Python 3 with standard-library modules only.
+The finite diagnostic uses rational elimination, exact matching in
 the bipartite double cover, and integer-square-root intervals for $R$.
 It also expands the sum-of-squares identity using exact fractions.
 All 33,868 labeled graphs through order six passed; this finite check is
@@ -1753,8 +1799,15 @@ not the proof of the universal theorem.
 \begin{quote}
 \texttt{python3 verify.py}\\
 \texttt{python3 verify\_extensions.py}\\
-\texttt{python3 verify\_constant\_one.py --max-n 6}
+\texttt{python3 verify\_constant\_one.py --max-n 6}\\
+\texttt{python3 verify\_harmonic\_witness.py}\\
+\texttt{python3 -m unittest -v test\_verifiers.py}
 \end{quote}
+Run these commands from the repository root. They regenerate receipts;
+use the documented output options to preserve historical diagnostic files.
+For PDF export, Tectonic builds this standalone source with
+\texttt{tectonic --outdir output/pdf manuscript.tex}.
+The built-in editor offers a separate compilation and preview path.
 Independent agent audits are correlated checks, not external human
 refereeing. No proof-assistant verification, submission or novelty
 certification is claimed.

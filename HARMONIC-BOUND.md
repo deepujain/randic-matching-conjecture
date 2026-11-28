@@ -17,6 +17,8 @@ with optimal leading coefficient two. These are finite bounds with an additive e
 
 The construction attaining the leading coefficient is published prior art. The lower-bound proof and literature comparisons are retained in the overnight reports. Publication priority remains unconfirmed; no external human referee or proof-assistant verification is claimed.
 
+Current strongest conclusions also include **H > sqrt(8F)-31/8 for F >= 7,777,636**, and universal asymptotic deficit exactly **31/8**, also for 2sqrt(r)-H. The same finite constant at every smaller mass is not established here. Sections 1-5 give the simpler all-mass bound; sections 9-11 distinguish historical asymptotic stages from the current eventual theorem. The [claim ledger](CLAIMS.md) and [full review](research/FULL-REVIEW.md) summarize the scopes.
+
 ## 1. The degree-prefix bound
 
 Remove isolates and sort vertices by nonincreasing original degree. For 1<=k<n let A be the first k vertices, B the rest, and D the largest degree in B. Split H=H_A+H_B into edges touching A and edges within B.
@@ -148,7 +150,7 @@ Thus (3) ensures the assumptions `P>=4D>0` used above. From (3) and (6),
     8F <= H^2+8K+4Q+20D
         = H^2+(185/3)H+33,
 
-proving (1). Since `33<(185/6)^2`, its right side is at most `(H+185/6)^2`.
+This is the finite envelope `8F <= H^2+(185/3)H+33`. Since `33<(185/6)^2`, its right side is at most `(H+185/6)^2`.
 
 If `F<10H+6`, then
 
@@ -235,7 +237,7 @@ The [finite frontier proof](research/overnight-harmonic-finite-frontier.md), wit
 
     H > sqrt(8F) - 31/8,    F >= 7,777,636.
 
-The original frontier proof gave the sufficient threshold 16*10000^4. The [threshold improvement](research/overnight-harmonic-threshold-improvement.md), with [independent audit](research/overnight-harmonic-threshold-improvement-review.md), first lowered it to 900 million through a wider finite stability region. The [small-hub refinement](research/overnight-harmonic-small-hub-frontier.md), with [audit](research/overnight-harmonic-small-hub-frontier-review.md), first reduced the threshold to 44,180,100 using a terminal count of at least 51. The [changed stopping schedule](research/overnight-harmonic-stopping-schedule.md), with [audit](research/overnight-harmonic-stopping-schedule-review.md), proves the displayed threshold. It stops at internal maximum degree b²−6b, uses a minimum selected original degree b²−8b+8, and cancels both defects at b≥35. The remaining branch has original degree cap 986. Consequently H>2sqrt(r)−31/8 whenever r≥15,555,272. The fourteen-page paper includes this complete finite proof in place of the redundant preliminary asymptotic arguments. This uses r≤2F and the fractional-matching threshold. The proof quantifies weighted stability and shows that the finite lower certificate increases with both defect variables. Its last scalar comparison has a strictly positive completed square; it does not infer a finite statement from a limiting inequality. The intermediate [quantitative stability proof](research/overnight-harmonic-quantitative-stability.md) and [audit](research/overnight-harmonic-quantitative-stability-review.md) remain as derivation evidence.
+The original frontier proof gave the sufficient threshold 16*10000^4. The [threshold improvement](research/overnight-harmonic-threshold-improvement.md), with [independent audit](research/overnight-harmonic-threshold-improvement-review.md), first lowered it to 900 million through a wider finite stability region. The [small-hub refinement](research/overnight-harmonic-small-hub-frontier.md), with [audit](research/overnight-harmonic-small-hub-frontier-review.md), first reduced the threshold to 44,180,100 using a terminal count of at least 51. The [changed stopping schedule](research/overnight-harmonic-stopping-schedule.md), with [audit](research/overnight-harmonic-stopping-schedule-review.md), proves the displayed threshold. It stops at internal maximum degree b²−6b, uses a minimum selected original degree b²−8b+8, and cancels both defects at b≥35. The remaining branch has original degree cap 986. Consequently H>2sqrt(r)−31/8 whenever r≥15,555,272. The current paper includes this complete finite proof in place of the redundant preliminary asymptotic arguments. This uses r≤2F and the fractional-matching threshold. The proof quantifies weighted stability and shows that the finite lower certificate increases with both defect variables. Its last scalar comparison has a strictly positive completed square; it does not infer a finite statement from a limiting inequality. The intermediate [quantitative stability proof](research/overnight-harmonic-quantitative-stability.md) and [audit](research/overnight-harmonic-quantitative-stability-review.md) remain as derivation evidence.
 
 For fixed q=2F≥1, the separately [proved compression](research/overnight-harmonic-bounded-mass.md), with [audit](research/overnight-harmonic-bounded-mass-review.md), gives an induced graph with the same F, no larger H, and at most
 

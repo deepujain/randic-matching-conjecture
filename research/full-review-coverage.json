@@ -1,0 +1,719 @@
+{
+  "baseline_commit": "b6f3e8fda0069f2159b952b09a56f2eae3918d17",
+  "source_sha256": "0ed1452320362532f6e950cd6539b0c61432438acecfdd1f66292959513c5c96",
+  "coverage_unit": "blank-line-delimited source paragraph, including displayed arguments",
+  "blocks": [
+    {
+      "block": 1,
+      "baseline_start": 1,
+      "baseline_end": 40,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 2,
+      "baseline_start": 42,
+      "baseline_end": 51,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 3,
+      "baseline_start": 53,
+      "baseline_end": 59,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 4,
+      "baseline_start": 61,
+      "baseline_end": 78,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 5,
+      "baseline_start": 80,
+      "baseline_end": 94,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 6,
+      "baseline_start": 96,
+      "baseline_end": 104,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 7,
+      "baseline_start": 106,
+      "baseline_end": 109,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 8,
+      "baseline_start": 111,
+      "baseline_end": 125,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 9,
+      "baseline_start": 127,
+      "baseline_end": 136,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 10,
+      "baseline_start": 138,
+      "baseline_end": 155,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 11,
+      "baseline_start": 157,
+      "baseline_end": 200,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 12,
+      "baseline_start": 202,
+      "baseline_end": 212,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 13,
+      "baseline_start": 214,
+      "baseline_end": 241,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 14,
+      "baseline_start": 243,
+      "baseline_end": 255,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 15,
+      "baseline_start": 257,
+      "baseline_end": 291,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 16,
+      "baseline_start": 293,
+      "baseline_end": 316,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 17,
+      "baseline_start": 318,
+      "baseline_end": 348,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 18,
+      "baseline_start": 350,
+      "baseline_end": 360,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 19,
+      "baseline_start": 362,
+      "baseline_end": 382,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 20,
+      "baseline_start": 384,
+      "baseline_end": 424,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 21,
+      "baseline_start": 426,
+      "baseline_end": 453,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 22,
+      "baseline_start": 455,
+      "baseline_end": 472,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 23,
+      "baseline_start": 474,
+      "baseline_end": 479,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 24,
+      "baseline_start": 481,
+      "baseline_end": 492,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 25,
+      "baseline_start": 494,
+      "baseline_end": 497,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 26,
+      "baseline_start": 499,
+      "baseline_end": 539,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 27,
+      "baseline_start": 541,
+      "baseline_end": 564,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 28,
+      "baseline_start": 566,
+      "baseline_end": 587,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 29,
+      "baseline_start": 589,
+      "baseline_end": 606,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 30,
+      "baseline_start": 608,
+      "baseline_end": 627,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 31,
+      "baseline_start": 629,
+      "baseline_end": 652,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 32,
+      "baseline_start": 654,
+      "baseline_end": 672,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 33,
+      "baseline_start": 674,
+      "baseline_end": 685,
+      "review_reports": [
+        "full-review-randic-core.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 34,
+      "baseline_start": 687,
+      "baseline_end": 752,
+      "review_reports": [
+        "full-review-randic-core.md",
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 35,
+      "baseline_start": 754,
+      "baseline_end": 787,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 36,
+      "baseline_start": 789,
+      "baseline_end": 828,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 37,
+      "baseline_start": 830,
+      "baseline_end": 844,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 38,
+      "baseline_start": 846,
+      "baseline_end": 857,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 39,
+      "baseline_start": 859,
+      "baseline_end": 888,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 40,
+      "baseline_start": 890,
+      "baseline_end": 913,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 41,
+      "baseline_start": 915,
+      "baseline_end": 941,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 42,
+      "baseline_start": 943,
+      "baseline_end": 969,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 43,
+      "baseline_start": 971,
+      "baseline_end": 995,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 44,
+      "baseline_start": 997,
+      "baseline_end": 1017,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 45,
+      "baseline_start": 1019,
+      "baseline_end": 1054,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 46,
+      "baseline_start": 1056,
+      "baseline_end": 1068,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 47,
+      "baseline_start": 1070,
+      "baseline_end": 1090,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 48,
+      "baseline_start": 1092,
+      "baseline_end": 1117,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 49,
+      "baseline_start": 1119,
+      "baseline_end": 1140,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 50,
+      "baseline_start": 1142,
+      "baseline_end": 1169,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 51,
+      "baseline_start": 1171,
+      "baseline_end": 1196,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 52,
+      "baseline_start": 1198,
+      "baseline_end": 1209,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 53,
+      "baseline_start": 1211,
+      "baseline_end": 1233,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 54,
+      "baseline_start": 1235,
+      "baseline_end": 1267,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 55,
+      "baseline_start": 1269,
+      "baseline_end": 1325,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 56,
+      "baseline_start": 1327,
+      "baseline_end": 1346,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 57,
+      "baseline_start": 1348,
+      "baseline_end": 1360,
+      "review_reports": [
+        "full-review-quantitative.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 58,
+      "baseline_start": 1362,
+      "baseline_end": 1385,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 59,
+      "baseline_start": 1387,
+      "baseline_end": 1389,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 60,
+      "baseline_start": 1391,
+      "baseline_end": 1401,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 61,
+      "baseline_start": 1403,
+      "baseline_end": 1429,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 62,
+      "baseline_start": 1431,
+      "baseline_end": 1456,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 63,
+      "baseline_start": 1458,
+      "baseline_end": 1476,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 64,
+      "baseline_start": 1478,
+      "baseline_end": 1494,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 65,
+      "baseline_start": 1496,
+      "baseline_end": 1515,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 66,
+      "baseline_start": 1517,
+      "baseline_end": 1539,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 67,
+      "baseline_start": 1541,
+      "baseline_end": 1564,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 68,
+      "baseline_start": 1566,
+      "baseline_end": 1580,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 69,
+      "baseline_start": 1582,
+      "baseline_end": 1594,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 70,
+      "baseline_start": 1596,
+      "baseline_end": 1624,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 71,
+      "baseline_start": 1626,
+      "baseline_end": 1649,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 72,
+      "baseline_start": 1651,
+      "baseline_end": 1688,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 73,
+      "baseline_start": 1690,
+      "baseline_end": 1709,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 74,
+      "baseline_start": 1711,
+      "baseline_end": 1723,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 75,
+      "baseline_start": 1725,
+      "baseline_end": 1728,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 76,
+      "baseline_start": 1730,
+      "baseline_end": 1737,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 77,
+      "baseline_start": 1739,
+      "baseline_end": 1744,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 78,
+      "baseline_start": 1746,
+      "baseline_end": 1768,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    },
+    {
+      "block": 79,
+      "baseline_start": 1770,
+      "baseline_end": 1788,
+      "review_reports": [
+        "full-review-harmonic-framing.md"
+      ],
+      "scope": "Read all sentences and displays in this block; see report for findings and limits"
+    }
+  ]
+}

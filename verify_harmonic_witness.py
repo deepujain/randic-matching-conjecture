@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Check a fixed harmonic counterexample by its full edge list and matching."""
+import argparse
 from collections import Counter
 from fractions import Fraction as Q
 from hashlib import sha256
@@ -76,8 +77,12 @@ def verify():
 
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path,
+                        default=Path(__file__).resolve().parent / 'data/harmonic-witness-verification.json')
+    args = parser.parse_args()
     result = verify()
-    target = Path('data/harmonic-witness-verification.json')
+    target = args.output
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(result, indent=2) + '\n')
     print(json.dumps({k: v for k, v in result.items() if k != 'graph'}, indent=2))

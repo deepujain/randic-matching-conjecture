@@ -3,6 +3,11 @@
 Command: python3 research/exploration-check.py
 Seed: none (no randomness). Intended wall ceiling: 180 seconds, one process.
 """
+import sys
+
+if not __debug__:
+    sys.exit("Verification requires assertions enabled; run without -O.")
+
 from fractions import Fraction
 from math import isqrt
 import json
@@ -126,8 +131,8 @@ def main():
     assert 71*71-12*12*35 == 1
     assert Fraction(144, 2*4)+Fraction(144*3, 24) == 36
     # Rational unbounded subfamily a=s^3,b=s-1 for every positive even s.
-    # The polynomial identities are checked coefficientwise via the formulas;
-    # explicit representative substitutions are finite algebra checks only.
+    # These substitutions are finite algebra checks only. The universal
+    # family identity is proved algebraically in STRONGER-RESULT.md.
     for s in (2, 4, 6, 10, 100):
         a, b = s**3, s-1
         assert isqrt(a*(b+1)) == s*s
