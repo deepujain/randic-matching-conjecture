@@ -273,3 +273,12 @@ The [false-twin compression obstruction](research/overnight-harmonic-local-compr
 - [Literature comparison](research/overnight-harmonic-literature.md), [sharp-coefficient audit](research/overnight-harmonic-sharp-literature.md), and [generic-framework check](research/overnight-harmonic-framework.md). The last excludes direct matching-parameter substitution, while broader priority remains unresolved.
 
 Maximum matching, maximum fractional matching, and minimum maximal matching are distinct parameters. The cited construction paper concerns the last one; the lower bounds proved here concern maximum fractional matching. No claim that the lower bounds were previously unknown follows from this distinction or from a search miss.
+
+
+## 14. A safe local reduction through degree four
+
+The [protected-twin deletion theorem](research/overnight-harmonic-low-deficit-twins.md), with [independent audit](research/overnight-harmonic-low-deficit-twins-review.md), gives a positive counterpart to the degree-five obstruction. Fix an optimal fractional matching whose support W has size 2F, hence is saturated. Suppose at least k+1 vertices outside W have the same open neighborhood of size k and form an independent set. If 0≤k≤4, some vertex outside W can be deleted with the same F and no increase in recomputed H. The decrease is strict for k≥1; for k=0 an isolated twin suffices.
+
+The proof first deletes an unprotected leaf if one exists. Otherwise every leaf is saturated, so matching capacity permits at most one leaf at any neighbor. The exact deletion formula then charges all increases to neighbors of degree below k, and explicit bounds on this boundary suffice for k≤4. The deleting vertex need not itself belong to the twin group. No global deficit condition is required for this theorem.
+
+For k≥5, neither H≤sqrt(8F) nor H≤sqrt(8F)−3 has been shown to guarantee such a deletion. The earlier unbounded obstruction has enough unprotected degree-five twins to meet the module-size condition, but is far from these low-deficit classes. Its smallest finite witness alone is not that module-size example. No all-mass 31/8 theorem or practical compressed enumeration follows.
