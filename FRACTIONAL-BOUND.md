@@ -31,6 +31,8 @@ Applying Section 1 gives r²/4≤Rm. This avoids the false shortcut r≤2ν: a t
 
 The classical self-contained argument in UPPER-BOUND.md gives m≤2R²: Rayleigh and Cauchy imply m≤Rρ, and the adjacency trace bound gives ρ²≤2m. Substitution gives ν≤√2R^(3/2) and r≤2√2R^(3/2). For an edgeless graph every quantity is zero; otherwise all divisions are by positive numbers.
 
+The stronger classical Bollobás-Erdős edge bound m≤2R²−R gives the finite refinements ν²≤2R³−R² and r²≤8R³−4R² by the same substitution. See the manuscript's literature discussion. These strengthen the finite formulas without changing the exponent or establishing novelty.
+
 ## 4. Bipartite improvement
 
 For a bipartite graph, the adjacency spectrum occurs in positive/negative pairs, so ρ²≤m. Thus m≤R² and

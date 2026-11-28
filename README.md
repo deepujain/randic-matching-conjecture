@@ -8,7 +8,7 @@ Every finite simple graph satisfies
 
 Here R is the ordinary Randić index, A the ordinary adjacency matrix, and ν the maximum matching size. Explicit connected graphs with nonsingular adjacency and perfect matchings show that the power **3/2 cannot be lowered**. The general rank constant 2√2 is not claimed optimal. For bipartite graphs, the constants improve to 2 and 1 respectively.
 
-**[Visual explanation](https://deepujain.github.io/graph-conjecture-lab/)** · [Self-contained proof](FRACTIONAL-BOUND.md) · [Extremal families](STRONGER-RESULT.md) · [Manuscript source](manuscript.tex)
+**[Visual explanation](https://deepujain.github.io/graph-conjecture-lab/)** · [Self-contained proof](FRACTIONAL-BOUND.md) · [Extremal families](STRONGER-RESULT.md) · [Paper PDF](output/pdf/manuscript.pdf) · [Manuscript source](manuscript.tex)
 
 ![Graph counterexample and research summary.](data/visual-checkpoint.png)
 
@@ -28,9 +28,11 @@ The key proof idea is to distribute limited weight over links, with each dot all
 
 ## Manuscript status
 
-[Weighted-edge bounds for adjacency rank and the Randić index](manuscript.tex) is a compiled research draft with proofs, constructions, finite witnesses, and references. The [main proof](FRACTIONAL-BOUND.md) is also readable directly on GitHub. No exported PDF is included.
+[Weighted-edge bounds for adjacency rank and the Randić index](output/pdf/manuscript.pdf) is a three-page research draft with proofs, constructions, finite witnesses, and references. The [LaTeX source](manuscript.tex) and [main proof](FRACTIONAL-BOUND.md) are also readable directly on GitHub.
 
 **It is not yet submission-ready.** Publication priority remains unconfirmed, and the draft has not received external human review or proof-assistant verification. The result should be described as a proved deduction in this checkpoint with unresolved novelty, not a verified first-ever solution.
+
+The [skeptical assessment](research/REFEREE-VERDICT.md) recommends retaining the mathematics while holding submission. A fresh proof audit found no error; the main publication blocker is whether the matching bound is already known. The agent workflow and number of registry rows are not mathematical novelty. The review also identified finite improvements from the already cited edge bound: ν²≤2R³−R² and rank(A)²≤8R³−4R², now included in the manuscript. No further broad experiment campaign is justified by this review alone.
 
 ## Agent-assisted research workflow
 
@@ -77,7 +79,7 @@ python3 research/exploration-check.py
 
 The verifiers check explicit edge lists, connectivity, every degree-weight contribution, and integer inverse or determinant certificates, plus finite-field elimination. Exact values and SHA-256 hashes are saved under data/. The two main verifiers reject optimized Python, which would disable assertions. They regenerate fixed witnesses; they are not arbitrary-certificate ingestion services. The universal inequality is proved analytically; finite verification is for the explicit examples.
 
-Optional visual checks require Playwright and Chrome: `node test_ui.cjs`. The explanation itself has no external dependencies. The manuscript compiled successfully in the built-in LaTeX editor; no exported PDF is included.
+Optional visual checks require Playwright and Chrome: `node test_ui.cjs`. The explanation itself has no external dependencies. The manuscript compiled successfully in the built-in LaTeX editor. The PDF was exported with Tectonic and all three rendered pages were visually inspected. With Tectonic available, reproduce it with `tectonic --outdir output/pdf manuscript.tex`.
 
 ## Evidence
 
