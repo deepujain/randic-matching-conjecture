@@ -16,7 +16,9 @@ The strongest reviewed result now has a **fixed logarithmic correction**:
 R \ge \frac{3}{2^{1/3}}\nu_f^{2/3} - C\nu_f^{1/3}[\log(2+\nu_f)]^P,
 \]
 
-where C and P are finite absolute constants, independent of the graph. The leading coefficient, approximately **2.38110**, is best possible, attained asymptotically by a known complete bipartite graph with a matching added inside its larger part. That family requires an error of at least order ν_f^(1/3). **A bounded multiplier at that scale remains open:** this proof still has a growing logarithmic factor. In particular it proves an error O_ε(ν_f^(1/3+ε)) for every fixed ε > 0.
+![Reviewed proof progress, from a square-root error to a fixed logarithmic correction.](data/research-progress.png)
+
+where C and P are finite absolute constants, independent of the graph. The leading coefficient, approximately **2.38110**, is best possible, attained asymptotically by a known complete bipartite graph with a matching added inside its larger part. That family requires an error of at least order ν_f^(1/3). **A bounded multiplier at that scale remains unproved here:** this proof still has a growing logarithmic factor. In particular it proves an error O_ε(ν_f^(1/3+ε)) for every fixed ε > 0.
 
 The [complete finite proof](research/overnight-randic-slack-interface-exploration.md) has [two](research/overnight-randic-slack-interface-review.md) [independent source audits](research/overnight-randic-slack-interface-second-review.md). Each round reduces the excess exponent by one quarter. A strict margin absorbs inherited coefficients through explicit size thresholds; smaller preliminary cutoff steps keep their total matching loss bounded. The proof controls every constant and threshold uniformly before choosing the finite number of rounds for a graph. This step is essential: taking a limit in the earlier ε-dependent constants would not establish the result.
 
@@ -46,6 +48,8 @@ The key proof idea is to distribute limited weight over links, with each dot all
 
 The harmonic score weights links using the sum of their endpoints' neighbor counts. Its proof keeps matching weight among dots with fewer neighbors, then assigns an effective weight to each remaining dot. Charging their links directly gives the best possible leading coefficient with a fixed error, even as matching size grows. Published graph families attain that coefficient; the contribution being assessed is the lower-bound proof.
 
+Final checks include a [global adversarial proof read](research/overnight-final-global-adversarial-review.md), an [independent priority assessment](research/overnight-polylog-final-priority-assessment.md), and the [final report](research/OVERNIGHT-FINAL-REPORT.md). These preserve the limits on review coverage and novelty.
+
 ## Manuscript status
 
 [Randić and harmonic bounds for fractional matchings](output/pdf/manuscript.pdf) is a research draft with proofs, constructions, finite witnesses, and references. The [LaTeX source](manuscript.tex), [Randić proof](CONSTANT-ONE.md), and [harmonic proof](HARMONIC-BOUND.md) are also readable directly on GitHub.
@@ -56,7 +60,7 @@ The harmonic score weights links using the sum of their endpoints' neighbor coun
 
 The second [checkpoint](research/OVERNIGHT-CHECKPOINT-2.md) proved the general harmonic bound with its optimal asymptotic coefficient, after a separate adversarial review. The [third checkpoint](research/OVERNIGHT-CHECKPOINT-3.md) replaces the growing harmonic error by an absolute constant. A [restricted Randić theorem](research/overnight-asymptotic-next.md) reaches the known family coefficient when a sublinear hub set accounts for almost all edges across a partition. That result has an [independent mathematical review](research/overnight-structural-review.md) and [literature comparison](research/overnight-structural-literature.md); the unrestricted coefficient is settled by the later paid-edge theorem above. The [reviewed fixed-selection counterexample](research/overnight-selected-budget.md) rules out one proposed transfer step without refuting that conjectured coefficient.
 
-The [earlier audit](research/NOVELTY-AUDIT-DECISION.md) remains relevant to inherited constructions and rank ingredients. The stronger proof supersedes its decision against further mathematical work, but does not establish originality or authorize submission. Overnight follow-ups are scheduled until 08:00 America/Los_Angeles on 28 November; scheduled opportunities and actual running workers are distinct.
+The [earlier audit](research/NOVELTY-AUDIT-DECISION.md) remains relevant to inherited constructions and rank ingredients. The stronger proof supersedes its decision against further mathematical work, but does not establish originality or authorize submission. The overnight campaign is complete; all delegates finished and no owned numerical search remains. The saved heartbeat configuration is paused after an automation-tool failure; app-level readback remains unavailable. See the [final report](research/OVERNIGHT-FINAL-REPORT.md) for results, review coverage, resource accounting and shutdown evidence. **To be continued:** the bounded one-third correction and historical priority remain unresolved.
 
 The [finite-error supplement](research/overnight-harmonic-finite-envelope.md) now improves the conservative harmonic error to **185/6**, with [independent review](research/overnight-harmonic-finite-envelope-review.md). It also proves that the optimal additive error is at least **31/8**. An exact [68-vertex certificate](data/harmonic-witness-verification.json) disproves error 3. The manuscript and PDF include this stronger proof and a 31/8 lower obstruction; the original supplement and its checks are captured in [checkpoint 4](research/OVERNIGHT-CHECKPOINT-4.md).
 
@@ -132,4 +136,4 @@ Optional visual checks require Playwright and Chrome: `node test_ui.cjs`. The ex
 - [Finite certificates](data/extensions-verification.json)
 - [Initial proof checkpoint](PROOF.md) and [research round](research/round-2.md)
 
-The source CSV has 305,755 rows. This was a structural screen of selected statements, not an exhaustive assessment. Equivalent expressions are counted once. A bounded seeded local search was used in the overnight campaign. No paid compute, recurring numerical pool, external contact, or submission was used. The reopened overnight campaign uses bounded scheduled proof work, with explicit process and numerical-budget limits.
+The source CSV has 305,755 rows. This was a structural screen of selected statements, not an exhaustive assessment. Equivalent expressions are counted once. A bounded seeded local search was used in the overnight campaign. No paid compute, recurring numerical pool, external contact, or submission was used. The completed overnight campaign used bounded proof work with explicit process and numerical-budget limits.
