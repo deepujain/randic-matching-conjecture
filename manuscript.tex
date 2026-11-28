@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\tr}{tr}
+\title{Weighted-edge bounds for adjacency rank\\and the Randi\'c index}
+\author{}
+\date{Research checkpoint, 27 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a finite simple graph with ordinary Randi\'c index $R$, adjacency rank $r$,
+and matching number $\nu$, a weighted-edge argument gives
+$\nu\le\sqrt2 R^{3/2}$ and $r\le2\sqrt2 R^{3/2}$. An explicit family with nonsingular
+adjacency and a perfect matching shows that the exponent $3/2$ in the rank
+bound cannot be decreased. Exact witnesses also refute three distinct linear
+rank--Randi\'c inequalities in an inspected registry snapshot. The constructions
+build on classical operations and published generalized windmills. Novelty and
+publication priority of the deductions here have not been established.
+\end{abstract}
+
+\section{A universal upper bound}
+Graphs are finite, simple and undirected. Write $A$ for the ordinary adjacency
+matrix, $r=\rank_{\mathbb R}A$, $m=|E|$, $\nu$ for maximum matching size, and
+$R=\sum_{uv\in E}(d_ud_v)^{-1/2}$, counting each unordered edge once.
+This is the ordinary Randi\'c index, not Randi\'c energy. Isolated vertices do
+not affect these quantities.
+
+\begin{lemma}Every such graph satisfies $m\le2R^2$.\end{lemma}
+\begin{proof}
+Assume $m>0$, since otherwise the claim is immediate. Let $\rho$ be the
+adjacency spectral radius, $x_v=\sqrt{d_v}$, and
+$S=\sum_{uv\in E}\sqrt{d_ud_v}$. Rayleigh's inequality gives
+$S\le m\rho$, since $x^Tx=2m$ and $x^TAx=2S$.
+Cauchy--Schwarz gives $m^2\le RS\le Rm\rho$, so $m\le R\rho$.
+Finally $\rho^2\le\tr(A^2)=2m$ implies $m\le2R^2$.
+\end{proof}
+
+\begin{lemma}
+If nonnegative edge weights $z_e$ have incident sum at most one at every
+vertex, and $F=\sum_e z_e$, then $F^2\le Rm$.
+\end{lemma}
+\begin{proof}
+Put $w_{uv}=(d_ud_v)^{-1/2}$. Weighted Cauchy--Schwarz gives
+$F^2\le(\sum z_ew_e)(\sum z_e/w_e)$.
+The first factor is at most $R$ since $z_e\le1$. By AM--GM, the second is
+at most $\frac12\sum_vd_v\sum_{e\ni v}z_e\le m$.
+\end{proof}
+
+\begin{theorem}\label{upper}
+Every finite simple graph satisfies
+$\nu^2\le Rm$ and $r^2\le4Rm$. Consequently
+\[
+ \nu\le\sqrt2 R^{3/2},\qquad r\le2\sqrt2 R^{3/2}.
+\]
+For bipartite graphs these constants improve to one and two, respectively.
+\end{theorem}
+\begin{proof}
+The indicator of a maximum matching is a feasible edge weighting of mass
+$\nu$, proving its bound. For rank, symmetry ensures a nonsingular
+principal minor of order $r$: the nonzero coefficient of $x^{n-r}$ in
+$\det(xI-A)$ is, up to sign, the sum of these principal minors and the
+product of the $r$ nonzero eigenvalues.
+Some permutation term in such a minor is nonzero. The diagonal of $A$ is
+zero, so its cycles all have length at least two. Give each undirected
+edge half its directed traversal multiplicity: one on a transposition,
+and one-half on each edge of a longer cycle. The incident weight is one
+at each covered vertex and zero elsewhere, and the total mass is $r/2$.
+The preceding lemma gives $r^2/4\le Rm$.
+Now use $m\le2R^2$. For a bipartite graph, the adjacency spectrum is
+symmetric about zero, so $\rho^2\le m$. Together with $m\le R\rho$
+this gives $m\le R^2$ and the stated improvements. The edgeless case is
+immediate. The bipartite matching coefficient one is best possible by $K_2$.
+\end{proof}
+
+\section{An obstruction to every smaller power}
+For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.
+Let $P,Q$ be the matching permutations and $J$ the all-ones $a$-by-$b$ matrix.
+Writing $d=ab-1$, direct multiplication verifies
+\[
+ \begin{pmatrix}P&J\\J^T&Q\end{pmatrix}
+ \begin{pmatrix}dP-bJ_a&J\\J^T&dQ-aJ_b\end{pmatrix}=dI.
+\]
+Thus $r=a+b$, and the two internal matchings give a perfect matching of the
+whole graph. Its ordinary index is
+\[
+ R=\frac{a}{2(b+1)}+\frac{b}{2(a+1)}+
+       \frac{ab}{\sqrt{(a+1)(b+1)}}.
+\]
+For odd integers $t\ge3$, take $a=t^3-1$, $b=t-1$. Then
+\[
+ r=t^3+t-2,\qquad
+ R=\frac32t^2-t-\frac{3}{2t}+\frac{3}{2t^2}-\frac{1}{2t^3}.
+\]
+Consequently $r/R^p\sim(2/3)^p t^{3-2p}\to\infty$ for every
+$0\le p<3/2$. These graphs are connected and nonsingular, so combined with
+Theorem~\ref{upper} this determines the optimal power exponent $3/2$.
+The best multiplicative constant is not determined.
+
+\section{Finite witnesses and literature scope}
+The registry associated with Cazenave's report~\cite{caz} records
+$r\le3R$ (1128, 6055), $r\le(2+\sqrt2)R$ (6072), and $r\le4R$
+(881, 1140, 7778) as open in the inspected snapshot. Equivalent syntax is
+not counted as distinct mathematics.
+
+The published generalized windmill~\cite[Proposition 7]{akb} is $K_{a,b}$
+with $a$ even and a matching in that part. Its matrix has Schur complement
+$-aJ_b$, hence rank $a+1$, and
+$R=a/[2(b+1)]+ab/\sqrt{a(b+1)}$.
+For $(a,b)=(144,3)$ this yields 147 vertices, rank 145 and $R=36$,
+refuting all three linear inequalities. Its construction and index formula
+are prior art; the rank and registry application are deductions here.
+For a nonsingular rational witness, the both-parts-matched graph at
+$(a,b)=(168,8)$ has 176 vertices, $R=22216/507$, and
+$r-4R=368/507>0$. No minimum-order claim is made.
+
+Conjecture 9 of the inspected 2024 version of Akbari et al.~\cite{akb}
+asks whether $R\ge c\nu^{2/3}$ for an absolute $c>0$.
+Theorem~\ref{upper} implies this with $c=2^{-1/3}$. It also proves their suggested $c=1$ for bipartite
+graphs; the general case of $c=1$ is not established here. Later resolution history and publication
+priority remain unconfirmed. Bollob\'as and Erd\H{o}s~\cite[Theorem 5]{be}
+give a stronger edge-count inequality than our lemma; the direct proof above
+keeps the sufficient deduction self-contained.
+
+Exact certificates, code, source records and independent agent reviews are at
+\url{https://github.com/deepujain/graph-conjecture-lab}.
+The commands \texttt{python3 verify.py} and
+\texttt{python3 verify\_extensions.py} check graph identities and exact
+integer inverse or determinant certificates, plus modular elimination.
+The retained agent reviews are not human referee reports or proof-assistant proofs.
+
+\begin{thebibliography}{9}
+\bibitem{akb} S. Akbari, S. Ghasemi Nezhad, R. Ghazizadeh, J. Haslegrave,
+and E. Tohidi, \emph{Lower bounds for the Randi\'c index in terms of
+matching number}, \href{https://arxiv.org/abs/2402.12884v2}{arXiv:2402.12884v2}, 2024.
+\bibitem{be} B. Bollob\'as and P. Erd\H{o}s, \emph{Graphs of extremal
+weights}, Ars Combinatoria 50 (1998), 225--233.
+\bibitem{caz} T. Cazenave, \emph{Lemmas and Conjectures in Spectral Graph
+Theory}, \href{https://arxiv.org/abs/2611.03879v1}{arXiv:2611.03879v1}, 2026.
+\end{thebibliography}
+\end{document}

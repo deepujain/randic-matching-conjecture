@@ -1,6 +1,6 @@
 # A clique with private leaves refutes two rank–Randić inequalities
 
-Status: self-contained mathematical argument with two exact computational checks. Independent mathematical review and novelty are not established.
+Historical first checkpoint: self-contained mathematical argument with two exact computational checks. Independent agent review subsequently passed; novelty remains unconfirmed. STRONGER-RESULT.md and UPPER-BOUND.md supersede the initial coefficient-four boundary.
 
 ## Source and exact statements
 
@@ -41,7 +41,7 @@ For k=144, rank(A)=288 and R=143/2+12=167/2. To refute #6072 it suffices to show
 
     (288 − 2R)/R = 242/167 > √2.
 
-Both sides are positive, and 242²=58,564 > 55,778=2·167². Hence the same family also refutes the stronger coefficient 2+√2, using a 288-vertex graph. This is a distinct inequality; duplicate syntactic forms should not inflate the result count.
+Both sides are positive, and 242²=58,564 > 55,778=2·167². Hence the same family also refutes the larger coefficient 2+√2, using a 288-vertex graph. This is a distinct inequality; duplicate syntactic forms should not inflate the result count.
 
 ## General obstruction
 
@@ -55,4 +55,4 @@ Therefore no universal inequality rank(A)≤cR can hold with a fixed real c<4. T
 
 Run `python3 verify.py` from this directory. The checker constructs explicit labeled graphs and verifies simplicity, connectivity, degrees, and the Randić sum from every edge. One rank certificate is an integer inverse checked by matrix multiplication. A second algorithm rebuilds each matrix from its edge list and proves full rank over F_101 by Gaussian elimination, which implies full real rank. The irrational comparison is reduced to an integer square comparison.
 
-These are two algorithmic checks written in one session, not two independent researchers. No Lean theorem or external referee approval is claimed. The construction and block-matrix facts are classical; novelty, if any, concerns the disposition of the exact registry entries. A literature search that finds no match does not certify novelty.
+These are two algorithmic checks written in one session, not two independent researchers. No Lean theorem or external referee approval is claimed. Independent agent review was added in round 2; see research/review-independent.md. The construction and block-matrix facts are classical; novelty, if any, concerns the disposition of the exact registry entries. A literature search that finds no match does not certify novelty.

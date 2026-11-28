@@ -1,0 +1,56 @@
+{
+  "arithmetic": "exact integer, rational, and finite-field arithmetic",
+  "scope": "Coefficient 4 counterexamples; all smaller positive coefficients also fail",
+  "witnesses": [
+    {
+      "kind": "windmill",
+      "a": 144,
+      "b": 3,
+      "vertices": 147,
+      "edges": 504,
+      "rank_exact": 145,
+      "rank_mod_101": 145,
+      "randic_exact": "36",
+      "rank_minus_4R": "1",
+      "certificate": {
+        "procedure_1": "Bareiss determinant plus repeated-row upper bound",
+        "principal_minor_determinant": -144
+      },
+      "witness_file": "witness-windmill-144-3.json",
+      "witness_sha256": "2b7947bce892acd45185620d85da51d45600afbade8c02eb08e4e390ff74d424"
+    },
+    {
+      "kind": "both_matched",
+      "a": 168,
+      "b": 8,
+      "vertices": 176,
+      "edges": 1432,
+      "rank_exact": 176,
+      "rank_mod_101": 176,
+      "randic_exact": "22216/507",
+      "rank_minus_4R": "368/507",
+      "certificate": {
+        "procedure_1": "Scaled integer inverse A*C=(ab-1)*I",
+        "inverse_scale": 1343
+      },
+      "witness_file": "witness-both_matched-168-8.json",
+      "witness_sha256": "2e4a71a97244f798fb6710a7527ac25fceaa7bce7181e29751e2edc2a9574b43"
+    },
+    {
+      "kind": "corona",
+      "a": 8,
+      "b": 224,
+      "vertices": 464,
+      "edges": 2024,
+      "rank_exact": 464,
+      "rank_mod_101": 464,
+      "randic_exact": "5176/45",
+      "rank_minus_4R": "176/45",
+      "certificate": {
+        "procedure_1": "Integer inverse A*C=I"
+      },
+      "witness_file": "witness-corona-8-224.json",
+      "witness_sha256": "91738e3e68768cc7e41c4749668d11de44118e4e01171160ef252c9697f1dded"
+    }
+  ]
+}

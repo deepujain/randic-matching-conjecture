@@ -5,25 +5,28 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome', headless: true });
   try {
-    const page = await browser.newPage({ viewport: { width: 1120, height: 950 }, deviceScaleFactor: 1 });
+    const page = await browser.newPage({ viewport: { width: 1120, height: 1400 }, deviceScaleFactor: 1 });
     const errors = [];
     page.on('pageerror', error => errors.push(String(error)));
     await page.goto(pathToFileURL(path.join(__dirname, 'index.html')).href);
-    if (await page.locator('#rank').textContent() !== '72') throw Error('Initial rank');
-    if (await page.locator('#bound').textContent() !== '70.5') throw Error('Initial bound');
-    if (await page.locator('circle').count() !== 72) throw Error('Witness drawing size');
-    await page.screenshot({ path: path.join(__dirname, 'data/visual-checkpoint.png'), fullPage: true });
-    await page.locator('#size').fill('12');
-    await page.locator('#size').dispatchEvent('input');
-    if (await page.locator('#rank').textContent() !== '288') throw Error('Updated rank');
-    if (!(await page.locator('#stronger').textContent()).includes('242² > 2 × 167²')) throw Error('Irrational certificate');
-    await page.locator('#size').fill('2');
-    await page.locator('#size').dispatchEvent('input');
-    if (!(await page.locator('#verdict').textContent()).includes('does not refute')) throw Error('Non-counterexample state');
+    if (await page.locator('#rank').textContent() !== '145') throw Error('Initial rank');
+    if (await page.locator('#bound').textContent() !== '144') throw Error('Initial bound');
+    if (await page.locator('circle').count() !== 147) throw Error('Witness drawing size');
+    if (await page.locator('line').count() !== 504) throw Error('Witness edge count');
+    if (await page.locator('h1').count() !== 1) throw Error('Duplicate heading');
+    if (!(await page.locator('footer').textContent()).includes('Weighted edge certificates')) throw Error('Final proof description');
+    await page.locator('body').screenshot({ path: path.join(__dirname, 'data/visual-checkpoint.png') });
+    await page.locator('#example').selectOption('both');
+    if (await page.locator('#rank').textContent() !== '176') throw Error('Updated rank');
+    if (!(await page.locator('#verdict').textContent()).includes('368/507')) throw Error('Exact comparison');
+    if (await page.locator('circle').count() !== 176 || await page.locator('line').count() !== 1432) throw Error('Nonsingular graph drawing');
+    await page.locator('#example').selectOption('initial');
+    if (await page.locator('#rank').textContent() !== '72') throw Error('Historical witness');
+    if (await page.locator('circle').count() !== 72 || await page.locator('line').count() !== 666) throw Error('Historical graph drawing');
     await page.setViewportSize({ width: 390, height: 844 });
     if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) throw Error('Mobile overflow');
     if (errors.length) throw Error(errors.join('\n'));
-    console.log('Default witness, alternate witness, non-counterexample, exact comparison, drawing size, and mobile layout passed.');
+    console.log('Three exact witness values, every drawn vertex/edge count, switching behavior, and mobile layout passed.');
   } finally {
     await browser.close();
   }

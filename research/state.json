@@ -1,0 +1,33 @@
+{
+  "round": "2",
+  "status": "completed_mathematical_round",
+  "publication_priority": "unconfirmed",
+  "independent_agent_review": "passed",
+  "formal_proof_assistant": "not_provided",
+  "human_referee": "not_provided",
+  "universal_bounds": {
+    "matching": "nu <= sqrt(2) R^(3/2)",
+    "adjacency_rank": "rank(A) <= 2 sqrt(2) R^(3/2)"
+  },
+  "bipartite_bounds": {
+    "matching": "nu <= R^(3/2)",
+    "adjacency_rank": "rank(A) <= 2 R^(3/2)"
+  },
+  "optimal_power_exponent": "3/2",
+  "distinct_refuted_inequalities": 3,
+  "registry_rows": [
+    "1128",
+    "6055",
+    "6072",
+    "881",
+    "1140",
+    "7778"
+  ],
+  "active_agents": 0,
+  "owned_numerical_processes": 0,
+  "next_open_questions": [
+    "Optimal general coefficient for rank at exponent 3/2",
+    "General matching constant c=1",
+    "Publication history and novelty of the integrated deductions"
+  ]
+}

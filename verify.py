@@ -2,12 +2,15 @@
 """Two exact checks of explicit clique-corona counterexamples. Standard library only."""
 import hashlib
 import json
+import sys
 from collections import Counter
 from fractions import Fraction
 from math import isqrt
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+if not __debug__:
+    sys.exit("Verification requires assertions enabled; run python3 verify.py without -O.")
 
 
 def witness(k):
