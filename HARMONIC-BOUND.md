@@ -227,7 +227,23 @@ The new step is stability of the preceding greedy selection. Along any sequence 
 
 The source explicitly checks boundedness before taking subsequences, zero-denominator limits, the order of the fixed tolerance and graph limits, exceptional incident edges, and the uniform contradiction quantifier. A [manuscript artifact audit](research/overnight-manuscript-sharp-review.md) checks the integrated proof separately.
 
-The exact finite universal constant remains in [31/8,185/6]. No effective rate, extremal classification, historical novelty or external human acceptance is implied by this asymptotic theorem.
+The exact finite universal constant remains in [31/8,185/6]. No effective rate, extremal classification, historical novelty or external human acceptance follows from this asymptotic theorem alone. The next section gives the separately proved finite extension.
+
+## 11. Exact eventual finite bound and bounded-mass compression
+
+The [finite frontier proof](research/overnight-harmonic-finite-frontier.md), with [first](research/overnight-harmonic-finite-frontier-review.md) and [second](research/overnight-harmonic-finite-second-review.md) independent audits, proves
+
+    H > sqrt(8F) - 31/8,    F >= 16*10000^4 = 1.6*10^17.
+
+Consequently H>2sqrt(r)−31/8 whenever r≥32*10000^4. This uses r≤2F and the fractional-matching threshold. The proof quantifies weighted stability and shows that the finite lower certificate increases with both defect variables. Its last scalar comparison has a strictly positive completed square; it does not infer a finite statement from a limiting inequality. The intermediate [quantitative stability proof](research/overnight-harmonic-quantitative-stability.md) and [audit](research/overnight-harmonic-quantitative-stability-review.md) remain as derivation evidence.
+
+For fixed q=2F≥1, the separately [proved compression](research/overnight-harmonic-bounded-mass.md), with [audit](research/overnight-harmonic-bounded-mass-review.md), gives an induced graph with the same F, no larger H, and at most
+
+    B(q)=q+3q(q+1)[16q(q+1)]^q
+
+vertices. It protects an optimal half-integral matching support and averages exact harmonic changes when deleting unprotected vertices. This establishes the existence of a suitable deletion, without assuming general deletion monotonicity. Together with the threshold theorem, any counterexample to the finite universal 31/8 conjecture has a representative on at most B(32*10000^4) vertices. That number is far beyond practical enumeration. No such enumeration has been performed, and the finite universal conjecture remains open here. The elementary regime F≤5/2 also satisfies the bound strictly.
+
+Historical priority remains unconfirmed. A [new source comparison](research/overnight-sharp-harmonic-priority.md) distinguishes the sharp additive theorem from the inspected leading-order and degree-based results, and records two specific unread theorem bodies.
 
 ## Evidence and open limits
 

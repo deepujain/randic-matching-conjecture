@@ -14,6 +14,10 @@ The harmonic-index branch also proves **H ≥ 2√(2ν_f) − 185/6**, with the 
 
 The universal [stability theorem](research/overnight-harmonic-effective-cross-volume.md), independently [reviewed](research/overnight-harmonic-effective-cross-volume-review.md), determines the **sharp asymptotic additive error: 31/8**. It proves limsup(√(8ν_f)−H)≤31/8 as ν_f grows, and the same constant for the rank deficit 2√rank(A)−H. A connected full-rank sequence approaches equality. This settles that asymptotic constant in the written proof; the finite bound with error 31/8 and publication priority remain unresolved. The current nine-page paper contains the complete argument. See [checkpoint 9](research/OVERNIGHT-CHECKPOINT-9.md).
 
+The [eventual finite theorem](research/overnight-harmonic-finite-frontier.md), checked by [two](research/overnight-harmonic-finite-frontier-review.md) [independent audits](research/overnight-harmonic-finite-second-review.md), strengthens this to **H > √(8ν_f) − 31/8 whenever ν_f ≥ 1.6 × 10¹⁷**. A separate [compression theorem](research/overnight-harmonic-bounded-mass.md), with [audit](research/overnight-harmonic-bounded-mass-review.md), reduces the unresolved range to finitely many graphs, with an astronomically impractical size bound. No enumeration or all-mass proof is claimed.
+
+A [reviewed original-degree argument](research/overnight-randic-effective-volume.md) also improves the unrestricted Randić asymptotic lower coefficient from 3/2 to **√3 · 2^(1/3) ≈ 2.18225**, with error O(ν_f^(5/9)). Its [audit](research/overnight-randic-effective-volume-review.md) confirms validity; sharpness and priority remain unresolved. These additions are complete proof supplements; the nine-page PDF currently covers checkpoint 9 and will be consolidated before the overnight deadline. See [checkpoint 10](research/OVERNIGHT-CHECKPOINT-10.md).
+
 ![Graph counterexample and research summary.](data/visual-checkpoint.png)
 
 ## What the proof does
