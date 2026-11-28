@@ -20,18 +20,18 @@ The constants one and two are sharp uniformly, by a single edge; explicit
 families show that the power $3/2$ cannot be lowered. We also prove
 $R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}$.
 A paid-edge comparison further proves the sharp asymptotic coefficient
-$R\ge(3/2^{1/3})F^{2/3}-O(F^{3/5})$.
+$R\ge(3/2^{1/3})F^{2/3}-O_\varepsilon(F^{8/15+\varepsilon})$
+for every fixed $\varepsilon>0$, via finite adaptive iteration.
 The constant-one statement implies the stronger value suggested after
 Conjecture 9 in the inspected 2024 version of Akbari et al.
 For the ordinary harmonic index $H$, a degree-prefix argument gives
 $F\le\lceil H\rceil(\lceil H\rceil+1)/2$. An effective-weight refinement proves
 $H\ge2\sqrt{2F}-O(1)$, with optimal asymptotic leading coefficient
 by a published join family. Consequently $H\ge2\sqrt r-O(1)$,
-again with optimal leading coefficient. A greedy degree-selection argument
-first bounds the asymptotic additive error by $13/2$. A stability
-refinement then proves the sharp universal bound
-$\limsup_{F\to\infty}(\sqrt{8F}-H)\le31/8$, also for the rank
-deficit $2\sqrt r-H$. A connected full-rank sequence attains this limit.
+again with optimal leading coefficient. A greedy degree-selection and paid defect argument proves the strict finite
+bound $H>\sqrt{8F}-31/8$ for $F\ge7{,}777{,}636$. Thus the universal
+asymptotic additive error is exactly $31/8$, also for the rank deficit
+$2\sqrt r-H$, by a connected full-rank sequence attaining that limit.
 Classical ingredients and constructions are credited. Publication priority
 remains unconfirmed; this is a research draft, not a refereed paper.
 \end{abstract}
@@ -251,6 +251,150 @@ is inherited from the credited matched bipartite families; no new
 construction priority is asserted.
 \end{proof}
 
+\subsection{Quantitative debt and finite adaptive iteration}
+Put $K_*=3/2^{1/3}$. The preceding error can be improved without
+changing the sharp coefficient.
+\begin{theorem}\label{quantR}
+For every fixed $\varepsilon>0$ there is a constant $C_\varepsilon$
+such that every finite simple graph satisfies
+\[
+ R\ge K_*F^{2/3}-C_\varepsilon F^{8/15+\varepsilon}.
+\]
+More precisely, for each fixed integer $k\ge0$, the error is
+$O_k(F^{r_k})$, where
+\[
+ r_k=\frac{40-4(2/5)^k}{75-12(2/5)^k}.
+\]
+No error bound $O(F^{8/15})$ is asserted.
+\end{theorem}
+\begin{proof}
+Use the original-degree partition and retained matching of the proof
+of Theorem~\ref{sharpR}, with $1\le D<B$, $f>0$ and $\delta=h/B<1$.
+Write $\eta=\sqrt{D/B}$, $A_0=1-\eta>0$, and
+$\kappa=\sqrt{1-\delta}$. Its endpoint exception is exactly
+\[
+ \epsilon_0=\sum_{uv}\frac{z_{uv}}{\sqrt{d_ud_v}}
+           \frac{\sqrt{d_u}+\sqrt{d_v}}{2\sqrt B}
+       \le\eta U.
+\]
+Retaining the finer cross-inflation factor rather than replacing it
+by $1/2$ also leaves a nonnegative unused contribution
+\[
+ Z=\sum_{v\in N:d_v>0}
+ \frac{q_v^2}{2\sqrt{Bd_v}(\sqrt{d_v}+\sqrt{c_v})^2}
+ \ge\frac1{8\sqrt B}\sum_{v\in N:d_v>0}\frac{q_v^2}{d_v^{3/2}}.
+\]
+Indeed the unused endpoint baseline minus the cross-inflation bound
+leaves this expression, less the matching exception $\epsilon_0$.
+It remains valid at $c_v=0$, where $q_v=d_v$; isolates are omitted.
+Thus $R\ge A_0U+\kappa\sqrt c+Z$.
+
+Set
+\[
+ S_0=\sum_v\ell_vq_v,\quad W=\sum_v\ell_vd_v,\quad
+ Y=c+S_0,\quad L_0=\sqrt{DB}.
+\]
+Loaded vertices lie in $\{d\le D\}$, and
+$2T\le W\le Y$, $Y\le3m$. Cauchy, $\ell_v^2\le\ell_v$, and
+$d_v\le D$ on loaded vertices give
+\[
+ S_0^2\le\left(\sum\frac{q_v^2}{d_v^{3/2}}\right)
+              \left(\sum\ell_v^2d_v^{3/2}\right)
+       \le8L_0ZW\le8L_0ZY.
+\]
+With $t=S_0/\sqrt Y$ and
+$\sqrt Y-\sqrt c\le S_0/\sqrt Y$, square completion yields
+\[
+ R+2\kappa^2L_0\ge A_0U+\kappa\sqrt Y
+                      +\frac{(t-4\kappa L_0)^2}{8L_0}.
+\]
+In particular, scalar minimization gives the finite certificate
+\begin{equation}\label{surplusR}
+ R+2\kappa^2L_0\ge K_*A_0^{1/3}\kappa^{2/3}f^{2/3}.
+\end{equation}
+It does not require $c>0$.
+
+We need its quantitative debts. Put $g=U-f^2/T\ge0$ and
+$J=W-2T\ge0$. Since $2T\le Y-J$ and $J<Y$,
+\[
+ U\ge g+\frac{2f^2}{Y-J}
+   \ge g+\frac{2f^2}{Y}+\frac{2f^2J}{Y^2}.
+\]
+Subtracting the same scalar minimum shows that the nonnegative slack
+\[
+ E_0=R+2\kappa^2L_0-K_*A_0^{1/3}\kappa^{2/3}f^{2/3}
+ \quad\hbox{satisfies}\quad
+ E_0\ge A_0g+\frac{2A_0f^2J}{Y^2}.
+\]
+Let $\mu=T/f$, $a_e=\sqrt{d_ud_v}$, and
+$b_e=(\sqrt{d_u}-\sqrt{d_v})^2$. Exact weighted identities give
+\[
+ \sum z_eb_e=J,\qquad
+ \sum z_e\frac{(a_e-\mu)^2}{a_e}=\frac{T^2g}{f^2}.
+\]
+For $M\ge8\mu$, an edge with an endpoint degree above $M$ has
+either $a_e\ge M/4\ge2\mu$, giving $(a_e-\mu)^2/a_e\ge M/16$,
+or $a_e<M/4$, giving $b_e>M/2$. Hence its total retained mass is at most
+\begin{equation}\label{tailR}
+ \frac{16}{M}\left(J+\frac{T^2g}{f^2}\right)
+ \le\frac{12E_0Y^2}{A_0f^2M}.
+\end{equation}
+This counts matching mass, not the number of exceptional edges.
+
+It suffices to consider $R\le K_*F^{2/3}$: the complementary class
+already exceeds the desired leading expression. Here $m=O(F^{4/3})$
+with an absolute constant. Whenever $f\sim F$,
+$Y^2/f^2=O(F^{2/3})$ and $T/f=O(F^{1/3})$ uniformly.
+Fix a target exponent $8/15<r\le4/7$. Suppose a restriction of
+one original optimum has lost $O(F^{r+1/3})$ mass and has support
+degrees at most $D=F^d$, $1/3<d<2/3$.
+Choose $B=F^{(4-d)/5}$ and set $s(d)=(2+2d)/5$.
+In the slack $E_0$, the mass, hub, additive-volume and relative-credit
+costs have exponents respectively
+\[
+ r,\qquad s(d),\qquad s(d),\qquad 4/15+3d/5\le s(d).
+\]
+Thus $E_0=O(F^{\max(r,s(d))})$. Positivity of all factors holds
+uniformly above a fixed sufficiently large threshold.
+If $s(d)>r$ and
+\[
+ d'=s(d)+1/3-r\in(1/3,d),
+\]
+then $M=F^{d'}\ge8T/f$ eventually. Equation~\eqref{tailR} bounds
+the additional lost mass by
+\[
+ O(F^{s(d)+2/3-d'})=O(F^{r+1/3}).
+\]
+It is added to, rather than substituted for, the loss already incurred.
+A fixed finite number of restrictions preserves this shared loss budget.
+At a final stage with $s(d)\le r$, \eqref{surplusR} gives error $O(F^r)$.
+
+Initialize $d_0=1-r$: elementary degree counting loses at most
+$2m/F^{d_0}=O(F^{r+1/3})$. The transfer recurrence is
+\[
+ d_{j+1}=11/15-r+(2/5)d_j.
+\]
+Its solution is $d_j=d_*+(2/5)^j(d_0-d_*)$, where
+$d_*=11/9-5r/3$. Requiring $s(d_k)=r$, that is
+$d_k=(5r-2)/2$, gives exactly the displayed $r=r_k$.
+For every fixed $k$, all $d_j$ lie in $(1/3,2/3)$; for $j<k$
+they strictly decrease and satisfy $s(d_j)>r_k$. The finite induction
+therefore applies, with constants and thresholds depending only on $k$.
+For $k=0$ the initialization is already final. Finally
+\[
+ r_k-8/15=\frac{4(2/5)^k}{5(25-4(2/5)^k)}\longrightarrow0.
+\]
+Fixing $\varepsilon$ first and choosing one finite $k$ proves the theorem.
+The constants need not be uniform in $k$, so the exact endpoint does
+not follow. Bounded $F$ is covered by enlarging the constant, with
+$F=0$ immediate.
+\end{proof}
+
+The sharp family in Theorem~\ref{sharpR} has
+$K_*F^{2/3}-R=t+1/8+O(1/t)\sim(2F)^{1/3}$, so a universal
+error $o(F^{1/3})$ is impossible. The sufficiency of $O(F^{1/3})$
+remains open here.
+
 \section{Why the power cannot be lowered}
 For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.
 This pattern is prior art: Favaron, Mah\'eo and Sacl\'e~\cite[p.~14]{fms}
@@ -430,199 +574,194 @@ throughout the specified matching-core family with even $a\ge b+1$,
 arbitrary hub graph, and arbitrary independent satellites adjacent only
 to hubs. That class-restricted theorem is not a reduction of all graphs.
 
-\subsection{A preliminary universal asymptotic additive bound}
-\begin{theorem}\label{asymptoticH}
-Uniformly over finite simple graphs as $F\to\infty$,
-\[
- \limsup\bigl(\sqrt{8F}-H\bigr)\le\frac{13}{2}.
-\]
-The corresponding rank deficit satisfies
-$\limsup_{r\to\infty}(2\sqrt r-H)\le13/2$.
-These statements do not assert a finite universal additive constant $13/2$.
-\end{theorem}
-\begin{proof}
-Graphs of order less than five have bounded $F$. Otherwise repeatedly
-select a vertex of current maximum degree into $X$, stopping when
-$b=|X|\ge5$ and $\Delta(G-X)\le b^2-4b$. The process terminates.
-For $b\ge6$ the last selected vertex had current degree at least
-$L_b=b^2-6b+6$: at the preceding step the stop test failed, and
-degrees are integers. Current maximum degrees cannot increase under
-deletion. Every selected vertex therefore had original degree at least
-$L_b$.
-
-Retain optimal fractional weights only inside $Y=V\setminus X$.
-Their mass $P$ is at least $F-b$. Write $m=e(Y)$ and $E=m-P\ge0$.
-Every original degree in $Y$ is at most $b+\Delta$, where
-$\Delta=\Delta(G[Y])$. For $P>0$, the used harmonic weights have sum at least $P^2/T$,
-where $T=\frac12\sum_{v\in Y}\ell_vd_v\le m+bP=(b+1)P+E$
-for retained loads $\ell_v$. The unused weights have sum at least
-$E/(b+\Delta)$. Consequently,
-\[
- H_Y\ge\frac{P}{b+1+E/P}+\frac{E}{b+\Delta}
- \ge\frac{P}{b+1}
-       +E\left(\frac1{b+\Delta}-\frac1{(b+1)^2}\right).
-\]
-For $P=0$ the last inequality follows directly from
-$H_Y\ge m/(b+\Delta)$.
-
-If all selected original degrees are at least $L>0$, expanding
-$1/(x+t)\ge1/x-t/x^2$ on their cross edges gives
-\[
- H_X\ge2b-\frac{3e(X)+2b^2}{L}-\frac{4bm}{L^2}.
-\]
-Indeed each selected vertex $u$ contributes at least
-$2-2d_X(u)/d_u-2b/d_u-4m/d_u^2$ on cross edges.
-After crediting an internal edge's actual harmonic weight, its net
-loss is $2/d_u+2/d_v-2/(d_u+d_v)\le3/L$.
-
-For $b\ge100$ put
-\[
- t_b=\frac{4b}{L_b^2},\quad
- \alpha_b=\frac1{b+1}-t_b,\quad
- \delta_b=\frac1{b^2-3b}-\frac1{(b+1)^2}-t_b,\quad
- K_b=\frac{7b^2-3b}{2L_b}.
-\]
-Both $\alpha_b$ and $\delta_b$ are positive. To check explicitly,
-$L_b\ge(47/50)b^2$, hence $t_b\le10000/(2209b^3)<5/b^3$,
-whereas
-\[
- \frac1{b^2-3b}-\frac1{(b+1)^2}
- =\frac{5b+1}{b(b-3)(b+1)^2}
- \ge\frac{50000}{10201b^3}>\frac{10000}{2209b^3}.
-\]
-Also $\alpha_b\ge1/(2b)-5/b^3>0$.
-Combining the two contributions and using $m=P+E$ now yields
-\[
- H\ge\alpha_b P+2b-K_b+\delta_b E
-   \ge\alpha_b F+2b-K_b-b\alpha_b.
-\]
-Since $\sqrt{8F}-\alpha F\le2/\alpha$ for $\alpha>0$,
-\[
- \sqrt{8F}-H\le C_b:=2/\alpha_b-2b+K_b+b\alpha_b.
-\]
-Here $1/\alpha_b-(b+1)\to0$, $K_b\to7/2$, and
-$b\alpha_b\to1$, so $C_b\to13/2$.
-
-The remaining bounded-count case is uniform: if $b\le M$, then
-each original degree in $Y$ is at most $b+\Delta\le M^2$, whence
-$H\ge(F-M)/M^2$. For fixed $M$ the deficit therefore tends to
-minus infinity with $F$. Given $\varepsilon>0$, choose $M\ge100$
-so that $C_b\le13/2+\varepsilon$ for all $b\ge M$, then apply
-this bounded-count estimate to $b<M$. This proves the uniform limit.
-The rank conclusion follows from $r\le2F$.
-\end{proof}
-
-The private-leaf sequence above has $r=2F\to\infty$ and deficit
-tending to $31/8$. This preliminary argument places the asymptotic additive errors for
-either parameter in $[31/8,13/2]$; the next theorem determines them.
-The finite universal interval $[31/8,185/6]$ and the conditional class
-results are distinct. These comparisons do not establish historical priority.
-
-\subsection{The sharp universal asymptotic additive error}
+\subsection{The exact eventual finite bound}
 \begin{theorem}\label{sharpH}
-Uniformly over finite simple graphs,
+Every finite simple graph with $F\ge7{,}777{,}636$ satisfies
 \[
- \limsup_{F\to\infty}(\sqrt{8F}-H)\le\frac{31}{8},\qquad
- \limsup_{r\to\infty}(2\sqrt r-H)\le\frac{31}{8}.
+ H>\sqrt{8F}-31/8.
 \]
-Both asymptotic additive constants are best possible. The finite
-universal inequality with error $31/8$ is not established here.
+Consequently $H>2\sqrt r-31/8$ for $r\ge15{,}555{,}272$.
+The uniform asymptotic additive constant for either parameter is
+exactly $31/8$. The finite inequality at all smaller masses is
+not established here.
 \end{theorem}
 \begin{proof}
-Consider any sequence with $F\to\infty$ and nonnegative deficit
-$\sqrt{8F}-H$. Use the greedy partition and notation of the preceding
-proof. Its bounded-count estimate forces $b\to\infty$. Put
-$x=\sqrt F/b$. The exact certificate there and $H\le\sqrt{8F}$ give
+Graphs of order below seven have $F\le3$, so assume at least seven
+vertices. Greedily select a vertex of maximum current degree into
+$X$, forcing seven selections and thereafter stopping at the first
+count $b\ge7$ such that, with $Y=V\setminus X$,
 \[
- (b\alpha_b)x^2+2-K_b/b-\alpha_b\le\sqrt8\,x.
+ \Delta=\Delta(G[Y])\le b^2-6b.
 \]
-As $b\alpha_b\to1$, this first bounds $x$; each subsequential limit
-satisfies $(x-\sqrt2)^2\le0$. Consequently
+Empty remainders have maximum degree zero. The process terminates.
+For terminal $b\ge8$, the preceding test failed, so the last selected
+vertex had current degree at least
+$L=b^2-8b+8$. Current maxima cannot increase under deletion;
+therefore every selected original degree is at least $L$.
+
+Retain an optimal fractional matching only inside $Y$, with mass $P$,
+loads $\ell_v$, $m=e(Y)$ and $E=m-P\ge0$. Then $F-b\le P\le F$.
+When $P>0$, put
 \[
- F/b^2\to2,\qquad P/b^2\to2,\qquad H/b\to4.
+ w=\frac1{2P}\sum_{v\in Y}\ell_vd_X(v)\in[0,b].
 \]
-In particular $P>0$ eventually. Retain the exact weighted cross volume
-\[
- w=\frac1{2P}\sum_{v\in Y}\ell_v d_X(v),\qquad 0\le w\le b.
-\]
-The reciprocal factor satisfies $T\le m+Pw$. Splitting used and unused
-weights as before gives
-\begin{equation}\label{weightedsharp}
+The used harmonic reciprocal factor is at most $m+Pw$: split the
+loaded original degree sum into internal incidences and cross incidences.
+Unused coefficients have total mass $E$, and each internal edge has
+weight at least $1/(b+\Delta)$. Thus
+\begin{equation}\label{finitecore}
  H_Y\ge\frac{P}{1+w+E/P}+\frac{E}{b+\Delta}.
 \end{equation}
-The unused term alone, $H=O(b)$ and $b+\Delta\le b^2-3b$ imply
-$E=O(b^3)$, hence $m=O(b^3)$. The preceding external estimate now
-gives $H_X\ge2b-O(1)$, so $\limsup H_Y/b\le2$.
+In particular $H_Y\ge P/(b+1)+E\{1/(b+\Delta)-1/(b+1)^2\}$.
+For $P=0$ the latter bound follows directly from $H_Y\ge m/(b+\Delta)$.
 
-Set $v=w/b\in[0,1]$ and $e=E/(Pb)\ge0$; both are bounded.
-Dividing \eqref{weightedsharp} by $b$ yields
-\[
- \frac{H_Y}{b}\ge\frac{P/b^2}{1/b+v+e}
-                  +\frac{(P/b^2)e}{1-3/b}.
-\]
-For any convergent subsequence of $(v,e)$, its limiting sum $v+e$
-cannot vanish, since the first term would diverge. At its limit,
-\[
- \frac1{v+e}+e\le1,\qquad
- \frac1{v+e}+e\ge\frac1{1+e}+e
-                =1+\frac{e^2}{1+e}\ge1.
-\]
-Thus every limit is $(v,e)=(1,0)$, proving
-\[
- w/b\to1,\qquad E=o(b^3),\qquad m=o(b^3).
-\]
-
-Write $w=\sum_{u\in X}c_u$, where
-$c_u=(2P)^{-1}\sum_{v\in N(u)\cap Y}\ell_v
-\le\min\{1,d_u/(2P)\}$.
-For fixed $0<\eta<1$, at most $(b-w)/\eta=o(b)$ selected vertices
-have $d_u<(1-\eta)2P$. Call them bad. The good selected vertices
-have original degree at least $(1-\eta)2P\sim4(1-\eta)b^2$;
-the bad ones still have degree at least $L_b\sim b^2$.
-It follows, by first taking the graph limit and then $\eta\downarrow0$,
-that
-\[
- \limsup 2b\sum_{u\in X}\frac1{d_u}\le\frac12.
-\]
-For clarity keep the individual-degree version of the external estimate:
-\[
+For clarity the individual external charge is
+\begin{equation}\label{externalfinite}
  H_X\ge2b-2b\sum_{u\in X}\frac1{d_u}
- -\sum_{uz\in E(X)}\left(\frac2{d_u}+\frac2{d_z}
-                          -\frac2{d_u+d_z}\right)
- -4m\sum_{u\in X}\frac1{d_u^2}.
-\]
-Its kernel decreases in both arguments. At most $o(b^2)$ internal
-edges meet a bad vertex, and their kernels are at most $3/L_b$,
-so their total is $o(1)$. The remaining at most $b(b-1)/2$ edges
-have kernel at most $3/[(1-\eta)2P]$. Thus the kernel sum has
-limsup at most $3/8$ after $\eta\downarrow0$. The final term is
-at most $4mb/L_b^2=o(1)$. Therefore
+ -\sum_{uv\in E(X)}K_0(d_u,d_v)-4m\sum_{u\in X}\frac1{d_u^2},
+\end{equation}
+where $K_0(x,y)=2/x+2/y-2/(x+y)$.
+To obtain it, expand $1/(d_u+d_v)\ge1/d_u-d_v/d_u^2$ on each
+cross edge. For each selected $u$ the neighbor-degree sum is at most
+$b d_u+2m$. Crediting actual internal-$X$ edges gives precisely the
+kernel displayed. Since $K_0(x,y)\le3/L$ when $x,y\ge L$,
 \[
- H_X\ge2b-7/8-o(1).
+ H_X\ge2b-K-4bm/L^2,\qquad K=(7b^2-3b)/(2L).
 \]
-The earlier used/unused estimate also gives $H_Y\ge P/(b+1)$.
-Using $P\ge F-b$ and AM--GM,
+
+Suppose first $b\ge35$. Then $L\ge(7/9)b^2$, and put
+\[
+ \alpha=\frac1{b+1}-\frac{4b}{L^2},\qquad
+ \delta_b=\frac1{b^2-5b}-\frac1{(b+1)^2}-\frac{4b}{L^2}.
+\]
+Here $\delta_b>0$: the first reciprocal difference is
+$(7b+1)/[b(b-5)(b+1)^2]$, bounded below by
+$7(35/36)^2/b^3>324/(49b^3)\ge4b/L^2$.
+The strict rational comparison is $420175>419904$.
+Also $1-2/b\le b\alpha\le1$, $\alpha>0$ and $K<9/2$.
+Combining the two charges gives
+\[
+ H\ge\alpha P+2b-K+\delta_bE
+   \ge\alpha F+2b-K-b\alpha.
+\]
+To prove strictness, suppose a putative violation has
+$\sqrt{8F}-H\ge31/8$. With $x=\sqrt F/b$ this implies
+\[
+ g_b(x)=(1-2/b)x^2-\sqrt8x+2-13/(8b)\le0.
+\]
+For $x\ge2$ the function increases and
+$g_b(2)>1/3-77/(8b)>0$. On
+$[0,x_0]$, $x_0=\sqrt{1+1/b}$, it decreases, and
+\[
+ g_b(x_0)>1/6-97/(24b)-2/b^2>0.
+\]
+These comparisons use $\sqrt8<17/6$ and
+$\sqrt{1+t}\le1+t/2$; the last numerator is $4b^2-97b-48>0$.
+Hence $x_0<x<2$, so $1<p=P/b^2<4$ and $P>0$.
+
+Set $e=E/(Pb)$, $z=1/b$, $v=w/b$, and $C_0=31/8$.
+Keeping the full violation constant in the upper external-charge
+comparison and using $\sqrt8x-2\le x^2\le p+1/b$ gives
+\[
+ \frac1{1+e+z}+\frac e{1-5/b}
+ \le\frac{H_Y}{pb}\le1+A+\gamma e,
+\]
+where
+\[
+ A=\frac{K+1-C_0}{pb}+\frac{4b^2}{L^2}
+ \le\frac{13}{8b}+\frac{324}{49b^2},\qquad
+ \gamma=4b^3/L^2\le324/(49b)<1/5.
+\]
+The upper bound on $A$ remains valid if its first numerator is negative.
+The function
+$\phi(e)=1/(1+e+z)+e/(1-5/b)-\gamma e$
+is increasing for $e\ge1/3$, as $\phi'>1-1/5-9/16>0$.
+At $1/3$, reciprocal tangent bounds give
+\[
+ \phi(1/3)-(1+A)\ge
+ \frac{196b^2-6409b-15552}{2352b^2}>0.
+\]
+The numerator is $233$ at $35$ and increases thereafter. Thus
+$e<1/3$ and $m<4b^2(1+b/3)$.
+
+We now retain the individual reciprocals in \eqref{externalfinite}.
+Put $a=b-w$, $t=2P$, and
+\[
+ c_u=t^{-1}\sum_{v\in N(u)\cap Y}\ell_v.
+\]
+Then $0\le c_u\le\min(1,d_u/t)$ and $\sum c_u=w$.
+Writing $h_u=(1-c_u)/L$, direct comparison in the cases $d_u\ge t$
+and $d_u<t$ gives
+\[
+ 1/d_u\le1/t+h_u,\qquad
+ 1/d_u^2\le1/t^2+h_u(1/L+1/t).
+\]
+In reciprocal variables the kernel is $2r+2s-2rs/(r+s)$; both
+partial derivatives lie in $[0,2]$. Summing its bound
+$3/t+2h_u+2h_v$ over internal-$X$ edges and using
+$\sum h_u=a/L$, equations~\eqref{finitecore}--\eqref{externalfinite}
+yield $H\ge Q(a,E)$, where
 \[
  \begin{aligned}
- H&\ge\frac{F-b}{b+1}+2b-\frac78-o(1)\\
-  &=\frac F{b+1}+2(b+1)-\frac{31}{8}
-        +\frac1{b+1}-o(1)\\
-  &\ge\sqrt{8F}-\frac{31}{8}-o(1).
+ Q(a,E)={}&\frac{P}{b+1-a+E/P}+\frac{E}{b^2-5b}+2b
+       -\frac{7b^2}{4P}-\frac{4ba}{L}-\frac{b(P+E)}{P^2}\\
+       &-\frac{4(P+E)a}{L^2}-\frac{2(P+E)a}{LP}.
  \end{aligned}
 \]
-If the uniform conclusion failed, some fixed positive tolerance would
-provide graphs with arbitrarily large $F$ and deficit above
-$31/8$ plus that tolerance. They form a nonnegative-deficit sequence
-contradicting this estimate. Negative-deficit graphs need no bound.
-The rank conclusion follows from $r\le2F$, and the private-leaf
-sequence with $r=2F$ proves sharpness for both parameters.
+For actual fixed $P,E$, vary $a$ through $[0,b]$. Its denominator
+is positive and at most $(143/105)b$. The positive derivative term
+is greater than $(105/143)^2>1/2$. The three negative terms are
+less than $6/b$, $10/b$, $1/b$, respectively; these follow from
+$L\ge7b^2/9$, $m<(152/105)b^3$, and $E/P<b/3$.
+Thus $Q_a>1/2-17/b>0$. At $a=0$, every intermediate $E\ge0$ has
+\[
+ Q_E\ge\frac1{b^2-5b}-\frac1{(b+1)^2}-\frac b{P^2}
+       >\frac{5-1}{b^3}>0.
+\]
+Consequently
+\[
+ H\ge Q(a,E)\ge Q(0,0)=\frac{P}{b+1}+2b-\frac{b(7b+4)}{4P}.
+\]
+
+It remains to compare this scalar bound with
+$\sqrt{8(P+b)}-31/8$. Put $q=2b^2+3b+2-P$. The gap is
+\[
+ G+\frac78+\frac1{b+1}-\frac{b(7b+4)}{4P},\qquad
+ G=\frac{(\sqrt{P+b}-\sqrt2(b+1))^2}{b+1}.
+\]
+If the final rational loss is at most $7/8$, positivity is immediate.
+Otherwise its excess is $(7q-13b-14)/(8P)>0$, hence $q>0$.
+Rationalizing $G$ gives denominator
+$(b+1)(\sqrt{P+b}+\sqrt2(b+1))^2<13b^3$:
+the two roots are less than $41b/20$ and $3b/2$, and
+$(36/35)(71/20)^2<13$. Thus $G>q^2/(13b^3)$.
+Using $P\ge b^2$ only after establishing the positive excess
+numerator, and $1/(b+1)\ge9/(10b)$, the gap exceeds
+\[
+ \frac1b\left(\frac{k^2}{13}-\frac{7k}{8}+\frac{101}{40}\right)
+ +\frac{14}{8b^2}>0,\qquad k=q/b,
+\]
+because the bracket is $(k-91/16)^2/13+47/1280$.
+Since $F\le P+b$, this contradicts the putative violation.
+
+For terminal $b\le34$, every remaining original degree is at most
+$b+\Delta\le b^2-5b\le986$, so $H\ge(F-34)/986$.
+If $F\ge8(986)^2+68=7{,}777{,}636$, both quantities compared
+before squaring are positive, and
+\[
+ (F-34)^2-8(986)^2F
+ =F\{F-[8(986)^2+68]\}+34^2>0.
+\]
+Thus $H>\sqrt{8F}$, again excluding the violation, including equality
+at the threshold. Both terminal branches are covered.
+The rank consequence follows from $r\le2F$, and the connected
+private-leaf sequence above attains deficit $31/8$ with $r=2F$.
 \end{proof}
 
-Theorem~\ref{sharpH} determines the optimal asymptotic additive error.
-It does not imply the finite universal bound with the same constant,
-an effective convergence rate, a full extremal classification, or
-historical novelty. The finite universal interval remains
-$[31/8,185/6]$.
+The finite universal additive constant remains in $[31/8,185/6]$.
+The theorem supplies the exact eventual bound and determines its
+asymptotic additive constant, without resolving the finite conjecture
+below the displayed threshold or establishing historical novelty.
 
 \section{Literature scope and reproducibility}
 Conjecture 9 of the inspected 2024 version of Akbari et al.~\cite{akb}
@@ -664,6 +803,7 @@ but generic graph-parameter frameworks and incomplete citation coverage
 remain explicit priority risks. The sharp harmonic proof uses symbolic
 degree estimates; small-graph diagnostics for $R$ are not its proof.
 
+\clearpage
 \begin{thebibliography}{9}
 \bibitem{akb} S. Akbari, S. Ghasemi Nezhad, R. Ghazizadeh, J. Haslegrave,
 and E. Tohidi, \emph{Lower bounds for the Randi\'c index in terms of
