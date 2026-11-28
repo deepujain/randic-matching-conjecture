@@ -44,6 +44,10 @@ The [earlier audit](research/NOVELTY-AUDIT-DECISION.md) remains relevant to inhe
 
 The [finite-error supplement](research/overnight-harmonic-finite-envelope.md) now improves the conservative harmonic error to **185/6**, with [independent review](research/overnight-harmonic-finite-envelope-review.md). It also proves that the optimal additive error is at least **31/8**. An exact [68-vertex certificate](data/harmonic-witness-verification.json) disproves error 3. The current PDF retains its valid 285 proof pending a consolidated update; the stronger supplement and its checks are captured in [checkpoint 4](research/OVERNIGHT-CHECKPOINT-4.md).
 
+A further [family theorem](research/overnight-harmonic-extremal-family.md), with [independent audit](research/overnight-harmonic-extremal-family-review.md), proves that **31/8 is exactly optimal within a specified family**: an even matching core of size a≥b²+1 fully joined to b arbitrary hubs, with arbitrary independent satellites adjacent to hubs. A connected full-rank sequence approaches this deficit. This does not determine the best constant for all graphs.
+
+A seeded [outside-family exploration](research/harmonic-outside-search-plan.md) evaluated 4,443 local moves across 18 starts and found no improvement over the starting scores. The [exact run record](research/harmonic-outside-search-run.json) preserves the seeds and rational values. This narrow negative result is not a proof of a universal 31/8 bound.
+
 ## Agent-assisted research workflow
 
 The initial research round used one lead and three parallel delegates, followed by targeted follow-up checks. The reopened overnight round reused three bounded roles: a constant-one proof reviewer, a harmonic-index researcher who independently challenged the split proof, and an extremal/literature researcher who independently derived the same positivity certificate. The [overnight plan](research/OVERNIGHT-PLAN.md) records their actual assignments and report ownership. Each delegate owned separate report files; the lead integrated the accepted findings and published the repository.
@@ -108,4 +112,4 @@ Optional visual checks require Playwright and Chrome: `node test_ui.cjs`. The ex
 - [Finite certificates](data/extensions-verification.json)
 - [Initial proof checkpoint](PROOF.md) and [research round](research/round-2.md)
 
-The source CSV has 305,755 rows. This was a structural screen of selected statements, not an exhaustive assessment. Equivalent expressions are counted once. No stochastic search, paid compute, recurring numerical pool, external contact, or submission was used. The reopened overnight campaign uses bounded scheduled proof work, with explicit process and numerical-budget limits.
+The source CSV has 305,755 rows. This was a structural screen of selected statements, not an exhaustive assessment. Equivalent expressions are counted once. A bounded seeded local search was used in the overnight campaign. No paid compute, recurring numerical pool, external contact, or submission was used. The reopened overnight campaign uses bounded scheduled proof work, with explicit process and numerical-budget limits.

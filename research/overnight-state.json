@@ -62,7 +62,8 @@
       "owner": "fresh_referee",
       "seconds": 30,
       "purpose": "optional deterministic extremal-family diagnostic",
-      "status": "reserved"
+      "status": "settled",
+      "actual_seconds": 0
     },
     {
       "owner": "lead",
@@ -81,23 +82,39 @@
       "actual_seconds": null,
       "conservative_charge_seconds": 1,
       "internal_seconds": 0.0011927079758606851
+    },
+    {
+      "owner": "fresh_referee",
+      "seconds": 30,
+      "purpose": "optional deterministic family-extension diagnostic",
+      "status": "reserved"
+    },
+    {
+      "owner": "classical_equivalents",
+      "seconds": 45,
+      "purpose": "reviewed exact-arithmetic outside-family harmonic search, seed20261128, external cap45sec",
+      "status": "conservative_charge",
+      "actual_seconds": null,
+      "conservative_charge_seconds": 45,
+      "internal_seconds": 1.7996081250021234,
+      "execution_result": "exit0; no timeout; all18cases reached attempt cap"
     }
   ],
   "max_numerical_processes": 2,
   "roles": {
     "classical_equivalents": {
-      "assignment": "independent adaptive peeling theorem audit",
-      "report": "research/overnight-adaptive-trimming-review.md",
+      "assignment": "independent adversarial local-payment peeling audit",
+      "report": "research/overnight-local-payment-peeling-review.md",
       "state_at_dispatch": "running"
     },
     "fresh_referee": {
-      "assignment": "sharp finite harmonic obstruction family and rank exploration",
-      "report": "research/overnight-harmonic-extremal-family.md",
+      "assignment": "extend exact harmonic-family theorem outside large-core range",
+      "report": "research/overnight-harmonic-family-extension.md",
       "state_at_dispatch": "running"
     },
     "novelty_referee": {
-      "assignment": "bounded-additive harmonic theorem primary-source comparisons",
-      "report": "research/overnight-harmonic-additive-literature.md",
+      "assignment": "independent adversarial smaller-core family extension audit",
+      "report": "research/overnight-harmonic-family-extension-review.md",
       "state_at_dispatch": "running"
     }
   },
@@ -113,7 +130,8 @@
     "Extremal mass localization and induced structural reduction, without original-index transfer",
     "Reviewed supplement H >= sqrt(8F)-185/6; paper conservative285 pending consolidation",
     "Universal optimal harmonic additive constant is between31/8 and185/6",
-    "Adaptive peeling preserves almost all mass and structural regime with arbitrarily slowly diverging index loss only"
+    "Adaptive peeling preserves almost all mass and structural regime with arbitrarily slowly diverging index loss only",
+    "H > sqrt(8F)-31/8 with exact best31/8 in matching-core hub family, even a>=b^2+1; fullrank sharpness sequence"
   ],
   "rejected_claims": [
     "Scalar split bound alone proves constant one for allF: counterexampleF2m4",
@@ -126,12 +144,12 @@
   "submission_authorized": false,
   "human_expert_contact_authorized": false,
   "checkpoint_commit_before_reopen": "e2ac6ec71c648ca054450ec28fe6c62b77c5ef53",
-  "numerical_unmetered_conservative_charge_seconds": 63,
-  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-4.md",
+  "numerical_unmetered_conservative_charge_seconds": 108,
+  "checkpoint_report": "research/OVERNIGHT-CHECKPOINT-5.md",
   "owned_numerical_processes_at_checkpoint": 0,
   "automation_readback": "ACTIVE schedule and target verified from local automation file; view tool failed with hook-payload error",
   "control_graph_trace": "retained privately by the lead",
-  "updated_at_utc": "2026-11-28T08:04:26.013312+00:00",
+  "updated_at_utc": "2026-11-28T08:13:46.920794+00:00",
   "completed_branch_reviews": [
     "research/overnight-structural-review.md",
     "research/overnight-harmonic-review.md",
@@ -146,14 +164,15 @@
     "research/overnight-checkpoint-3-review.md",
     "research/overnight-harmonic-finite-envelope-review.md",
     "research/overnight-adaptive-trimming-review.md",
-    "research/overnight-harmonic-witness-review.md"
+    "research/overnight-harmonic-witness-review.md",
+    "research/overnight-harmonic-extremal-family-review.md"
   ],
   "pending_integration": [
     "Consolidate reviewed finite-error supplement into manuscript later in campaign",
-    "Richer harmonic-family theorem pending written source and independent audit",
+    "Reviewed exact harmonic-family theorem accepted; smaller-core extension awaiting review",
     "Adaptive Randi\u0107 coefficient-one transfer remains unproved",
     "Primary-source priority comparisons ongoing"
   ],
-  "latest_published_checkpoint": "2a58711c89b54443c212f29bbf76e83ff5f67d94",
-  "last_pages_deployment": "success at2a58711c89b54443c212f29bbf76e83ff5f67d94"
+  "latest_published_checkpoint": "6b269f2b63c8f5e5c99cc47ffadefc9ed3fe1f3a",
+  "last_pages_deployment": "success at6b269f2b63c8f5e5c99cc47ffadefc9ed3fe1f3a"
 }
