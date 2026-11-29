@@ -1,0 +1,86 @@
+{
+  "scope": "Five distinct specialist model review perspectives, cross-examination, integrated proof-exposition rewrite and publication checks",
+  "baseline_commit": "d09b89a5c8261e64b084eaddbf2788286efeb07f",
+  "baseline_source_sha256": "d66c92f6cec926c8e2506db6a557840f34d52b0c8320bc6ea8dfc4a77febd1d7",
+  "full_baseline_reads": 5,
+  "independent_human_reviews": 0,
+  "model_family_diversity": "not established; inherited session model without overrides",
+  "deep_proof_reconstruction": "Specialist scopes documented separately; five full reads do not imply five full independent proofs",
+  "pdf_pages": 30,
+  "technical_appendix_starts_pdf_page": 7,
+  "figure_pdf_pages": {
+    "1": [
+      2
+    ],
+    "2": [
+      4
+    ],
+    "3": [
+      6
+    ]
+  },
+  "original_display_math_retained": true,
+  "display_block_counts": [
+    {
+      "baseline_blocks": 149,
+      "current_blocks": 156
+    },
+    {
+      "baseline_blocks": 34,
+      "current_blocks": 34
+    }
+  ],
+  "source_labels_unique_and_references_resolved": true,
+  "theorem_constants_and_thresholds_unchanged": true,
+  "mathematical_additions": "Tail-supremum formulation, selected-threshold recursion, explicit harmonic cross charge, tangent bounds and derivatives; specialist diff reviews retained",
+  "checks": [
+    {
+      "command": "Desktop editor compile_latex_document",
+      "result": "success"
+    },
+    {
+      "command": "tectonic --outdir output/pdf manuscript.tex",
+      "result": "success, no warnings after layout repairs"
+    },
+    {
+      "command": "test_ui.cjs with Playwright and Chrome",
+      "result": "pass: complete saved edge lists, exact displays, switching and mobile cases",
+      "environment_note": "Chrome launch failed under sandbox; same existing test passed with approved unsandboxed execution"
+    },
+    {
+      "command": "Exact comparison of existing display blocks and source references",
+      "result": "pass"
+    }
+  ],
+  "render_review": "Main pages inspected at detail size; all rendered pages scanned for layout; final boundary reflow checked separately",
+  "external_contacts_or_submissions": false,
+  "human_authorship_approval": "not recorded",
+  "historical_novelty": "unconfirmed; concrete unread sources named in specialist packet",
+  "files_sha256": {
+    "manuscript.tex": "a43a67727b84371adb99e03f2ec49452f017e279c96cb94da75c2535507e40c0",
+    "output/pdf/manuscript.pdf": "81a666ad6ffe666084c443300461182db330b9e6510d0e5eb8c77e6ff5781342",
+    "README.md": "7d3f97f7bf4e915660b5a474e297ae0af88e6e7ead9e2ae110146c4341859ffb",
+    "CLAIMS.md": "986ae63e24500648ec12a9a0b5efb0f2c163534dd96eb5b1d41b0bf6c273c0e6",
+    "index.html": "e7929f87888a9693fe83516415138fc50013bdc2f846bae8185a79e5eb8e2d3e",
+    "data/visual-checkpoint.png": "9c7f69d02eb2b2209fc0216243dc890e8fc3e13380d201f5829ff5af5770f921",
+    "research/FIVE-PERSPECTIVE-REVIEW.md": "99431e1e527ca34acd8306b1fcdb266be6418d0ab71db54a3d8e1c4dc3a01be7",
+    "submission/PRIOR-ART-COMPARISON.md": "4a68e06896a1945b28db7e66d73a605da1f3139e9399696761f7bfe9ee5dfa08",
+    "submission/README.md": "f413f3637aac330bd33d14d58ca8311b7ee0cfc23c12e759a25d241e6edd2595",
+    "submission/REVIEW-BRIEF.md": "f170c137d3ca4a2ab959bf3673b907489b71a5bad2ddcbf75ece2fa84bc41b95",
+    "submission/REVIEW-REQUEST-DRAFT.md": "bf76665795efcbb8b2e24231c8292d12dc43e9043ff54a58fcc7c5ec70828271",
+    "submission/VENUE-AND-DISCLOSURE.md": "1d637148a81348b28c527a9e589488b9b2dbcc3a3b3312fe7fb34617c49daf03",
+    "research/five-perspective/01-extremal.md": "518036d85d4bd6ee63e5fca52ce9213061ff00ca86a6e7cd092e096748de82f9",
+    "research/five-perspective/02-quantitative.md": "546a5b8561ed0599525e90c755c3b75669e8f606d5a00cbd263dc9669832c292",
+    "research/five-perspective/03-harmonic.md": "3c907e06a876f2fd95f376915fa8801beba49462c22fc8feb09886f21833b218",
+    "research/five-perspective/04-sources.md": "53de4a7db73de64357c522515bf83a135d71b24bf99b287df124f1e0037f1cf1",
+    "research/five-perspective/05-editor.md": "c05ced42e8fb10a0876c13955d1273c0a6e3a42235c77553c2617d74b05f4037",
+    "research/five-perspective/06-cross-extremal.md": "61123f853c4b59ec316aa492bc3611b49ffe1d1e21f6f4aff4b7b39658589db5",
+    "research/five-perspective/07-cross-quantitative.md": "2cebc874b21dd2652c7429565bcc530244f077423828052a1d390c028c5f41f6",
+    "research/five-perspective/08-cross-editor.md": "4bb8fa9b476550243753ce209508231c4dd8265033e6728495b5ad54422f571f",
+    "research/five-perspective/09-cross-sources.md": "75c8a33fb861233c42f67d1b8374f8e75615b8763728e52af8c30ddde6634ea3",
+    "research/five-perspective/10-postedit-quantitative.md": "ea4cf85696f781baf311317d713f06f7281b5294dc4bf37c087cc20985d221bb",
+    "research/five-perspective/11-postedit-harmonic.md": "200a14d02ecb8bf4f86bbf98c2f308d567c8943e64bb0de80dd3b027db2e676e",
+    "research/five-perspective/12-postedit-editor.md": "b9538c465b77b7c100898fb1386297c6b6c507900756014e231680af2ffac7d9",
+    "research/five-perspective/13-postedit-sources.md": "c1e4b8dc2f472e4e3647915fa2813a34ef48a4d0f02ad48621bee3914135a936"
+  }
+}

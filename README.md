@@ -1,96 +1,88 @@
 # Randić Matching Conjecture
 
-Randić and harmonic bounds for fractional matchings.
+How small can a graph's degree-weighted edge scores be when its maximum fractional matching size is fixed? This project develops universal inequalities for the Randić and harmonic indices, determines sharp asymptotic constants, and derives matching and adjacency-rank consequences.
 
-How small can a graph's degree-weighted edge scores be when its matching size is fixed? This project develops analytical lower bounds, identifies sharp scales using credited graph families, and derives consequences for adjacency rank. Its goal is a reproducible mathematical argument with explicit limits on validity, novelty and usefulness.
+**[Paper PDF](output/pdf/manuscript.pdf)** · [Visual explanation](https://deepujain.github.io/randic-matching-conjecture/) · [Exact claims](CLAIMS.md) · [Five-perspective review and counterarguments](research/FIVE-PERSPECTIVE-REVIEW.md) · [Specialist packet](submission/README.md) · [LaTeX source](manuscript.tex)
 
-**[Paper PDF](output/pdf/manuscript.pdf)** · [Visual explanation](https://deepujain.github.io/randic-matching-conjecture/) · [Current claims](CLAIMS.md) · [Full critical review and comments](research/FULL-REVIEW.md) · [LaTeX source](manuscript.tex)
+## Principal results
 
-## Specialist review and submission preparation
+Graphs are finite, simple and undirected. F denotes maximum fractional matching mass, R the ordinary Randić index, H the harmonic index, ν the ordinary maximum matching size, and r real adjacency rank. Each unordered edge is counted once, with original graph degrees.
 
-The [review packet](submission/README.md) contains claim-specific questions, prior-art comparisons, an unsent request draft, and checked venue/disclosure requirements. The paper now puts the principal results and constructions in the main text, with complete technical arguments in appendices. Human authorship details, specialist assessment and final approval remain outstanding; no external contact or submission has occurred.
-
-## Strongest current results
-
-Let F be the maximum fractional matching mass, R the ordinary Randić index, H the harmonic index and r the real adjacency rank of a finite simple undirected graph. Every unordered edge is counted once.
-
-The strongest reviewed Randić bound is
+The strongest Randić statement is
 
 $$
 R \ge \frac{3}{2^{1/3}}F^{2/3} - CF^{1/3}[\log(2+F)]^P,
 $$
 
-where C,P are fixed finite absolute constants, independent of the graph. The leading coefficient, approximately **2.38110**, is best possible. A known construction starts complete bipartite and adds a matching inside its larger part; the resulting graph can contain triangles. It also requires an error of at least order F^(1/3). **A bounded O(F^(1/3)) error is not established here.** The logarithmic factor is not proved necessary, and the constants are enormous and unoptimized. This is asymptotic proof progress, not a practical numerical estimate.
+for fixed finite absolute C,P>0. The leading coefficient **3/2^(1/3) ≈ 2.38110 is best possible**. Credited matched-join families also require an error of at least order F^(1/3). A bounded O(F^(1/3)) remainder is not established here, nor is a logarithmic loss proved necessary. The constants are enormous and unoptimized; the theorem is asymptotic rather than a practical small-graph estimate.
 
-![Reviewed proof progress, from a square-root error to a fixed logarithmic correction.](data/research-progress.png)
+![Progression of the proved Randić remainder estimates.](data/research-progress.png)
 
-For the harmonic index, the paper proves
-
-$$
-H\ge\sqrt{8F}-185/6,\qquad
-H>\sqrt{8F}-31/8\quad\text{when }F\ge7{,}777{,}636.
-$$
-
-The universal asymptotic additive deficit is exactly **31/8**, attained in the limit by a connected full-rank family. The same asymptotic constant holds for 2√r−H. The bound with constant 31/8 at every smaller finite mass remains unproved here. The best constant valid at **all** finite masses lies between 31/8 and 185/6.
-
-The shorter [constant-one proof](CONSTANT-ONE.md) supplies useful uniform bounds:
+The harmonic bounds are
 
 $$
-R\ge F^{2/3},\qquad \nu(G)\le R^{3/2},\qquad r\le2R^{3/2}.
+H\ge\sqrt{8F}-185/6,\qquad H>\sqrt{8F}-31/8\quad\text{for }F\ge7{,}777{,}636.
 $$
 
-Here ν is the maximum ordinary matching size. A single edge attains the uniform constants one and two. Families with r of order t³ and R of order t² show that the power 3/2 cannot be lowered. For large rank the sharp asymptotic multiplier in r/R^(3/2) is (2/3)^(3/2), approximately 0.54433; this differs from the uniform constant two.
+The exact asymptotic deficit is **31/8**. Precisely, take the supremum of sqrt(8F)−H over all graphs with F≥M, then let M grow: its limit is 31/8. The analogous limit of the supremum of 2√r−H over r≥M is also 31/8. The eventual bound controls every sufficiently large graph; a connected full-rank sequence approaches the boundary. The best additive constant valid at every finite mass remains between 31/8 and 185/6.
 
-## Problem and solution in plain words
+A shorter [complementary-weight argument](CONSTANT-ONE.md) proves
 
-Think of a graph as dots joined by links. R adds a score for each link, giving smaller scores to links between dots with many neighbors. A fractional matching places weight on links, with each dot allowed at most one unit in total. Adjacency rank measures how many independent rows there are in the graph's connection table.
+$$
+R\ge F^{2/3},\qquad \nu\le R^{3/2},\qquad r\le2R^{3/2}.
+$$
 
-The question is how much matching weight or rank a graph can have while keeping its edge score small. Some proposed answers bounded rank by a fixed multiple of R. An exact 147-dot example has rank 145 and R=36, so even rank≤4R fails. Credited families make rank/R grow without bound. The power bound above gives the correct growth scale instead.
+A single edge attains the uniform constants one and two. These differ from the sharp large-parameter coefficients: for large rank, the optimal multiplier in r/R^(3/2) is (2/3)^(3/2) ≈ 0.54433. Families with r of order t³ and R of order t² force exponent 3/2.
 
-The proof first splits the score between fractional matching weight and the unused part of each link. It keeps original degrees throughout. Later arguments reserve cross-edge score, account for exceptional vertices, and pay for each lost unit of matching weight once. A finite iteration improves the error while bounding every propagated constant and size threshold **before** choosing a finite number of rounds for the graph. Taking a limit in constants that depend on an error exponent would not justify this step.
+## The problem and method in plain words
 
-The harmonic score uses the sum of endpoint degrees instead of their product. Its proof selects high-degree vertices, retains matching weight elsewhere, and charges disjoint groups of links. A finite stability argument gives the explicit eventual threshold. The proof covers every graph in its stated range; small-graph enumeration is a separate diagnostic.
+Think of dots joined by links. The Randić score assigns less weight to a link when its endpoints have many neighbors. A fractional matching distributes weight among links, with each dot allowed at most one unit in total. Adjacency rank measures the number of independent rows in the graph's connection table.
 
-## Review, novelty and unfinished questions
+We ask how much matching or rank can coexist with a small edge score. A fixed linear rank bound fails: one explicit graph has 147 vertices, rank 145 and R=36, so rank≤4R is false. Known families make rank/R unbounded. The correct universal power is 3/2.
 
-The [complete finite Randić proof](research/overnight-randic-slack-interface-exploration.md) has [two](research/overnight-randic-slack-interface-review.md) [source audits](research/overnight-randic-slack-interface-second-review.md), and its integrated manuscript has [two](research/overnight-manuscript-polylog-review.md) [application audits](research/overnight-manuscript-polylog-second-review.md). Those reports identify their exact source snapshots. The [global adversarial read](research/overnight-final-global-adversarial-review.md) covers the Randić chain; its harmonic and classical-source limits are explicit.
+The short proof separates each edge's fractional matching weight from its unused weight and applies weighted Cauchy to both pieces. The stronger bound partitions vertices by degree, reserves enough edge score to pay for changes, and tracks all lost matching mass. A finite iteration bounds every inherited coefficient and threshold before its round count is chosen. The paper now gives a dependency map and local notation for that argument.
 
-The subsequent [full critical review](research/FULL-REVIEW.md) covers every paragraph and display of the current baseline paper, all executable source files, and current explanatory documents. It collects comments before changes, records dispositions, and links post-edit verification. Historical reports remain dated records in the [archive](research/README.md). Agent checks are correlated scrutiny, not external human refereeing or proof-assistant certification.
+The harmonic proof selects high-degree vertices and charges disjoint edge contributions. Its delicate endpoint estimates are written out explicitly, including the derivative order and exact rational margins behind the threshold. The three manuscript figures explain the proof map, the rank-sharpness construction, and the harmonic-deficit family.
 
-**Historical novelty remains unconfirmed, and the draft is not certified submission-ready.** The [bounded primary-source comparison](research/overnight-polylog-priority-comparison.md) and [independent assessment](research/overnight-polylog-final-priority-assessment.md) found no duplicate among the inspected statements, but did not establish exhaustive coverage. Classical inequalities, the rank bridge and extremal constructions retain their credit. The suggested constant one after Conjecture 9 of the inspected [2024 source](https://arxiv.org/abs/2402.12884v2) follows mathematically; that implication does not establish first resolution.
+## Review and publication status
 
-**To be continued:** the bounded one-third correction, the all-mass harmonic constant and specialist proof/priority assessment. Scoped [cross-rectangle stability](research/overnight-randic-rectangle-stability.md) and [restricted-core results](research/overnight-randic-incomplete-core.md) do not classify every extremal graph or resolve those universal questions. The [overnight final report](research/OVERNIGHT-FINAL-REPORT.md) preserves the completed campaign and resource account.
+The [five-perspective ledger](research/FIVE-PERSPECTIVE-REVIEW.md) collects five specialist model readings, concrete objections, strongest counterarguments, dispositions, and the resulting rewrite. Each reviewer read the full baseline, while deep rederivation focused on a distinct specialty. No sustained mathematical defect was found within those checks. The accepted changes improve statement precision, proof navigation, local notation, threshold choice, harmonic algebra and attribution. Model reviews are correlated scrutiny; they are neither external human refereeing nor proof-assistant certification.
 
-## Agent-assisted approach and roles
+**Historical novelty remains unconfirmed.** The inspected [2024 matching paper](https://arxiv.org/abs/2402.12884v2) asks for an unrestricted positive coefficient and discusses coefficient one. The short theorem implies that suggested value for the stronger fractional parameter. This is a mathematical comparison with that version, not a first-resolution claim. Classical inequalities, the rank bridge and graph constructions retain their citations.
 
-One lead directed bounded research and integrated the accepted results. At most three delegates worked concurrently, with separate report ownership. The [overnight plan](research/OVERNIGHT-PLAN.md) and [round record](research/round-2.md) preserve actual assignments, rejected shortcuts and limits.
+The [specialist packet](submission/README.md) contains exact review questions, a [prior-art comparison with concrete unread sources](submission/PRIOR-ART-COMPARISON.md), [venue/disclosure requirements](submission/VENUE-AND-DISCLOSURE.md), and an unsent request draft. Human author details, full-content human verification and final approval remain outstanding. No researcher has been contacted and no paper submitted.
 
-| Role | Responsibility | Evidence |
-| --- | --- | --- |
-| Research lead and integrator | Select targets, compose analytical arguments, resolve criticism, maintain manuscript and certificates, publish verified changes | [Main proof](CONSTANT-ONE.md), [final report](research/OVERNIGHT-FINAL-REPORT.md) |
-| Mathematical reviewer | Challenge definitions, inequalities, edge cases, payment accounting and finite iteration | [Core](research/full-review-randic-core.md), [quantitative](research/full-review-quantitative.md) and [harmonic](research/full-review-harmonic-framing.md) reviews |
-| Literature and extremal researcher | Check exact cited statements, inherited constructions and priority limits; explore bounded alternatives | [Prior-art report](research/literature-independent.md), [priority assessment](research/overnight-polylog-final-priority-assessment.md) |
-| Certificate and code reviewer | Check explicit graphs with exact arithmetic and separate rank algorithms; challenge implementation and visualization | [Original exploration](research/exploration-independent.md), [code/document review](research/full-review-code-docs.md) |
+The bounded one-third remainder and all-mass harmonic constant remain unfinished. [Scoped stability](research/overnight-randic-rectangle-stability.md) and [restricted-core results](research/overnight-randic-incomplete-core.md) do not classify all near-extremal graphs. Earlier campaigns, failed approaches and snapshot-specific audits remain in the [research archive](research/README.md), including the [earlier full review](research/FULL-REVIEW.md) and [overnight final report](research/OVERNIGHT-FINAL-REPORT.md).
 
-Roles were reused as questions changed. Delegates inherited the session model without overrides; exact provider/model identifiers were unavailable in the records, so no specific model version is claimed. The sequence was source inspection, structural exploration, proof, adversarial review, exact witness checks, integration and publication. Agent agreement and numerical search failure were never treated as universal proof.
+## Agent-assisted research process
+
+One lead integrated evidence and changes. During the research campaign, at most three delegates worked concurrently; the later five-perspective review used two waves and separate report ownership.
+
+| Perspective | Responsibility |
+| --- | --- |
+| Extremal graphs and matching | Reconstruct the uniform theorem, rank bridge and sharpness families |
+| Quantitative asymptotics | Challenge payments, mass loss, inherited gates and finite iteration |
+| Harmonic inequalities | Recompute external charges, scalar bounds, thresholds and limiting deficits |
+| Literature and research integrity | Separate inherited ingredients, candidate results and unresolved source comparisons |
+| Journal exposition and reproducibility | Read every sentence, clarify interfaces and notation, check consistency and artifact provenance |
+
+Reviewers inherited the available session model without overrides; distinct roles do not imply different model families or human credentials. The records distinguish complete reading from deep proof reconstruction. Numerical examples support diagnostics and never replace analytical proof.
 
 ## Exact counterexamples
 
-The source snapshot contains six syntactic rows for **three distinct inequalities**:
+The saved registry has six syntactic rows representing three distinct inequalities:
 
-| Inequality | Registry rows | Exact witness |
+| Inequality | Snapshot rows | Witness |
 | --- | --- | --- |
-| r ≤ 3R | #1128, #6055 | 72-vertex clique-corona: 72 > 70.5 |
-| r ≤ (2+√2)R | #6072 | [288-vertex clique-corona](PROOF.md), also refuted by the windmill below |
-| r ≤ 4R | #881, #1140, #7778 | 147-vertex windmill: 145 > 144 |
+| r≤3R | #1128, #6055 | 72-vertex clique-corona: 72>70.5 |
+| r≤(2+√2)R | #6072 | [288-vertex clique-corona](PROOF.md), also refuted by the windmill |
+| r≤4R | #881, #1140, #7778 | 147-vertex windmill: 145>144 |
 
-A nonsingular 176-vertex witness has r=176, R=22216/507 and r−4R=368/507>0. No global minimum-order claim is made. The registry is a preserved historical snapshot, not a live assertion of unresolved status. See [source provenance](data/provenance.json), [saved rows](data/source-rows.json) and [families](STRONGER-RESULT.md).
+The nonsingular 176-vertex witness has r=176, R=22216/507 and excess r−4R=368/507. These are deductions from credited constructions; no minimum-order or current-open-status claim is made. See the [source provenance](data/provenance.json), [saved rows](data/source-rows.json) and [families](STRONGER-RESULT.md).
 
-![Graph counterexample and research summary.](data/visual-checkpoint.png)
+## Reproduction
 
-## Reproduce and inspect
-
-From the repository root, Python 3 with the standard library runs the exact checks:
+From the repository root, Python 3 and its standard library run the exact mathematical diagnostics:
 
 ```sh
 python3 verify.py
@@ -102,10 +94,10 @@ python3 research/check_harmonic_finite_envelope.py
 python3 -m unittest -v test_verifiers.py
 ```
 
-The fixed-witness programs check explicit edge lists, connectivity, degree-weight sums and integer inverse or determinant certificates, plus separate finite-field elimination. The constant-one diagnostic checks all 33,868 labeled graphs through order six using rational rank, exact double-cover matching and rational lower intervals for radicals. Finite checks do not prove universal theorems. Assertion-based programs reject optimized Python so disabled assertions cannot produce a success report.
+Fixed-witness checks use integer/rational certificates and separate finite-field elimination. The constant-one diagnostic covers all 33,868 labeled graphs through order six with rational rank, exact double-cover matching and rational radical intervals. These finite checks do not prove the universal theorems. Assertion-based programs reject optimized Python.
 
-The first two commands regenerate deterministic witnesses/receipts. The fractional and harmonic diagnostics also record current script hashes and timings; to preserve their historical receipts, pass `--output /path/to/new-receipt.json`. Defaults are anchored to the script directory, while an explicit relative output remains relative to the caller. The [full-review verification snapshot](data/review-verification.json) records the reviewed revision's hashes, commands, results and measured verification times, before the repository naming and link updates. Earlier receipts keep their own provenance.
+Commands can regenerate receipts. For the fractional and harmonic diagnostics, use a fresh `--output` destination to preserve historical results. Default paths are script-relative; explicit relative output paths are caller-relative. The [current revision manifest](data/five-review-verification.json) records the final source/PDF hashes, review coverage and executed validation. [Earlier review](data/review-verification.json) and [submission-preparation](data/submission-preparation-verification.json) manifests validate their own snapshots.
 
-Browser checks require Playwright and Chrome: `node test_ui.cjs` (or set `PLAYWRIGHT_MODULE` to the installed module path). They compare every drawn edge against saved certificates and check exact displays, switching, accessible descriptions and all mobile selections. The visualization itself has no external dependencies. The native LaTeX editor compiles/previews the standalone source; with Tectonic installed, export using `tectonic --outdir output/pdf manuscript.tex`. The delivered PDF is rendered and visually inspected.
+The editor compiles the standalone LaTeX source. With Tectonic installed, export using `tectonic --outdir output/pdf manuscript.tex`. The interactive visualization has no external dependencies. Browser verification uses Playwright and Chrome via `node test_ui.cjs` (or `PLAYWRIGHT_MODULE` for its installed path), checking complete edge lists, exact displays and mobile selections.
 
-The original structural screen inspected selected statements from a 305,755-row source CSV. It was not an exhaustive problem survey. No paid compute, new keys, external contacts, paper submissions or profile changes were used.
+The original screen examined selected conjectures from a 305,755-row CSV, not an exhaustive problem survey. Research used local resources without paid compute or new keys. Subsequent public repository and profile updates were explicitly authorized.

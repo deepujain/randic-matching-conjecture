@@ -15,8 +15,12 @@ The earlier registry counterexamples are reproducible deductions from credited f
 
 1. Follow forward citations and later published versions of the 2024 matching paper; establish whether U or a stronger equivalent is already known.
 2. Inspect fractional-matching, graph-index and weighted-parameter frameworks that could imply R without using the manuscript's terminology.
-3. Compare maximum fractional matching versus harmonic-index results, including alternate notations and index normalizations.
+3. Compare maximum fractional matching versus harmonic-index results, including alternate normalizations and indirect degree-based implications. Two concrete unread theorem bodies are Deng, Balachandran and Elumalai, *Some tight bounds for the harmonic index and the variation of the Randić index of graphs*, Discrete Mathematics 342 (2019), 2060–2065, [DOI](https://doi.org/10.1016/j.disc.2019.03.022); and the same authors, *Sharp bounds for the harmonic index and variation of Randić index of graphs with given minimum and maximum degree*, Ars Combinatoria 155 (2021), 247–259, [volume listing](https://combinatorialpress.com/ars/vol155/). The [dedicated harmonic comparison](../research/overnight-sharp-harmonic-priority.md) records the source-access limits. These are comparison tasks, not demonstrated duplicates.
 4. Verify precise attribution of the 31/8 deficit construction and any equivalent extremal family.
 5. Check the sharp leading coefficient separately from the remainder: one may be known even if the other is new.
 
 The saved [bounded final comparison](../research/overnight-polylog-priority-comparison.md), [independent assessment of that comparison](../research/overnight-polylog-final-priority-assessment.md), and [earlier source audit](../research/literature-independent.md) provide access limits and query receipts. No direct duplicate was located in their inspected statements; this is evidence to guide review, not evidence of absence across the literature.
+
+These two papers are concrete harmonic access gaps, not a complete remaining-source list. Stored audits also identify incomplete full-body coverage of general frameworks, recent surveys and partially inspected extremal-index papers. See the [weighted harmonic comparison](../research/overnight-weighted-harmonic-source-comparison.md) and [structural literature record](../research/overnight-structural-literature.md). Abstracts, recovered axioms and indexed excerpts do not clear every indirect implication. Citation chains and mathematical-index database coverage remain incomplete.
+
+The [five model review perspectives](../research/FIVE-PERSPECTIVE-REVIEW.md) improved this source trail without conducting a fresh exhaustive literature search. Their agreement does not settle priority.

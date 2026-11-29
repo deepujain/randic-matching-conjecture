@@ -41,7 +41,7 @@ and classical inequalities are attributed explicitly.
 \end{abstract}
 
 \section{Introduction and classical inputs}
-Graphs are finite, simple and undirected. Write $m=|E|$, $d_v$ for degrees,
+Throughout, graphs are finite, simple and undirected. Write $m=|E|$, $d_v$ for degrees,
 $A$ for ordinary adjacency, $r=\rank_{\mathbb R}A$, and
 \[
  R=\sum_{uv\in E}\frac1{\sqrt{d_ud_v}}.
@@ -50,16 +50,20 @@ Each unordered edge is counted once. This is the ordinary Randi\'c index,
 not Randi\'c energy. A fractional matching assigns $z_e\ge0$ with
 $\sum_{e\ni v}z_e\le1$ at every vertex. Let $F$ be its maximum total mass,
 and $\nu$ the maximum ordinary matching size. Thus $\nu\le F$.
+The ordinary harmonic index is
+$H=\sum_{uv\in E}2/(d_u+d_v)$. Both indices use original graph degrees
+and count each unordered edge once.
 
-\paragraph{Question and contributions.}
-How small can a degree-weighted edge index be at prescribed fractional
-matching mass? Theorem~\ref{main} gives a short uniform inequality.
-Theorem~\ref{polylogR} determines the sharp Randi\'c leading coefficient
-with a fixed logarithmic correction; Theorems~\ref{harmonic}
-and~\ref{sharpH} give the harmonic bounds and exact asymptotic deficit.
-The long quantitative proofs are collected in
-Appendices~\ref{app:randic} and~\ref{app:harmonic}; the short proof,
-principal statements, and extremal constructions form the main text.
+\paragraph{The extremal question.}
+Fix the amount of fractional matching a graph supports. How small can
+its Randi\'c or harmonic index be? Theorem~\ref{main} gives a short
+uniform bound. Theorem~\ref{polylogR} identifies the best Randi\'c
+leading coefficient, with a quantified remainder.
+Theorems~\ref{harmonic} and~\ref{sharpH} give universal harmonic bounds
+and an exact asymptotic deficit. The main text states these results,
+proves the uniform bound, and supplies the sharpness constructions.
+Appendices~\ref{app:randic} and~\ref{app:harmonic} contain the complete
+quantitative arguments.
 
 \paragraph{Relation to earlier work.}
 Akbari et al.~\cite[Theorem 8]{akb} prove a two-thirds-power lower
@@ -86,8 +90,7 @@ Remove isolated vertices; they change none of the parameters. The empty
 case is immediate. Otherwise the remaining order $n$ satisfies $n\ge2$,
 $m\ge1$, and $1\le F\le n/2$. We use the classical Bollob\'as--Erd\H{o}s
 bound $R\ge\sqrt{n-1}$ for graphs without isolated vertices; see
-\cite[Theorem 4.1(1)]{fms}. This input is not new.
-The survey uses a connected-graph convention; the extension follows by
+\cite[Theorem 4.1(1)]{fms}. The cited survey uses a connected-graph convention; the extension follows by
 additivity. If the $k$ nontrivial components have orders $n_i\ge2$, then
 $R\ge\sum_i\sqrt{n_i-1}$, whose square is at least
 $\sum_i(n_i-1)+2\binom{k}{2}\ge n-1$.
@@ -137,7 +140,11 @@ The rank bridge is the classical input credited in the text.}
 \end{figure}
 
 \section{The uniform bound}\label{sec:uniform}
-Figure~\ref{fig:proof-map} summarizes the argument.
+Figure~\ref{fig:proof-map} shows the two-weight split. The proof first
+separates an easy edge-count regime, then reduces the remaining case to
+a scalar inequality.
+
+\paragraph{Fractional split.}
 Choose an optimal fractional matching $z$ and put
 $T=\sum_{uv\in E}z_{uv}\sqrt{d_ud_v}$. Feasibility and AM--GM yield
 \[
@@ -153,6 +160,7 @@ Both denominators are positive: $m>F$ ensures some complementary weight.
 If $m>2F^2$, the spectral bound already gives
 $R\ge\sqrt{m/2}>F\ge F^{2/3}$.
 
+\paragraph{Constrained minimization.}
 It remains to consider $F<m\le2F^2$. Replace $S$ in \eqref{split} by
 $C=m\sqrt{2m}$. The function
 $g(T)=F^2/T+(m-F)^2/(C-T)$ decreases until
@@ -163,6 +171,7 @@ $T=FC/m=F\sqrt{2m}\ge m$. Therefore $T\le m$ implies
 \end{equation}
 This constrained minimization is used only in the stated regime.
 
+\paragraph{The scalar inequality.}
 For $1\le F\le3$, the classical order bound gives
 $R\ge\sqrt{n-1}\ge\sqrt{2F-1}\ge F^{2/3}$.
 Indeed $2F-1-F^{4/3}$ is concave on $[1,3]$, with endpoint values
@@ -184,6 +193,7 @@ we have $c\le91/50<11/6$. Finally, for every $u\ge0$,
 Thus \eqref{B} proves $R>F^{2/3}$ in this last regime.
 This completes the fractional-matching inequality.
 
+\paragraph{Rank and uniform sharpness.}
 For rank, the published bridge $r\le2F$ of Chen and Guo~\cite{cg}
 can be proved self-containedly. Symmetry gives a nonsingular principal
 minor of order $r$: the characteristic-polynomial coefficient of degree
@@ -194,6 +204,9 @@ each two-cycle edge and weight one-half to edges of longer cycles.
 This fractional matching has mass $r/2$. Therefore
 $r\le2F\le2R^{3/2}$, proving Theorem~\ref{main}.
 A single edge has $R=F=\nu=1$ and $r=2$, proving uniform sharpness.
+These coefficients are optimized over all graphs, including this
+small example. The larger leading coefficient in the next theorem
+concerns the regime $F\to\infty$.
 
 \section{The sharp Randi\'c leading coefficient}
 \begin{theorem}\label{polylogR}
@@ -221,7 +234,7 @@ choosing the number of rounds as a function of $F$; a limit in
 uncontrolled constants is not used. The intermediate estimates in the
 appendix are dependencies of this proof rather than separate novelty claims.
 
-\section{Why the power cannot be lowered}\label{sec:sharpness}
+\section{Sharpness of the rank exponent and Randi\'c coefficient}\label{sec:sharpness}
 Figure~\ref{fig:rank-family} displays the construction used below.
 \begin{figure}[tbp]
 \centering
@@ -250,12 +263,11 @@ Figure~\ref{fig:rank-family} displays the construction used below.
 \draw[figcross] (5,-1.4) -- (5.7,-1.4);
 \node[anchor=west,font=\small] at (5.9,-1.4) {complete bipartite edges};
 \end{tikzpicture}
-\caption{The both-parts-matched construction, illustrated with $a=6$
-and $b=2$. The small drawing shows the edge pattern, not its asymptotic
-proportions. The construction is prior art~\cite{fms}. Taking
-$a=t^3-1$, $b=t-1$ for odd $t\to\infty$ gives $r\sim t^3$ and
-$R\sim\frac32t^2$. Thus no smaller power than $3/2$ can bound rank
-in terms of $R$ uniformly. The block inverse in the text proves full rank.}
+\caption{The both-parts-matched construction~\cite{fms}, drawn with
+$a=6$, $b=2$. All cross edges and both internal matchings are shown.
+For odd $t\to\infty$, the choices $a=t^3-1$, $b=t-1$ give
+$r\sim t^3$ and $R\sim\frac32t^2$, forcing rank exponent $3/2$.
+The block inverse below proves full rank.}
 \label{fig:rank-family}
 \end{figure}
 
@@ -282,12 +294,12 @@ For odd $t\ge3$, take $a=t^3-1$, $b=t-1$. Then
 Consequently $r/R^p\to\infty$ for each $0\le p<3/2$.
 The graphs are connected and nonsingular. The power $3/2$ is therefore
 necessary even in this restricted class. Since $r=2F$ here and
-$R/F^{2/3}\to3/2^{1/3}$, Theorem~\ref{sharpR} also identifies the
+$R/F^{2/3}\to3/2^{1/3}$, Theorem~\ref{polylogR} also identifies the
 sharp asymptotic rank multiplier $2^{3/2}/3^{3/2}$ in $r/R^{3/2}$.
 
 \section{Harmonic bounds and the asymptotic deficit}
-Write $H=\sum_{uv\in E}2/(d_u+d_v)$, using original graph degrees.
-This is the ordinary harmonic index, distinct from $R$.
+The harmonic index has a square-root leading scale. We separate a
+bound valid at every mass from the sharp additive deficit at large mass.
 
 \begin{samepage}
 \begin{theorem}\label{harmonic}
@@ -303,6 +315,17 @@ Also $H\ge2\sqrt r-O(1)$, with optimal leading coefficient two.
 \end{theorem}
 \end{samepage}
 
+To specify the asymptotic claim, define the tail suprema
+\[
+ \begin{aligned}
+ D_F(M)&=\sup_{G:\,F(G)\ge M}
+              \bigl(\sqrt{8F(G)}-H(G)\bigr),\\
+ D_r(M)&=\sup_{G:\,r(G)\ge M}
+              \bigl(2\sqrt{r(G)}-H(G)\bigr).
+ \end{aligned}
+\]
+Both suprema range over finite simple graphs.
+
 \begin{samepage}
 \begin{theorem}\label{sharpH}
 Every finite simple graph with $F\ge7{,}777{,}636$ satisfies
@@ -310,9 +333,12 @@ Every finite simple graph with $F\ge7{,}777{,}636$ satisfies
  H>\sqrt{8F}-31/8.
 \]
 Consequently $H>2\sqrt r-31/8$ for $r\ge15{,}555{,}272$.
-The uniform asymptotic additive constant for either parameter is
-exactly $31/8$. The finite inequality at all smaller masses is
-not established here.
+Moreover,
+\[
+ \lim_{M\to\infty}D_F(M)=\lim_{M\to\infty}D_r(M)=31/8.
+\]
+The inequality with constant $31/8$ at every smaller finite mass
+is not established here.
 \end{theorem}
 \end{samepage}
 The full degree-prefix proof of Theorem~\ref{harmonic} and the greedy
@@ -354,13 +380,12 @@ Figure~\ref{fig:harmonic-family} separates the three vertex roles.
 \draw[draw=figink,dashed,line width=.9pt] (5,-1.35) -- (5.7,-1.35);
 \node[anchor=west,font=\small] at (5.9,-1.35) {hub-clique edges};
 \end{tikzpicture}
-\caption{The harmonic-deficit construction. The drawing shows only the
-edge pattern (six core vertices and two hubs), not the extremal sizes:
-the limiting sequence uses $a=4b^2$. Every core vertex is adjacent to
-every hub; each hub has one private leaf. Solid thick edges give a perfect
-matching; dashed edges complete the hub clique. The displayed limits
-are proved in the text, not inferred from the drawing. This variant of
-the attributed join constructions carries no publication-priority claim.}
+\caption{The harmonic-deficit construction, illustrating six core
+vertices and two hubs. The limiting sequence instead uses $a=4b^2$.
+Every core vertex joins every hub, and every hub has a private leaf.
+Thick solid edges form a perfect matching; dashed edges form the hub
+clique. The text computes both deficits and relates this modification
+to the join construction in~\cite{biy}.}
 \label{fig:harmonic-family}
 \end{figure}
 
@@ -382,7 +407,17 @@ coordinates. Consequently $r=a+2b=2F$, and $2\sqrt r-H$ has the
 same limit. The best additive constant valid at every finite mass for
 either parameter therefore lies in $[31/8,185/6]$; its value is not
 determined here.
-This is a variant of the attributed join constructions, with no priority claim.
+The matched-core join with independent hubs and its harmonic formula
+appear in B\i y\i ko\u glu~\cite{biy}. Here the hubs form a clique
+and each receives one private leaf. The calculation concerns the
+fractional-matching and rank deficits of that modification.
+
+For every sufficiently large mass threshold, Theorem~\ref{sharpH}
+bounds the corresponding deficit of every graph strictly below $31/8$.
+The sequence above has $F\to\infty$, $r=2F\to\infty$, and both
+deficits tending to $31/8$. It therefore also gives the lower bound
+on each tail supremum. This proves the two limits without asserting
+an all-mass inequality.
 
 \section{Scope and reproducibility}
 The sharp asymptotic coefficient and additive deficit are distinct from
@@ -391,16 +426,42 @@ and the harmonic $31/8$ inequality at all smaller masses are not
 established here. No historical-priority claim follows from the absence
 of a duplicate in a bounded literature search.
 
-The source, certificates, verification scripts and research record are at
-\url{https://github.com/deepujain/randic-matching-conjecture}.
-Appendix~\ref{app:verification} describes the finite diagnostics and
-separates them from the analytical proofs. This is a specialist-review
-draft; human authorship details and final approval remain to be completed.
+The \href{https://github.com/deepujain/randic-matching-conjecture}{repository}
+provides the source, certificates and research record.
+Appendix~\ref{app:verification} separates finite diagnostics from
+analytical proofs. Author details and final approval remain pending.
 
 \clearpage
 \appendix
 \section{Technical Randi\'c estimates}\label{app:randic}
-The preceding argument also gives $F^2\le Rm$, directly by applying
+\paragraph{Dependency map.}
+The proof of Theorem~\ref{polylogR} has five stages.
+The paid comparison \eqref{paidR} yields Theorem~\ref{sharpR} and the
+sharp leading coefficient. Theorem~\ref{quantR} supplies the surplus
+and moment-tail estimates needed for a finite restriction schedule.
+Theorem~\ref{fourR} strengthens the retained witness, and
+Lemma~\ref{allhubR} counts every threshold hub.
+Theorem~\ref{epsilonR} states the structural interface
+\eqref{outerinterface} and improves each fixed error exponent.
+Finally, the proof of Theorem~\ref{polylogR} controls all coefficients
+and thresholds before choosing a finite graph-dependent round count.
+The intermediate bounds are dependencies of this argument.
+
+\paragraph{Local notation and the invariant.}
+The quantities $F,R,m,d_v$ refer throughout to the original graph.
+Within a restriction schedule, $z$ is the retained part of one original
+optimal fractional matching, $f=\sum z_e$, $\ell_v=\sum_{e\ni v}z_e$,
+and $\ell=F-f$ is the total mass lost since that schedule began.
+The set $H_0$ contains threshold hubs and $N$ the remaining vertices;
+$D$ bounds retained support degrees and $B$ is the hub cutoff.
+All degree weights remain original. An older witness constrains graph
+parameters; it never supplies retained mass or a second payment to a
+fresh schedule. Symbols introduced inside a proof are local: in
+particular the hub allowance $P$ below differs from the logarithmic
+exponent $P$ in Theorem~\ref{polylogR}.
+
+\paragraph{A preliminary scalar estimate.}
+The uniform proof also gives $F^2\le Rm$, directly by applying
 Cauchy to $z$ and bounding its two factors by $R$ and $m$.
 For $m>F$, weaken \eqref{split} independently using $T\le m$ and
 $S-T\le m\sqrt{2m}$. Then
@@ -474,7 +535,7 @@ The zero-edge case is immediate. Therefore the paid comparison is
 \end{equation}
 No matching mass is transferred to this auxiliary bipartite graph.
 
-Fix $1\le D<B$ and retain from an optimal matching only weights
+Fix $1\le D<B$ and retain from an optimal fractional matching only weights
 with both endpoints in $L=\{v:d_v\le D\}$. Then
 $f\ge F-2m/D$. AM--GM and the load constraints give
 $T\le\frac12\sum_{v\in L}d_v$.
@@ -530,8 +591,10 @@ construction priority is asserted.
 \end{proof}
 
 \subsection{Loaded-row payment and the square-root remainder}
-Put $K_*=3/2^{1/3}$. The preceding error can be improved without
-changing the sharp coefficient.
+Put $K_*=3/2^{1/3}$. This stage starts from the original-degree
+partition used in \eqref{paidR}. Its output is the surplus certificate
+\eqref{surplusR}, the moment-tail bound \eqref{tailR}, and a retained
+witness with a square-root error. These are the inputs to the next stage.
 \begin{theorem}\label{quantR}
 There is an absolute constant $C$ such that every finite simple graph satisfies
 \[
@@ -1145,7 +1208,11 @@ that every finite simple graph satisfies
 \]
 \end{theorem}
 \begin{proof}
-We prove a finite interface improvement. As before, assume $F\ge1$ and
+The input to this stage is the terminal witness of
+Theorem~\ref{fourR}, strengthened by Lemma~\ref{allhubR}.
+The output is another witness of the same form with a smaller error
+exponent. We state that form explicitly in \eqref{outerinterface}.
+Assume $F\ge1$ and
 $R\le K_*F^{2/3}<3F^{2/3}$, so $m\le18F^{4/3}$.
 Fix $0<\delta\le1/9$. Suppose an old feasible witness, above a fixed
 finite threshold, has fixed positive constants satisfying
@@ -1349,8 +1416,12 @@ construction controls constants before making a finite graph-dependent choice.
 Strict exponent margins allow a better control of constants than the
 fixed-exponent argument alone.
 \begin{proof}[Proof of Theorem~\ref{polylogR}]
-We modify the finite interface construction, keeping its original-degree
-paid certificate and moment tail. As before, assume $F\ge1$ and
+This final stage uses the interface \eqref{outerinterface}, the
+original-degree paid certificate and the moment tail. Unlike the
+fixed-exponent argument, it must bound every coefficient and threshold
+uniformly in the round count. Only after proving those bounds will we
+choose a round depending on $F$.
+Assume $F\ge1$ and
 $R\le K_*F^{2/3}$, so $m\le18F^{4/3}$. Use the old interface
 \eqref{outerinterface}, with $0<\delta\le1/9$, writing its unloaded
 coefficient as $k_o$, surplus coefficient as $z_o$ and hub coefficient
@@ -1537,9 +1608,24 @@ It is independent of old $t_o,d_o,k_o,z_o,h_*$: these enter only the
 explicit finite gates. The preliminary count enters only
 \eqref{slackNgates}.
 
-At round $j$ let $\delta_j=(3/4)^j/9$, $c_j=c_0/2^j$, $c_0=1/24$,
-and let $S_j\ge1$ be a sufficient threshold for its core bound and
-interface, including all inherited gates. Choose a fixed absolute $Q$
+At round $j$ let $\delta_j=(3/4)^j/9$, $c_j=c_0/2^j$, $c_0=1/24$.
+The indexed quantities $d_j,t_j,k_j,z_j,h_j$ are the support multiplier,
+hub-cutoff multiplier, unloaded-volume coefficient, surplus coefficient,
+and hub-count coefficient from \eqref{outerinterface}; for example,
+$D_{o,j}=d_jF^{1/3}$. The symbol $d_j$ is a multiplier, whereas
+$\delta_j$ and $d=\delta_{j+1}$ are error exponents.
+The master constant $Q$ used below is distinct from local splitting
+parameters in earlier proofs.
+
+Choose $S_0\ge1$ to validate the initial interface and core bound.
+For each successor, let $\mathcal G_j$ be the complete finite list of
+gates in the table below, written $F^{a_g}\ge K_g$ with $a_g>0$, and set
+\[
+ S_{j+1}=\max\bigl\{1,S_j,\max_{g\in\mathcal G_j}K_g^{1/a_g}\bigr\}.
+\]
+Thus these thresholds are chosen from explicit requirements, rather
+than arbitrary enlargements of sufficient thresholds.
+Choose a fixed absolute $Q$
 at least $10^6$, $M/c_0^2$, every initial interface/core coefficient
 and $1/c_0$, and $\exp(\delta_0\log S_0)$.
 Then every round-$j$ core or interface coefficient is at most
@@ -1633,7 +1719,6 @@ necessity of a logarithmic loss, or historical priority.
 \section{Technical harmonic estimates}\label{app:harmonic}
 \subsection{The universal bound and its leading coefficient}
 \begin{proof}[Proof of Theorem~\ref{harmonic}]
-
 
 Remove isolates. For a nonempty graph, every edge satisfies
 $d_u+d_v\le m+1$, so $H\ge2m/(m+1)\ge1$.
@@ -1753,6 +1838,11 @@ finite graph; a single edge already excludes that interpretation.
 
 \subsection{The eventual finite bound}
 \begin{proof}[Proof of Theorem~\ref{sharpH}]
+In this proof $P$ denotes retained fractional matching mass and
+$E$ unused internal edge mass; neither symbol denotes a coefficient
+from Appendix~\ref{app:randic}. For a selected set $X$, write $H_X$
+for the harmonic contribution of edges touching $X$, and $H_Y$ for
+that of edges internal to $Y=V\setminus X$.
 Graphs of order below seven have $F\le3$, so assume at least seven
 vertices. Greedily select a vertex of maximum current degree into
 $X$, forcing seven selections and thereafter stopping at the first
@@ -1782,16 +1872,24 @@ weight at least $1/(b+\Delta)$. Thus
 In particular $H_Y\ge P/(b+1)+E\{1/(b+\Delta)-1/(b+1)^2\}$.
 For $P=0$ the latter bound follows directly from $H_Y\ge m/(b+\Delta)$.
 
-For clarity the individual external charge is
+Write $p_u=d_X(u)$. For each selected vertex,
+$\sum_{v\in N(u)\cap Y}d_v\le b(d_u-p_u)+2m\le bd_u+2m$.
+Expanding $1/(d_u+d_v)\ge1/d_u-d_v/d_u^2$ on the cross edges gives
+\[
+ \sum_{\substack{u\in X,\ v\in Y\\uv\in E}}\frac2{d_u+d_v}
+ \ge\sum_{u\in X}\left(2-\frac{2p_u}{d_u}
+                  -\frac{2b}{d_u}-\frac{4m}{d_u^2}\right).
+\]
+Adding the actual internal-$X$ contributions converts the $p_u$ terms
+into the following kernel charge:
 \begin{equation}\label{externalfinite}
  H_X\ge2b-2b\sum_{u\in X}\frac1{d_u}
  -\sum_{uv\in E(X)}K_0(d_u,d_v)-4m\sum_{u\in X}\frac1{d_u^2},
 \end{equation}
 where $K_0(x,y)=2/x+2/y-2/(x+y)$.
-To obtain it, expand $1/(d_u+d_v)\ge1/d_u-d_v/d_u^2$ on each
-cross edge. For each selected $u$ the neighbor-degree sum is at most
-$b d_u+2m$. Crediting actual internal-$X$ edges gives precisely the
-kernel displayed. Since $K_0(x,y)\le3/L$ when $x,y\ge L$,
+Each internal-$X$ edge is counted at both endpoints in the $p_u$ sum;
+its true harmonic contribution is added once. This gives exactly $K_0$.
+Since $K_0(x,y)\le3/L$ when $x,y\ge L$,
 \[
  H_X\ge2b-K-4bm/L^2,\qquad K=(7b^2-3b)/(2L).
 \]
@@ -1826,7 +1924,7 @@ These comparisons use $\sqrt8<17/6$ and
 $\sqrt{1+t}\le1+t/2$; the last numerator is $4b^2-97b-48>0$.
 Hence $x_0<x<2$, so $1<p=P/b^2<4$ and $P>0$.
 
-Set $e=E/(Pb)$, $z=1/b$, $v=w/b$, and $C_0=31/8$.
+Set $e=E/(Pb)$, $z=1/b$, and $C_0=31/8$.
 Keeping the full violation constant in the upper external-charge
 comparison and using $\sqrt8x-2\le x^2\le p+1/b$ gives
 \[
@@ -1843,7 +1941,13 @@ The upper bound on $A$ remains valid if its first numerator is negative.
 The function
 $\phi(e)=1/(1+e+z)+e/(1-5/b)-\gamma e$
 is increasing for $e\ge1/3$, as $\phi'>1-1/5-9/16>0$.
-At $1/3$, reciprocal tangent bounds give
+At $e=1/3$, use the explicit reciprocal tangent bounds
+\[
+ \frac1{4/3+1/b}\ge\frac34-\frac9{16b},\qquad
+ \frac1{3(1-5/b)}\ge\frac13+\frac5{3b},\qquad
+ \frac\gamma3\le\frac{108}{49b}.
+\]
+Subtracting the bound on $A$ gives
 \[
  \phi(1/3)-(1+A)\ge
  \frac{196b^2-6409b-15552}{2352b^2}>0.
@@ -1877,12 +1981,23 @@ $(7b^2-3b)/(4P)$ is weakened to $7b^2/(4P)$, and
        &-\frac{4(P+E)a}{L^2}-\frac{2(P+E)a}{LP}.
  \end{aligned}
 \]
-For actual fixed $P,E$, vary $a$ through $[0,b]$. Its denominator
+First hold the actual $P,E$ fixed, with $m=P+E$, and vary $a$ over
+$[0,b]$. The derivative is
+\[
+ Q_a=\frac{P}{(b+1-a+E/P)^2}-\frac{4b}{L}
+                         -\frac{4m}{L^2}-\frac{2m}{LP}.
+\]
+The quantity $b+1-a+E/P$
 is positive and at most $(143/105)b$. The positive derivative term
 is greater than $(105/143)^2>1/2$. The three negative terms are
 less than $6/b$, $10/b$, $1/b$, respectively; these follow from
 $L\ge7b^2/9$, $m<(152/105)b^3$, and $E/P<b/3$.
-Thus $Q_a>1/2-17/b>0$. At $a=0$, every intermediate $E\ge0$ has
+Thus $Q_a>1/2-17/b>0$, allowing the first reduction to $a=0$.
+Only then decrease $E$: at $a=0$ the derivative is
+\[
+ Q_E=-\frac1{(b+1+E/P)^2}+\frac1{b^2-5b}-\frac b{P^2}.
+\]
+For every intermediate $E\ge0$ this gives
 \[
  Q_E\ge\frac1{b^2-5b}-\frac1{(b+1)^2}-\frac b{P^2}
        >\frac{5-1}{b^3}>0.
@@ -1956,8 +2071,9 @@ The repository's versioned artifact manifest
 \end{quote}
 records the earlier reviewed manuscript, PDF and executable-source hashes,
 the baseline revision, commands and verification results for that snapshot.
-The current submission-preparation manifest is
-\path{data/submission-preparation-verification.json}. Repository
+The current five-perspective revision manifest is
+\path{data/five-review-verification.json}; the earlier submission-preparation
+manifest remains a historical snapshot. Repository
 history identifies the revision containing that manifest; historical receipts
 remain tied to their own source hashes.
 

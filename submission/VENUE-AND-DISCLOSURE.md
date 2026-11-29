@@ -16,7 +16,7 @@ MATCH's [ethics page](https://match.pmf.kg.ac.rs/ethics.htm) addresses originali
 
 ## Substantive AI assistance
 
-The assistance included candidate proofs, exploration, literature comparisons, code, critique, drafting and mathematical figure code. Describing it as grammar correction would be inaccurate.
+The assistance included candidate proofs, exploration, literature comparisons, code, critique, drafting and mathematical figure code. The subsequent five-perspective review was also model-based. These roles extend beyond grammar correction; neither the review count nor model agreement supplies human authorship or approval.
 
 [arXiv's generative-AI policy](https://info.arxiv.org/help/moderation/index.html) calls for reporting significant use and places responsibility with human authors; AI tools are not authors. [Combinatorial Press's policy](https://combinatorialpress.com/publication-ethics/) requires a declaration before references for substantive generated writing. It specifies human supervision and responsibility. Its wording does not establish that this project's substantive proof-development assistance will be acceptable to an editor; that remains a policy-fit question.
 

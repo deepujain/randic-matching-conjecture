@@ -18,6 +18,12 @@ Each unordered edge is counted once: R = sum 1/sqrt(d_u d_v), H = sum 2/(d_u+d_v
 
 Uniform constants attained at a single edge differ from the large-parameter leading coefficient. The drawing sizes illustrate edge patterns; the asymptotic size choices are in the captions and text.
 
+## Completed model scrutiny and requested specialist work
+
+Five model perspectives read the full baseline manuscript, with deep specialist checks divided across matching/extremal graphs, quantitative iteration, harmonic inequalities, source attribution, and mathematical exposition. Their cross-examination and final edits are recorded in the [review ledger](../research/FIVE-PERSPECTIVE-REVIEW.md). No sustained theorem defect was found in those bounded checks. This does not substitute for the external assessment requested here.
+
+The revised paper defines the asymptotic assertion through tail suprema: D_F(M)=sup over F(G)≥M of sqrt(8F(G))−H(G), and D_r(M)=sup over r(G)≥M of 2sqrt(r(G))−H(G). Both limits as M tends to infinity equal 31/8. Each conclusion needs the uniform eventual bound and the unbounded full-rank witness sequence.
+
 ## Suggested review passes
 
 ### First: short theorem and formulation
@@ -41,7 +47,7 @@ Uniform constants attained at a single edge differ from the large-parameter lead
 - Recompute the external kernel charge and the monotonicity in the defect variables.
 - Check the b≥35 versus bounded-b split and the numerical threshold using exact inequalities.
 - Verify F=(a+2b)/2, nonsingularity, H=4b−23/8+O(1/b), and sqrt(8F)=4b+1+O(1/b) for a=4b².
-- Check whether existing harmonic-index/fractional-matching results imply or improve H, E or S.
+- Check whether existing harmonic-index/fractional-matching results imply or improve H, E or S. Start with the concrete unread harmonic theorem bodies named in [the source comparison](PRIOR-ART-COMPARISON.md).
 
 ## Boundaries
 
