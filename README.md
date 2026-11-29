@@ -6,6 +6,10 @@ How small can a graph's degree-weighted edge scores be when its matching size is
 
 **[Paper PDF](output/pdf/manuscript.pdf)** · [Visual explanation](https://deepujain.github.io/randic-matching-conjecture/) · [Current claims](CLAIMS.md) · [Full critical review and comments](research/FULL-REVIEW.md) · [LaTeX source](manuscript.tex)
 
+## Specialist review and submission preparation
+
+The [review packet](submission/README.md) contains claim-specific questions, prior-art comparisons, an unsent request draft, and checked venue/disclosure requirements. The paper now puts the principal results and constructions in the main text, with complete technical arguments in appendices. Human authorship details, specialist assessment and final approval remain outstanding; no external contact or submission has occurred.
+
 ## Strongest current results
 
 Let F be the maximum fractional matching mass, R the ordinary Randić index, H the harmonic index and r the real adjacency rank of a finite simple undirected graph. Every unordered edge is counted once.

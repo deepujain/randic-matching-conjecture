@@ -1,0 +1,35 @@
+{
+  "scope": "Editorial reorganization and specialist-review packet; no new mathematical claim or external review",
+  "baseline_commit": "077b2a8",
+  "source_sha256": "d66c92f6cec926c8e2506db6a557840f34d52b0c8320bc6ea8dfc4a77febd1d7",
+  "pdf_sha256": "6af4afd2172cc464a14260726f9d1c217b441b1e66d107381a82e34f28bb4f93",
+  "pdf_pages": 29,
+  "appendix_starts_pdf_page": 7,
+  "figure_pdf_pages": {
+    "1": [
+      2
+    ],
+    "2": [
+      4
+    ],
+    "3": [
+      5
+    ]
+  },
+  "original_explicit_proof_blocks_preserved": 7,
+  "original_display_math_preserved": true,
+  "display_comparison_normalization": "Whitespace ignored; expanded leading coefficient 3/2^(1/3) identified with existing K_*",
+  "labels_unique_and_refs_resolved_in_source": true,
+  "native_compile": "success",
+  "tectonic_export": "success",
+  "external_review_received": false,
+  "submission_or_contact_performed": false,
+  "human_authorship_and_final_approval": "not recorded",
+  "packet_sha256": {
+    "submission/PRIOR-ART-COMPARISON.md": "aee375c56175caa6ebf553b460f95aebc23afd3304112249039584d38309392d",
+    "submission/README.md": "553c6aa54d4de995211d6a416aa29d983b87c200159719f32bcb0f74165e5ff1",
+    "submission/REVIEW-BRIEF.md": "7cde4f16148be98d7a49137b357270d9f663eee324d951e7bdded499616e0d8a",
+    "submission/REVIEW-REQUEST-DRAFT.md": "c1aaa8df39aaddfc564731ece522c65eb93353e7b246316517a7563a0f0ae1f5",
+    "submission/VENUE-AND-DISCLOSURE.md": "18190a45604ca2c5d24d751e385e53e33f50140e8b44007aa1cb557eb9e5fe5e"
+  }
+}

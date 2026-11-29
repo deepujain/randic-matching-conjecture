@@ -23,34 +23,24 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-For a finite simple graph with ordinary Randi\'c index $R$ and fractional
-matching number $F$, we give a complementary-weight argument proving
-$R\ge F^{2/3}$. Consequently the ordinary matching number $\nu$ and real
-adjacency rank $r$ satisfy $\nu\le R^{3/2}$ and $r\le2R^{3/2}$.
-The constants one and two are sharp uniformly, by a single edge; explicit
-families show that the power $3/2$ cannot be lowered. We also prove
-$R\ge1+\frac32F^{2/3}-\sqrt{1+3F^{2/3}}$.
-A paid-edge comparison further proves the sharp asymptotic coefficient
+For a finite simple graph, let $R$ and $H$ be its ordinary Randi\'c and
+harmonic indices, $F$ its fractional matching number, and $r$ its real
+adjacency rank. We prove $R\ge F^{2/3}$ and hence $r\le2R^{3/2}$,
+with sharp uniform constants. We further obtain
 $R\ge(3/2^{1/3})F^{2/3}-CF^{1/3}[\log(2+F)]^P$
-with fixed finite absolute $C,P$, via adaptive finite iteration and
-explicit control of every propagated constant and threshold. In particular
-the error is $O_\varepsilon(F^{1/3+\varepsilon})$ for each fixed
-$\varepsilon>0$. A bound with error $O(F^{1/3})$ is not established here.
-The constant-one statement implies the stronger value suggested after
-Conjecture 9 in the inspected 2024 version of Akbari et al.
-For the ordinary harmonic index $H$, a degree-prefix argument gives
-$F\le\lceil H\rceil(\lceil H\rceil+1)/2$. An effective-weight refinement proves
-$H\ge2\sqrt{2F}-O(1)$, with optimal asymptotic leading coefficient
-by a published join family. Consequently $H\ge2\sqrt r-O(1)$,
-again with optimal leading coefficient. A greedy degree-selection and paid defect argument proves the strict finite
-bound $H>\sqrt{8F}-31/8$ for $F\ge7{,}777{,}636$. Thus the universal
-asymptotic additive error is exactly $31/8$, also for the rank deficit
-$2\sqrt r-H$, by a connected full-rank sequence attaining that limit.
-Classical ingredients and constructions are credited. Publication priority
-remains unconfirmed; this is a research draft, not a refereed paper.
+for fixed absolute $C,P>0$. The leading coefficient is best possible;
+a bounded $O(F^{1/3})$ remainder is not established.
+For the harmonic index, we prove $H\ge\sqrt{8F}-185/6$ universally
+and $H>\sqrt{8F}-31/8$ for $F\ge7{,}777{,}636$.
+A connected full-rank family approaches the latter deficit, identifying
+$31/8$ as the exact asymptotic additive constant for both
+$\sqrt{8F}-H$ and $2\sqrt r-H$.
+The arguments use complementary fractional weights, degree partitions,
+and a finite iteration with controlled constants. Known constructions
+and classical inequalities are attributed explicitly.
 \end{abstract}
 
-\section{Statement and classical inputs}
+\section{Introduction and classical inputs}
 Graphs are finite, simple and undirected. Write $m=|E|$, $d_v$ for degrees,
 $A$ for ordinary adjacency, $r=\rank_{\mathbb R}A$, and
 \[
@@ -61,20 +51,28 @@ not Randi\'c energy. A fractional matching assigns $z_e\ge0$ with
 $\sum_{e\ni v}z_e\le1$ at every vertex. Let $F$ be its maximum total mass,
 and $\nu$ the maximum ordinary matching size. Thus $\nu\le F$.
 
-\paragraph{Objective and organization.}
-We seek sharp lower bounds for the degree-weighted edge scores $R$ and
-$H$ at prescribed fractional matching mass $F$, and then obtain ordinary
-matching and adjacency-rank consequences. The strongest Randi\'c conclusion
-is Theorem~\ref{polylogR}: it has the optimal leading coefficient and a
-fixed logarithmic correction above the necessary one-third error scale.
-Theorem~\ref{sharpH} determines the harmonic asymptotic additive deficit
-and supplies an explicit eventual threshold; it does not determine the best
-constant valid at every finite mass. The uniform bound below is a shorter
-entry point. Its refinements develop the original-degree payment and finite
-iteration needed for the later theorem. Known extremal constructions and
-classical inequalities are inputs; historical priority of the deductions
-remains a separate question.
+\paragraph{Question and contributions.}
+How small can a degree-weighted edge index be at prescribed fractional
+matching mass? Theorem~\ref{main} gives a short uniform inequality.
+Theorem~\ref{polylogR} determines the sharp Randi\'c leading coefficient
+with a fixed logarithmic correction; Theorems~\ref{harmonic}
+and~\ref{sharpH} give the harmonic bounds and exact asymptotic deficit.
+The long quantitative proofs are collected in
+Appendices~\ref{app:randic} and~\ref{app:harmonic}; the short proof,
+principal statements, and extremal constructions form the main text.
 
+\paragraph{Relation to earlier work.}
+Akbari et al.~\cite[Theorem 8]{akb} prove a two-thirds-power lower
+bound under a nearly-perfect ordinary matching hypothesis. Their
+Conjecture 9 asks for a positive unrestricted coefficient, and the
+following discussion suggests coefficient one. Theorem~\ref{main}
+implies that suggested value, with the stronger fractional parameter.
+This comparison is with the cited 2024 version; publication priority
+remains unconfirmed. The rank bridge $r\le2F$ is due to
+Chen and Guo~\cite{cg}. The extremal patterns used below have prior
+art~\cite{fms,akb,biy}; they are inputs to the sharpness arguments.
+
+\begin{samepage}
 \begin{theorem}\label{main}
 Every such graph satisfies $R\ge F^{2/3}$. Consequently
 \[
@@ -82,6 +80,7 @@ Every such graph satisfies $R\ge F^{2/3}$. Consequently
 \]
 The coefficients one and two are best possible uniformly over all graphs.
 \end{theorem}
+\end{samepage}
 
 Remove isolated vertices; they change none of the parameters. The empty
 case is immediate. Otherwise the remaining order $n$ satisfies $n\ge2$,
@@ -132,12 +131,12 @@ The spectral premise $R\ge m/\rho$ is also classical
 Here $S=\sum_{uv\in E}\sqrt{d_ud_v}$ and
 $T=\sum_{uv\in E}z_{uv}\sqrt{d_ud_v}$, using original graph degrees.
 The split is used for $m>F$; the disjoint-edge case $m=F$ is handled
-separately. The scalar step includes the case distinctions in Section~2.
+separately. The scalar step includes the case distinctions in Section~\ref{sec:uniform}.
 The rank bridge is the classical input credited in the text.}
 \label{fig:proof-map}
 \end{figure}
 
-\section{Complementary fractional weights}
+\section{The uniform bound}\label{sec:uniform}
 Figure~\ref{fig:proof-map} summarizes the argument.
 Choose an optimal fractional matching $z$ and put
 $T=\sum_{uv\in E}z_{uv}\sqrt{d_ud_v}$. Feasibility and AM--GM yield
@@ -196,7 +195,211 @@ This fractional matching has mass $r/2$. Therefore
 $r\le2F\le2R^{3/2}$, proving Theorem~\ref{main}.
 A single edge has $R=F=\nu=1$ and $r=2$, proving uniform sharpness.
 
-\section{An asymptotic refinement}
+\section{The sharp Randi\'c leading coefficient}
+\begin{theorem}\label{polylogR}
+There are finite absolute constants $C,P>0$ such that every finite
+simple graph satisfies
+\[
+ R\ge \frac{3}{2^{1/3}}F^{2/3}-CF^{1/3}[\log(2+F)]^P.
+\]
+\end{theorem}
+The coefficient $3/2^{1/3}$ is best possible by the construction in
+Section~\ref{sec:sharpness}. The constants $C,P$ are finite and
+independent of the graph, but enormous and unoptimized. For every fixed
+$\varepsilon>0$ this implies an $O_\varepsilon(F^{1/3+\varepsilon})$
+error. It does not give a bounded $O(F^{1/3})$ error, and does not
+establish that a logarithmic loss is necessary.
+
+\paragraph{Proof organization.}
+Appendix~\ref{app:randic} retains the complete argument. A degree
+partition isolates high-degree vertices. A complementary-weight
+certificate retains the original edge degrees and pays for changes to
+cross-edge denominators using otherwise unused internal edge weight.
+Successive estimates improve the error while tracking lost matching mass.
+The last finite iteration bounds all coefficients and thresholds before
+choosing the number of rounds as a function of $F$; a limit in
+uncontrolled constants is not used. The intermediate estimates in the
+appendix are dependencies of this proof rather than separate novelty claims.
+
+\section{Why the power cannot be lowered}\label{sec:sharpness}
+Figure~\ref{fig:rank-family} displays the construction used below.
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\x/\y in {1/0/0,2/1/0,3/0/1.2,4/1/1.2,5/0/2.4,6/1/2.4}
+  {\coordinate (a\i) at (\x,\y);}
+\coordinate (b1) at (4.1,.6);
+\coordinate (b2) at (4.1,1.8);
+\foreach \i in {1,...,6} {
+  \foreach \j in {1,2} {\draw[figcross] (a\i) -- (b\j);}}
+\foreach \i/\j in {1/2,3/4,5/6} {\draw[figmatch] (a\i) -- (a\j);}
+\draw[figmatch] (b1) -- (b2);
+\foreach \i in {1,...,6} {\node[figvertex] at (a\i) {};}
+\foreach \j in {1,2} {\node[figvertex] at (b\j) {};}
+\node[align=center,font=\small] at (.5,3.1) {$a$ vertices\\internal matching};
+\node[align=center,font=\small] at (4.1,3.1) {$b$ vertices\\matched pairs};
+\node[align=center,font=\small] at (.5,-.7) {degree $b+1$};
+\node[align=center,font=\small] at (4.1,-.7) {degree $a+1$};
+\node[figbox,text width=6.6cm,anchor=west] at (5.4,1.2)
+  {$a,b$ even; all $ab$ cross edges present\\[6pt]
+   $r=a+b=2\nu=2F$\\[6pt]
+   $\displaystyle R=\frac{a}{2(b+1)}+\frac{b}{2(a+1)}$
+   \\[5pt]$\displaystyle\phantom{R={}}+\frac{ab}{\sqrt{(a+1)(b+1)}}$};
+\draw[figmatch] (0,-1.4) -- (.7,-1.4);
+\node[anchor=west,font=\small] at (.9,-1.4) {internal matching};
+\draw[figcross] (5,-1.4) -- (5.7,-1.4);
+\node[anchor=west,font=\small] at (5.9,-1.4) {complete bipartite edges};
+\end{tikzpicture}
+\caption{The both-parts-matched construction, illustrated with $a=6$
+and $b=2$. The small drawing shows the edge pattern, not its asymptotic
+proportions. The construction is prior art~\cite{fms}. Taking
+$a=t^3-1$, $b=t-1$ for odd $t\to\infty$ gives $r\sim t^3$ and
+$R\sim\frac32t^2$. Thus no smaller power than $3/2$ can bound rank
+in terms of $R$ uniformly. The block inverse in the text proves full rank.}
+\label{fig:rank-family}
+\end{figure}
+
+For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.
+This pattern is prior art: Favaron, Mah\'eo and Sacl\'e~\cite[p.~14]{fms}
+use it with sizes $3q,2q$. Let $P,Q$ be the matching permutations and
+$J$ the all-ones $a$-by-$b$ matrix; write $J_a,J_b$ for the square
+all-ones matrices of the indicated orders. The matching permutations
+satisfy $P^2=I_a$ and $Q^2=I_b$. With $d=ab-1$,
+\[
+ \begin{pmatrix}P&J\\J^T&Q\end{pmatrix}
+ \begin{pmatrix}dP-bJ_a&J\\J^T&dQ-aJ_b\end{pmatrix}=dI.
+\]
+Thus $r=a+b=2\nu=2F$, while
+\[
+ R=\frac{a}{2(b+1)}+\frac{b}{2(a+1)}+
+       \frac{ab}{\sqrt{(a+1)(b+1)}}.
+\]
+For odd $t\ge3$, take $a=t^3-1$, $b=t-1$. Then
+\[
+ r=t^3+t-2,\qquad
+ R=\frac32t^2-t-\frac{3}{2t}+\frac{3}{2t^2}-\frac{1}{2t^3}.
+\]
+Consequently $r/R^p\to\infty$ for each $0\le p<3/2$.
+The graphs are connected and nonsingular. The power $3/2$ is therefore
+necessary even in this restricted class. Since $r=2F$ here and
+$R/F^{2/3}\to3/2^{1/3}$, Theorem~\ref{sharpR} also identifies the
+sharp asymptotic rank multiplier $2^{3/2}/3^{3/2}$ in $r/R^{3/2}$.
+
+\section{Harmonic bounds and the asymptotic deficit}
+Write $H=\sum_{uv\in E}2/(d_u+d_v)$, using original graph degrees.
+This is the ordinary harmonic index, distinct from $R$.
+
+\begin{samepage}
+\begin{theorem}\label{harmonic}
+Every finite simple graph satisfies
+\[
+ F\le\frac{\lceil H\rceil(\lceil H\rceil+1)}2,
+ \qquad H\ge2\sqrt{2F}-\frac{185}{6}.
+\]
+The additive constant is conservative; every universal additive constant
+must be at least $31/8$. The asymptotic leading coefficient
+$2\sqrt2$ is optimal, even for connected graphs with perfect matchings.
+Also $H\ge2\sqrt r-O(1)$, with optimal leading coefficient two.
+\end{theorem}
+\end{samepage}
+
+\begin{samepage}
+\begin{theorem}\label{sharpH}
+Every finite simple graph with $F\ge7{,}777{,}636$ satisfies
+\[
+ H>\sqrt{8F}-31/8.
+\]
+Consequently $H>2\sqrt r-31/8$ for $r\ge15{,}555{,}272$.
+The uniform asymptotic additive constant for either parameter is
+exactly $31/8$. The finite inequality at all smaller masses is
+not established here.
+\end{theorem}
+\end{samepage}
+The full degree-prefix proof of Theorem~\ref{harmonic} and the greedy
+selection proof of Theorem~\ref{sharpH} are in
+Appendix~\ref{app:harmonic}. The following construction supplies
+the matching lower obstruction for the asymptotic additive constant.
+
+\subsection{A lower obstruction to the additive constant}
+Figure~\ref{fig:harmonic-family} separates the three vertex roles.
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\x/\y in {1/0/0,2/1/0,3/0/1.2,4/1/1.2,5/0/2.4,6/1/2.4}
+  {\coordinate (c\i) at (\x,\y);}
+\coordinate (h1) at (4,.6); \coordinate (h2) at (4,1.8);
+\coordinate (l1) at (6.1,.6); \coordinate (l2) at (6.1,1.8);
+\foreach \i in {1,...,6} {
+  \foreach \j in {1,2} {\draw[figcross] (c\i) -- (h\j);}}
+\foreach \i/\j in {1/2,3/4,5/6} {\draw[figmatch] (c\i) -- (c\j);}
+\draw[draw=figink,dashed,line width=.9pt] (h1) -- (h2);
+\foreach \j in {1,2} {\draw[figmatch] (h\j) -- (l\j);}
+\foreach \i in {1,...,6} {\node[figvertex] at (c\i) {};}
+\foreach \j in {1,2} {
+  \node[figvertex] at (h\j) {};
+  \node[circle,draw=figink,fill=white,inner sep=2.3pt] at (l\j) {};}
+\node[align=center,font=\small] at (.5,3.2) {matched core\\$a$ vertices};
+\node[align=center,font=\small] at (4,3.2) {hub clique\\$b$ vertices};
+\node[align=center,font=\small] at (6.4,3.2) {private leaves\\$b$ vertices};
+\node[font=\small] at (.5,-.6) {$d=b+1$};
+\node[font=\small] at (4,-.6) {$d=a+b$};
+\node[font=\small] at (6.3,-.6) {$d=1$};
+\node[figbox,text width=4.6cm,anchor=west] at (7.8,1.2)
+  {For $a=4b^2$ and $b\to\infty$:\\[6pt]
+   $r=2F=a+2b$\\[6pt]
+   $\sqrt{8F}-H\longrightarrow31/8$\\[4pt]
+   $2\sqrt r-H\longrightarrow31/8$};
+\draw[figmatch] (0,-1.35) -- (.7,-1.35);
+\node[anchor=west,font=\small] at (.9,-1.35) {a perfect matching};
+\draw[draw=figink,dashed,line width=.9pt] (5,-1.35) -- (5.7,-1.35);
+\node[anchor=west,font=\small] at (5.9,-1.35) {hub-clique edges};
+\end{tikzpicture}
+\caption{The harmonic-deficit construction. The drawing shows only the
+edge pattern (six core vertices and two hubs), not the extremal sizes:
+the limiting sequence uses $a=4b^2$. Every core vertex is adjacent to
+every hub; each hub has one private leaf. Solid thick edges give a perfect
+matching; dashed edges complete the hub clique. The displayed limits
+are proved in the text, not inferred from the drawing. This variant of
+the attributed join constructions carries no publication-priority claim.}
+\label{fig:harmonic-family}
+\end{figure}
+
+Take an even matching core of size $a=4b^2$, join every core vertex
+to a $b$-clique, and attach one private leaf to each hub. The core
+matching and hub-leaf edges form a perfect matching, so
+$F=(a+2b)/2$. Core, hub and leaf degrees are respectively $b+1$,
+$a+b$, and one. Thus
+\[
+ H=\frac{a}{2(b+1)}+\frac{2ab}{a+2b+1}
+       +\frac{b(b-1)}{2(a+b)}+\frac{2b}{a+b+1}
+   =4b-\frac{23}{8}+O(1/b).
+\]
+Since $\sqrt{8F}=4b+1+O(1/b)$, the deficit tends to $31/8$.
+These graphs are nonsingular: in any adjacency kernel vector, the leaf
+equations first force hub coordinates to vanish; the invertible core
+matching then kills core coordinates, and hub equations kill leaf
+coordinates. Consequently $r=a+2b=2F$, and $2\sqrt r-H$ has the
+same limit. The best additive constant valid at every finite mass for
+either parameter therefore lies in $[31/8,185/6]$; its value is not
+determined here.
+This is a variant of the attributed join constructions, with no priority claim.
+
+\section{Scope and reproducibility}
+The sharp asymptotic coefficient and additive deficit are distinct from
+best bounds at every finite mass. The bounded one-third Randi\'c error
+and the harmonic $31/8$ inequality at all smaller masses are not
+established here. No historical-priority claim follows from the absence
+of a duplicate in a bounded literature search.
+
+The source, certificates, verification scripts and research record are at
+\url{https://github.com/deepujain/randic-matching-conjecture}.
+Appendix~\ref{app:verification} describes the finite diagnostics and
+separates them from the analytical proofs. This is a specialist-review
+draft; human authorship details and final approval remain to be completed.
+
+\clearpage
+\appendix
+\section{Technical Randi\'c estimates}\label{app:randic}
 The preceding argument also gives $F^2\le Rm$, directly by applying
 Cauchy to $z$ and bounding its two factors by $R$ and $m$.
 For $m>F$, weaken \eqref{split} independently using $T\le m$ and
@@ -1145,14 +1348,7 @@ construction controls constants before making a finite graph-dependent choice.
 \subsection{A fixed polylogarithmic correction}
 Strict exponent margins allow a better control of constants than the
 fixed-exponent argument alone.
-\begin{theorem}\label{polylogR}
-There are finite absolute constants $C,P>0$ such that every finite
-simple graph satisfies
-\[
- R\ge K_*F^{2/3}-CF^{1/3}[\log(2+F)]^P.
-\]
-\end{theorem}
-\begin{proof}
+\begin{proof}[Proof of Theorem~\ref{polylogR}]
 We modify the finite interface construction, keeping its original-degree
 paid certificate and moment tail. As before, assume $F\ge1$ and
 $R\le K_*F^{2/3}$, so $m\le18F^{4/3}$. Use the old interface
@@ -1434,85 +1630,10 @@ The logarithmic power is fixed and absolute, but enormous and not
 optimized. This result does not prove a bounded multiplier of $F^{1/3}$,
 necessity of a logarithmic loss, or historical priority.
 
-\section{Why the power cannot be lowered}
-Figure~\ref{fig:rank-family} displays the construction used below.
-\begin{figure}[tbp]
-\centering
-\begin{tikzpicture}[x=1cm,y=1cm]
-\foreach \i/\x/\y in {1/0/0,2/1/0,3/0/1.2,4/1/1.2,5/0/2.4,6/1/2.4}
-  {\coordinate (a\i) at (\x,\y);}
-\coordinate (b1) at (4.1,.6);
-\coordinate (b2) at (4.1,1.8);
-\foreach \i in {1,...,6} {
-  \foreach \j in {1,2} {\draw[figcross] (a\i) -- (b\j);}}
-\foreach \i/\j in {1/2,3/4,5/6} {\draw[figmatch] (a\i) -- (a\j);}
-\draw[figmatch] (b1) -- (b2);
-\foreach \i in {1,...,6} {\node[figvertex] at (a\i) {};}
-\foreach \j in {1,2} {\node[figvertex] at (b\j) {};}
-\node[align=center,font=\small] at (.5,3.1) {$a$ vertices\\internal matching};
-\node[align=center,font=\small] at (4.1,3.1) {$b$ vertices\\matched pairs};
-\node[align=center,font=\small] at (.5,-.7) {degree $b+1$};
-\node[align=center,font=\small] at (4.1,-.7) {degree $a+1$};
-\node[figbox,text width=6.6cm,anchor=west] at (5.4,1.2)
-  {$a,b$ even; all $ab$ cross edges present\\[6pt]
-   $r=a+b=2\nu=2F$\\[6pt]
-   $\displaystyle R=\frac{a}{2(b+1)}+\frac{b}{2(a+1)}$
-   \\[5pt]$\displaystyle\phantom{R={}}+\frac{ab}{\sqrt{(a+1)(b+1)}}$};
-\draw[figmatch] (0,-1.4) -- (.7,-1.4);
-\node[anchor=west,font=\small] at (.9,-1.4) {internal matching};
-\draw[figcross] (5,-1.4) -- (5.7,-1.4);
-\node[anchor=west,font=\small] at (5.9,-1.4) {complete bipartite edges};
-\end{tikzpicture}
-\caption{The both-parts-matched construction, illustrated with $a=6$
-and $b=2$. The small drawing shows the edge pattern, not its asymptotic
-proportions. The construction is prior art~\cite{fms}. Taking
-$a=t^3-1$, $b=t-1$ for odd $t\to\infty$ gives $r\sim t^3$ and
-$R\sim\frac32t^2$. Thus no smaller power than $3/2$ can bound rank
-in terms of $R$ uniformly. The block inverse in the text proves full rank.}
-\label{fig:rank-family}
-\end{figure}
+\section{Technical harmonic estimates}\label{app:harmonic}
+\subsection{The universal bound and its leading coefficient}
+\begin{proof}[Proof of Theorem~\ref{harmonic}]
 
-For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.
-This pattern is prior art: Favaron, Mah\'eo and Sacl\'e~\cite[p.~14]{fms}
-use it with sizes $3q,2q$. Let $P,Q$ be the matching permutations and
-$J$ the all-ones $a$-by-$b$ matrix; write $J_a,J_b$ for the square
-all-ones matrices of the indicated orders. The matching permutations
-satisfy $P^2=I_a$ and $Q^2=I_b$. With $d=ab-1$,
-\[
- \begin{pmatrix}P&J\\J^T&Q\end{pmatrix}
- \begin{pmatrix}dP-bJ_a&J\\J^T&dQ-aJ_b\end{pmatrix}=dI.
-\]
-Thus $r=a+b=2\nu=2F$, while
-\[
- R=\frac{a}{2(b+1)}+\frac{b}{2(a+1)}+
-       \frac{ab}{\sqrt{(a+1)(b+1)}}.
-\]
-For odd $t\ge3$, take $a=t^3-1$, $b=t-1$. Then
-\[
- r=t^3+t-2,\qquad
- R=\frac32t^2-t-\frac{3}{2t}+\frac{3}{2t^2}-\frac{1}{2t^3}.
-\]
-Consequently $r/R^p\to\infty$ for each $0\le p<3/2$.
-The graphs are connected and nonsingular. The power $3/2$ is therefore
-necessary even in this restricted class. Since $r=2F$ here and
-$R/F^{2/3}\to3/2^{1/3}$, Theorem~\ref{sharpR} also identifies the
-sharp asymptotic rank multiplier $2^{3/2}/3^{3/2}$ in $r/R^{3/2}$.
-
-\section{The harmonic index}
-Write $H=\sum_{uv\in E}2/(d_u+d_v)$, using original graph degrees.
-This is the ordinary harmonic index, distinct from $R$.
-
-\begin{theorem}\label{harmonic}
-Every finite simple graph satisfies
-\[
- F\le\frac{\lceil H\rceil(\lceil H\rceil+1)}2,
- \qquad H\ge2\sqrt{2F}-\frac{185}{6}.
-\]
-The additive constant is conservative; every universal additive constant
-must be at least $31/8$. The asymptotic leading coefficient
-$2\sqrt2$ is optimal, even for connected graphs with perfect matchings.
-Also $H\ge2\sqrt r-O(1)$, with optimal leading coefficient two.
-\end{theorem}
 
 Remove isolates. For a nonempty graph, every edge satisfies
 $d_u+d_v\le m+1$, so $H\ge2m/(m+1)\ge1$.
@@ -1628,88 +1749,10 @@ Thus $H/\sqrt r\to2$, completing Theorem~\ref{harmonic}.
 The leading coefficients cannot be used without an error term for every
 finite graph; a single edge already excludes that interpretation.
 
-\subsection{A lower obstruction to the additive constant}
-Figure~\ref{fig:harmonic-family} separates the three vertex roles.
-\begin{figure}[tbp]
-\centering
-\begin{tikzpicture}[x=1cm,y=1cm]
-\foreach \i/\x/\y in {1/0/0,2/1/0,3/0/1.2,4/1/1.2,5/0/2.4,6/1/2.4}
-  {\coordinate (c\i) at (\x,\y);}
-\coordinate (h1) at (4,.6); \coordinate (h2) at (4,1.8);
-\coordinate (l1) at (6.1,.6); \coordinate (l2) at (6.1,1.8);
-\foreach \i in {1,...,6} {
-  \foreach \j in {1,2} {\draw[figcross] (c\i) -- (h\j);}}
-\foreach \i/\j in {1/2,3/4,5/6} {\draw[figmatch] (c\i) -- (c\j);}
-\draw[draw=figink,dashed,line width=.9pt] (h1) -- (h2);
-\foreach \j in {1,2} {\draw[figmatch] (h\j) -- (l\j);}
-\foreach \i in {1,...,6} {\node[figvertex] at (c\i) {};}
-\foreach \j in {1,2} {
-  \node[figvertex] at (h\j) {};
-  \node[circle,draw=figink,fill=white,inner sep=2.3pt] at (l\j) {};}
-\node[align=center,font=\small] at (.5,3.2) {matched core\\$a$ vertices};
-\node[align=center,font=\small] at (4,3.2) {hub clique\\$b$ vertices};
-\node[align=center,font=\small] at (6.4,3.2) {private leaves\\$b$ vertices};
-\node[font=\small] at (.5,-.6) {$d=b+1$};
-\node[font=\small] at (4,-.6) {$d=a+b$};
-\node[font=\small] at (6.3,-.6) {$d=1$};
-\node[figbox,text width=4.6cm,anchor=west] at (7.8,1.2)
-  {For $a=4b^2$ and $b\to\infty$:\\[6pt]
-   $r=2F=a+2b$\\[6pt]
-   $\sqrt{8F}-H\longrightarrow31/8$\\[4pt]
-   $2\sqrt r-H\longrightarrow31/8$};
-\draw[figmatch] (0,-1.35) -- (.7,-1.35);
-\node[anchor=west,font=\small] at (.9,-1.35) {a perfect matching};
-\draw[draw=figink,dashed,line width=.9pt] (5,-1.35) -- (5.7,-1.35);
-\node[anchor=west,font=\small] at (5.9,-1.35) {hub-clique edges};
-\end{tikzpicture}
-\caption{The harmonic-deficit construction. The drawing shows only the
-edge pattern (six core vertices and two hubs), not the extremal sizes:
-the limiting sequence uses $a=4b^2$. Every core vertex is adjacent to
-every hub; each hub has one private leaf. Solid thick edges give a perfect
-matching; dashed edges complete the hub clique. The displayed limits
-are proved in the text, not inferred from the drawing. This variant of
-the attributed join constructions carries no publication-priority claim.}
-\label{fig:harmonic-family}
-\end{figure}
+\end{proof}
 
-Take an even matching core of size $a=4b^2$, join every core vertex
-to a $b$-clique, and attach one private leaf to each hub. The core
-matching and hub-leaf edges form a perfect matching, so
-$F=(a+2b)/2$. Core, hub and leaf degrees are respectively $b+1$,
-$a+b$, and one. Thus
-\[
- H=\frac{a}{2(b+1)}+\frac{2ab}{a+2b+1}
-       +\frac{b(b-1)}{2(a+b)}+\frac{2b}{a+b+1}
-   =4b-\frac{23}{8}+O(1/b).
-\]
-Since $\sqrt{8F}=4b+1+O(1/b)$, the deficit tends to $31/8$.
-These graphs are nonsingular: in any adjacency kernel vector, the leaf
-equations first force hub coordinates to vanish; the invertible core
-matching then kills core coordinates, and hub equations kill leaf
-coordinates. Consequently $r=a+2b=2F$, and $2\sqrt r-H$ has the
-same limit. The best additive constant valid at every finite mass for
-either parameter therefore lies in $[31/8,185/6]$; its value is not
-determined here.
-This is a variant of the attributed join constructions, with no priority
-claim. The repository additionally proves that $31/8$ is best possible
-throughout the specified matching-core family with even $a\ge b+1$,
-arbitrary hub graph, and arbitrary independent satellites adjacent only
-to hubs; see the repository note
-\href{https://github.com/deepujain/graph-conjecture-lab/blob/main/research/overnight-harmonic-family-extension.md}{\emph{Harmonic family extension}}.
-That class-restricted theorem is not a reduction of all graphs.
-
-\subsection{The exact eventual finite bound}
-\begin{theorem}\label{sharpH}
-Every finite simple graph with $F\ge7{,}777{,}636$ satisfies
-\[
- H>\sqrt{8F}-31/8.
-\]
-Consequently $H>2\sqrt r-31/8$ for $r\ge15{,}555{,}272$.
-The uniform asymptotic additive constant for either parameter is
-exactly $31/8$. The finite inequality at all smaller masses is
-not established here.
-\end{theorem}
-\begin{proof}
+\subsection{The eventual finite bound}
+\begin{proof}[Proof of Theorem~\ref{sharpH}]
 Graphs of order below seven have $F\le3$, so assume at least seven
 vertices. Greedily select a vertex of maximum current degree into
 $X$, forcing seven selections and thereafter stopping at the first
@@ -1890,14 +1933,13 @@ The theorem supplies the exact eventual bound and determines its
 asymptotic additive constant, without resolving the finite conjecture
 below the displayed threshold or establishing historical novelty.
 
-\section{Literature scope and reproducibility}
+\section{Source scope and verification}\label{app:verification}
 Conjecture 9 of the inspected 2024 version of Akbari et al.~\cite{akb}
 asks for $R\ge c\nu^{2/3}$ with an absolute $c>0$, and the following
 paragraph suggests $c=1$. Theorem~\ref{main} implies that stronger value,
 indeed for fractional matching number. This is a mathematical implication
 of the proof, not a claim of first resolution: later publication history
-and priority remain unconfirmed. The general $c=1$ was not proved in our
-earlier checkpoint; the complementary-weight step is the change.
+and priority remain unconfirmed.
 
 The generalized windmill in \cite[Proposition 7]{akb} already gives
 finite witnesses refuting three distinct linear rank--Randi\'c inequalities
@@ -1907,13 +1949,15 @@ and $R=36$, so $r>4R$. This construction and its index formula are prior
 art; the rank and registry applications are deductions here.
 
 Proofs, certificates, source records and agent reports are available at
-\url{https://github.com/deepujain/graph-conjecture-lab}.
+\url{https://github.com/deepujain/randic-matching-conjecture}.
 The repository's versioned artifact manifest
 \begin{quote}
 \path{data/review-verification.json}
 \end{quote}
-records the reviewed manuscript, PDF and executable-source SHA-256 hashes,
-the baseline revision, commands and current verification results. Repository
+records the earlier reviewed manuscript, PDF and executable-source hashes,
+the baseline revision, commands and verification results for that snapshot.
+The current submission-preparation manifest is
+\path{data/submission-preparation-verification.json}. Repository
 history identifies the revision containing that manifest; historical receipts
 remain tied to their own source hashes.
 
@@ -1934,7 +1978,7 @@ Run these commands from the repository root. They regenerate receipts;
 use the documented output options to preserve historical diagnostic files.
 For PDF export, Tectonic builds this standalone source with
 \texttt{tectonic --outdir output/pdf manuscript.tex}.
-The built-in editor offers a separate compilation and preview path.
+
 Independent agent audits are correlated checks, not external human
 refereeing. No proof-assistant verification, submission or novelty
 certification is claimed.
@@ -1946,6 +1990,20 @@ establish novelty. A targeted literature audit found no direct predecessor,
 but generic graph-parameter frameworks and incomplete citation coverage
 remain explicit priority risks. The sharp harmonic proof uses symbolic
 degree estimates; small-graph diagnostics for $R$ are not its proof.
+
+\begin{samepage}
+\section*{Declaration of Generative AI and AI-Assisted Technologies in the Writing Process}
+OpenAI Codex and language-model agents were used to develop candidate
+arguments, explore examples, perform literature comparisons, write
+verification code, conduct adversarial checks, and draft and revise this
+manuscript, including its TikZ figures. The assistance was substantive
+and extended beyond language editing. Agent checks are correlated and
+are not external human peer review or proof-assistant verification.
+Human authorship, full-content verification and final approval have not
+yet been recorded for this review draft; no statement that those steps
+have occurred is implied.
+
+\end{samepage}
 
 \begin{thebibliography}{9}
 \bibitem{akb} S. Akbari, S. Ghasemi Nezhad, R. Ghazizadeh, J. Haslegrave,
