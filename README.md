@@ -2,7 +2,15 @@
 
 How small can a graph's degree-weighted edge scores be when its maximum fractional matching size is fixed? This project develops universal inequalities for the Randić and harmonic indices, determines sharp asymptotic constants, and derives matching and adjacency-rank consequences.
 
-**[Paper PDF](output/pdf/manuscript.pdf)** · [Visual explanation](https://deepujain.github.io/randic-matching-conjecture/) · [Exact claims](CLAIMS.md) · [Five-perspective review and counterarguments](research/FIVE-PERSPECTIVE-REVIEW.md) · [Specialist packet](submission/README.md) · [LaTeX source](manuscript.tex)
+**[Condensed paper (7 pages)](output/pdf/manuscript-condensed.pdf)** · **[Extended paper with complete proofs (30 pages)](output/pdf/manuscript.pdf)** · [Visual explanation](https://deepujain.github.io/randic-matching-conjecture/) · [Exact claims](CLAIMS.md) · [Five-perspective review and counterarguments](research/FIVE-PERSPECTIVE-REVIEW.md) · [Specialist packet](submission/README.md) · [LaTeX source](manuscript.tex)
+
+## Two paper versions
+
+The **condensed draft** contains the full uniform-bound proof, the principal quantitative statements, all three figures, and the sharpness constructions. It points to the extended companion for the long quantitative proofs; read the pair together for assessment. It is a venue-neutral submission candidate, not an approved standalone full-proof submission.
+
+The **extended version** contains the same principal results plus the complete technical appendices, verification discussion, and disclosure. Neither version has been submitted. Human author details, specialist assessment, venue formatting, and final approval remain outstanding.
+
+Sources: [condensed](manuscript-condensed.tex) and [extended](manuscript.tex). Build them with `tectonic --outdir output/pdf manuscript-condensed.tex` and `tectonic --outdir output/pdf manuscript.tex`. The [two-version verification receipt](data/two-paper-versions.json) records their source/PDF hashes and scope checks.
 
 ## Principal results
 

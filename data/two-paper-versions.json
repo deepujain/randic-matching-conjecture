@@ -1,0 +1,44 @@
+{
+  "scope": "Separate condensed and extended review drafts; no new theorem or code algorithm changes",
+  "base_review_commit": "88d0ba180bfadd23064d18a6b659e7bb17835a40",
+  "versions": {
+    "condensed": {
+      "pages": 7,
+      "scope": "Full uniform-bound proof, principal statements, all three figures, sharpness constructions; long quantitative proofs supplied in extended companion",
+      "standalone_full_proof_submission": false
+    },
+    "extended": {
+      "pages": 30,
+      "scope": "Main text and complete technical appendices; unchanged from five-perspective revision"
+    }
+  },
+  "checks": {
+    "native_condensed_compile": "success",
+    "tectonic_condensed_export": "success without warnings",
+    "main_display_equations_theorems_and_tikz_preserved": true,
+    "internal_references_and_citations_resolved": true,
+    "condensed_figure_pages": {
+      "1": [
+        2
+      ],
+      "2": [
+        4
+      ],
+      "3": [
+        6
+      ]
+    },
+    "render_inspection": "All seven pages rendered and inspected as contact sheet"
+  },
+  "files_sha256": {
+    "manuscript.tex": "a43a67727b84371adb99e03f2ec49452f017e279c96cb94da75c2535507e40c0",
+    "manuscript-condensed.tex": "3386edbc9344b4b1794ea24a0a2e903405df5bb24a6ac2aa234aacfa29287f5d",
+    "output/pdf/manuscript.pdf": "81a666ad6ffe666084c443300461182db330b9e6510d0e5eb8c77e6ff5781342",
+    "output/pdf/manuscript-condensed.pdf": "badb08487ac35299c4e2ce40681cc9d90196c6ef47c56d539693a364b2a2abea"
+  },
+  "limits": [
+    "Neither draft submitted",
+    "Human author details, specialist assessment, venue-specific formatting and final approval outstanding",
+    "Earlier five-review manifest records its own historical README and site hashes"
+  ]
+}

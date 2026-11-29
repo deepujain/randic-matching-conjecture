@@ -6,7 +6,7 @@ The working title is **Randić and harmonic bounds for fractional matchings**. T
 
 ## Start here
 
-1. Read the [paper](../output/pdf/manuscript.pdf), especially the universal bound, the principal asymptotic statement, and the two sharpness constructions. The principal results and all three figures precede the complete technical appendices. The current verification manifest records the rendered page counts.
+1. Start with the [condensed draft (7 pages)](../output/pdf/manuscript-condensed.pdf), containing the full uniform-bound proof, principal quantitative statements, three figures and sharpness constructions. Use the [extended companion (30 pages)](../output/pdf/manuscript.pdf) for the complete quantitative proofs and verification discussion. The condensed draft explicitly depends on that companion and is not a standalone full-proof submission. Both remain venue-neutral review drafts.
 2. Use the [review brief](REVIEW-BRIEF.md) for exact claims, dependency risks and a response form.
 3. Check the [prior-art comparison](PRIOR-ART-COMPARISON.md). This distinguishes inherited results from candidate contributions and lists unresolved citation work.
 4. Read the [venue and disclosure assessment](VENUE-AND-DISCLOSURE.md) before choosing a publication route.

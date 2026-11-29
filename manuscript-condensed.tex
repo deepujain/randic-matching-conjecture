@@ -1,0 +1,473 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tikz}
+\definecolor{figink}{RGB}{25,57,68}
+\definecolor{figaccent}{RGB}{161,79,29}
+\tikzset{
+  figbox/.style={draw=figink,rounded corners=3pt,fill=figink!4,
+    align=center,inner sep=8pt,font=\small},
+  figvertex/.style={circle,fill=figink,inner sep=2.5pt},
+  figcross/.style={draw=figink!45,line width=.45pt},
+  figmatch/.style={draw=figaccent,line width=1.6pt},
+  figarrow/.style={->,draw=figink,line width=.7pt}
+}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\DeclareMathOperator{\rank}{rank}
+\title{Randi\'c and harmonic bounds\\for fractional matchings}
+\author{}
+\date{Condensed review draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a finite simple graph, let $R$ and $H$ be its ordinary Randi\'c and
+harmonic indices, $F$ its fractional matching number, and $r$ its real
+adjacency rank. We prove $R\ge F^{2/3}$ and hence $r\le2R^{3/2}$,
+with sharp uniform constants. We further obtain
+$R\ge(3/2^{1/3})F^{2/3}-CF^{1/3}[\log(2+F)]^P$
+for fixed absolute $C,P>0$. The leading coefficient is best possible;
+a bounded $O(F^{1/3})$ remainder is not established.
+For the harmonic index, we prove $H\ge\sqrt{8F}-185/6$ universally
+and $H>\sqrt{8F}-31/8$ for $F\ge7{,}777{,}636$.
+A connected full-rank family approaches the latter deficit, identifying
+$31/8$ as the exact asymptotic additive constant for both
+$\sqrt{8F}-H$ and $2\sqrt r-H$.
+The arguments use complementary fractional weights, degree partitions,
+and a finite iteration with controlled constants. Known constructions
+and classical inequalities are attributed explicitly.
+\end{abstract}
+
+\section{Introduction and classical inputs}
+Throughout, graphs are finite, simple and undirected. Write $m=|E|$, $d_v$ for degrees,
+$A$ for ordinary adjacency, $r=\rank_{\mathbb R}A$, and
+\[
+ R=\sum_{uv\in E}\frac1{\sqrt{d_ud_v}}.
+\]
+Each unordered edge is counted once. This is the ordinary Randi\'c index,
+not Randi\'c energy. A fractional matching assigns $z_e\ge0$ with
+$\sum_{e\ni v}z_e\le1$ at every vertex. Let $F$ be its maximum total mass,
+and $\nu$ the maximum ordinary matching size. Thus $\nu\le F$.
+The ordinary harmonic index is
+$H=\sum_{uv\in E}2/(d_u+d_v)$. Both indices use original graph degrees
+and count each unordered edge once.
+
+\paragraph{The extremal question.}
+Fix the amount of fractional matching a graph supports. How small can
+its Randi\'c or harmonic index be? Theorem~\ref{main} gives a short
+uniform bound. Theorem~\ref{polylogR} identifies the best Randi\'c
+leading coefficient, with a quantified remainder.
+Theorems~\ref{harmonic} and~\ref{sharpH} give universal harmonic bounds
+and an exact asymptotic deficit. The main text states these results,
+proves the uniform bound, and supplies the sharpness constructions.
+The companion extended version contains the complete quantitative
+arguments in Appendices A and B. This condensed version includes the
+full proof of the uniform bound and the sharpness constructions;
+the stronger quantitative proofs are supplied in that companion.
+
+\paragraph{Relation to earlier work.}
+Akbari et al.~\cite[Theorem 8]{akb} prove a two-thirds-power lower
+bound under a nearly-perfect ordinary matching hypothesis. Their
+Conjecture 9 asks for a positive unrestricted coefficient, and the
+following discussion suggests coefficient one. Theorem~\ref{main}
+implies that suggested value, with the stronger fractional parameter.
+This comparison is with the cited 2024 version; publication priority
+remains unconfirmed. The rank bridge $r\le2F$ is due to
+Chen and Guo~\cite{cg}. The extremal patterns used below have prior
+art~\cite{fms,akb,biy}; they are inputs to the sharpness arguments.
+
+\begin{samepage}
+\begin{theorem}\label{main}
+Every such graph satisfies $R\ge F^{2/3}$. Consequently
+\[
+ \nu\le R^{3/2},\qquad r\le2R^{3/2}.
+\]
+The coefficients one and two are best possible uniformly over all graphs.
+\end{theorem}
+\end{samepage}
+
+Remove isolated vertices; they change none of the parameters. The empty
+case is immediate. Otherwise the remaining order $n$ satisfies $n\ge2$,
+$m\ge1$, and $1\le F\le n/2$. We use the classical Bollob\'as--Erd\H{o}s
+bound $R\ge\sqrt{n-1}$ for graphs without isolated vertices; see
+\cite[Theorem 4.1(1)]{fms}. The cited survey uses a connected-graph convention; the extension follows by
+additivity. If the $k$ nontrivial components have orders $n_i\ge2$, then
+$R\ge\sum_i\sqrt{n_i-1}$, whose square is at least
+$\sum_i(n_i-1)+2\binom{k}{2}\ge n-1$.
+Let $\rho$ be adjacency spectral radius and
+$S=\sum_{uv\in E}\sqrt{d_ud_v}$. With $x_v=\sqrt{d_v}$,
+Rayleigh's inequality and Cauchy--Schwarz give
+\[
+ S\le m\rho,\qquad m^2\le RS,\qquad \rho^2\le2m.
+\]
+Hence $S\le m\sqrt{2m}$ and $R\ge\sqrt{m/2}$.
+The spectral premise $R\ge m/\rho$ is also classical
+\cite[Theorem 4.11]{fms}.
+
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[figbox,text width=5.4cm] (used) at (-3.3,0)
+  {Fractional matching weights $z_e$\\[3pt]
+   $\displaystyle\sum_e\frac{z_e}{\sqrt{d_ud_v}}\ge\frac{F^2}{T}$};
+\node[figbox,text width=5.4cm] (unused) at (3.3,0)
+  {Complementary weights $1-z_e$\\[3pt]
+   $\displaystyle\sum_e\frac{1-z_e}{\sqrt{d_ud_v}}
+     \ge\frac{(m-F)^2}{S-T}$};
+\node[figbox,text width=8.3cm] (split) at (0,-2.4)
+  {Adding the two weighted Cauchy bounds\\[3pt]
+   $\displaystyle R\ge\frac{F^2}{T}+\frac{(m-F)^2}{S-T}$};
+\draw[figarrow] (used.south) -- (split.north west);
+\draw[figarrow] (unused.south) -- (split.north east);
+\node[figbox,text width=8.3cm] (bound) at (0,-4.6)
+  {Degree and spectral estimates\\then scalar minimization\\[3pt]
+   $\displaystyle R\ge F^{2/3}\quad\Longleftrightarrow\quad F\le R^{3/2}$};
+\draw[figarrow] (split) -- (bound);
+\node[figbox,text width=4.9cm] (matching) at (-3.3,-6.5)
+  {Ordinary matching: $\nu\le F$\\[3pt] $\nu\le R^{3/2}$};
+\node[figbox,text width=4.9cm] (rank) at (3.3,-6.5)
+  {Classical rank bridge: $r\le2F$\\[3pt] $r\le2R^{3/2}$};
+\draw[figarrow] (bound.south west) -- (matching.north);
+\draw[figarrow] (bound.south east) -- (rank.north);
+\end{tikzpicture}
+\caption{The complementary-weight proof and its consequences.
+Here $S=\sum_{uv\in E}\sqrt{d_ud_v}$ and
+$T=\sum_{uv\in E}z_{uv}\sqrt{d_ud_v}$, using original graph degrees.
+The split is used for $m>F$; the disjoint-edge case $m=F$ is handled
+separately. The scalar step includes the case distinctions in Section~\ref{sec:uniform}.
+The rank bridge is the classical input credited in the text.}
+\label{fig:proof-map}
+\end{figure}
+
+\section{The uniform bound}\label{sec:uniform}
+Figure~\ref{fig:proof-map} shows the two-weight split. The proof first
+separates an easy edge-count regime, then reduces the remaining case to
+a scalar inequality.
+
+\paragraph{Fractional split.}
+Choose an optimal fractional matching $z$ and put
+$T=\sum_{uv\in E}z_{uv}\sqrt{d_ud_v}$. Feasibility and AM--GM yield
+\[
+ 0<T\le\frac12\sum_vd_v\sum_{e\ni v}z_e\le m.
+\]
+If $m=F$, all $z_e=1$, so the edges are pairwise disjoint and
+$R=m=F\ge F^{2/3}$. Otherwise $m>F$, and weighted Cauchy applied separately
+to $z$ and $1-z$ gives
+\begin{equation}\label{split}
+ R\ge \frac{F^2}{T}+\frac{(m-F)^2}{S-T}.
+\end{equation}
+Both denominators are positive: $m>F$ ensures some complementary weight.
+If $m>2F^2$, the spectral bound already gives
+$R\ge\sqrt{m/2}>F\ge F^{2/3}$.
+
+\paragraph{Constrained minimization.}
+It remains to consider $F<m\le2F^2$. Replace $S$ in \eqref{split} by
+$C=m\sqrt{2m}$. The function
+$g(T)=F^2/T+(m-F)^2/(C-T)$ decreases until
+$T=FC/m=F\sqrt{2m}\ge m$. Therefore $T\le m$ implies
+\begin{equation}\label{B}
+ R\ge B(F,m):=\frac{F^2}{m}+
+ \frac{(m-F)^2}{m(\sqrt{2m}-1)}.
+\end{equation}
+This constrained minimization is used only in the stated regime.
+
+\paragraph{The scalar inequality.}
+For $1\le F\le3$, the classical order bound gives
+$R\ge\sqrt{n-1}\ge\sqrt{2F-1}\ge F^{2/3}$.
+Indeed $2F-1-F^{4/3}$ is concave on $[1,3]$, with endpoint values
+zero and $5-3^{4/3}>0$; the latter follows from $81<125$.
+
+For $F\ge3$, put $t=F^{1/3}$, $x=\sqrt{2m}$,
+$u=x/t^2$, and $c=4/t-2/t^2$. Direct algebra gives
+\[
+ B(F,m)-F^{2/3}
+ =\frac{F^2}{2x(x-1)}\bigl(u^3-2u^2-cu+4\bigr).
+\]
+Since $t\ge\sqrt[3]3>10/7$ and $4/t-2/t^2$ decreases for $t\ge1$,
+we have $c\le91/50<11/6$. Finally, for every $u\ge0$,
+\[
+ u^3-2u^2-\frac{11}6u+4
+ =u\left(u-\frac53\right)^2+
+   \frac43\left(u-\frac{83}{48}\right)^2+\frac{23}{1728}>0.
+\]
+Thus \eqref{B} proves $R>F^{2/3}$ in this last regime.
+This completes the fractional-matching inequality.
+
+\paragraph{Rank and uniform sharpness.}
+For rank, the published bridge $r\le2F$ of Chen and Guo~\cite{cg}
+can be proved self-containedly. Symmetry gives a nonsingular principal
+minor of order $r$: the characteristic-polynomial coefficient of degree
+$n-r$ is a nonzero product of nonzero eigenvalues and the signed sum of
+these principal minors. A nonzero determinant term is a permutation with
+no fixed points, since adjacency has zero diagonal. Give weight one to
+each two-cycle edge and weight one-half to edges of longer cycles.
+This fractional matching has mass $r/2$. Therefore
+$r\le2F\le2R^{3/2}$, proving Theorem~\ref{main}.
+A single edge has $R=F=\nu=1$ and $r=2$, proving uniform sharpness.
+These coefficients are optimized over all graphs, including this
+small example. The larger leading coefficient in the next theorem
+concerns the regime $F\to\infty$.
+
+\section{The sharp Randi\'c leading coefficient}
+\begin{theorem}\label{polylogR}
+There are finite absolute constants $C,P>0$ such that every finite
+simple graph satisfies
+\[
+ R\ge \frac{3}{2^{1/3}}F^{2/3}-CF^{1/3}[\log(2+F)]^P.
+\]
+\end{theorem}
+The coefficient $3/2^{1/3}$ is best possible by the construction in
+Section~\ref{sec:sharpness}. The constants $C,P$ are finite and
+independent of the graph, but enormous and unoptimized. For every fixed
+$\varepsilon>0$ this implies an $O_\varepsilon(F^{1/3+\varepsilon})$
+error. It does not give a bounded $O(F^{1/3})$ error, and does not
+establish that a logarithmic loss is necessary.
+
+\paragraph{Proof organization.}
+Appendix A of the extended version retains the complete argument. A degree
+partition isolates high-degree vertices. A complementary-weight
+certificate retains the original edge degrees and pays for changes to
+cross-edge denominators using otherwise unused internal edge weight.
+Successive estimates improve the error while tracking lost matching mass.
+The last finite iteration bounds all coefficients and thresholds before
+choosing the number of rounds as a function of $F$; a limit in
+uncontrolled constants is not used. The intermediate estimates in the
+appendix are dependencies of this proof rather than separate novelty claims.
+
+\section{Sharpness of the rank exponent and Randi\'c coefficient}\label{sec:sharpness}
+Figure~\ref{fig:rank-family} displays the construction used below.
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\x/\y in {1/0/0,2/1/0,3/0/1.2,4/1/1.2,5/0/2.4,6/1/2.4}
+  {\coordinate (a\i) at (\x,\y);}
+\coordinate (b1) at (4.1,.6);
+\coordinate (b2) at (4.1,1.8);
+\foreach \i in {1,...,6} {
+  \foreach \j in {1,2} {\draw[figcross] (a\i) -- (b\j);}}
+\foreach \i/\j in {1/2,3/4,5/6} {\draw[figmatch] (a\i) -- (a\j);}
+\draw[figmatch] (b1) -- (b2);
+\foreach \i in {1,...,6} {\node[figvertex] at (a\i) {};}
+\foreach \j in {1,2} {\node[figvertex] at (b\j) {};}
+\node[align=center,font=\small] at (.5,3.1) {$a$ vertices\\internal matching};
+\node[align=center,font=\small] at (4.1,3.1) {$b$ vertices\\matched pairs};
+\node[align=center,font=\small] at (.5,-.7) {degree $b+1$};
+\node[align=center,font=\small] at (4.1,-.7) {degree $a+1$};
+\node[figbox,text width=6.6cm,anchor=west] at (5.4,1.2)
+  {$a,b$ even; all $ab$ cross edges present\\[6pt]
+   $r=a+b=2\nu=2F$\\[6pt]
+   $\displaystyle R=\frac{a}{2(b+1)}+\frac{b}{2(a+1)}$
+   \\[5pt]$\displaystyle\phantom{R={}}+\frac{ab}{\sqrt{(a+1)(b+1)}}$};
+\draw[figmatch] (0,-1.4) -- (.7,-1.4);
+\node[anchor=west,font=\small] at (.9,-1.4) {internal matching};
+\draw[figcross] (5,-1.4) -- (5.7,-1.4);
+\node[anchor=west,font=\small] at (5.9,-1.4) {complete bipartite edges};
+\end{tikzpicture}
+\caption{The both-parts-matched construction~\cite{fms}, drawn with
+$a=6$, $b=2$. All cross edges and both internal matchings are shown.
+For odd $t\to\infty$, the choices $a=t^3-1$, $b=t-1$ give
+$r\sim t^3$ and $R\sim\frac32t^2$, forcing rank exponent $3/2$.
+The block inverse below proves full rank.}
+\label{fig:rank-family}
+\end{figure}
+
+For even $a,b\ge2$, add a perfect matching inside each part of $K_{a,b}$.
+This pattern is prior art: Favaron, Mah\'eo and Sacl\'e~\cite[p.~14]{fms}
+use it with sizes $3q,2q$. Let $P,Q$ be the matching permutations and
+$J$ the all-ones $a$-by-$b$ matrix; write $J_a,J_b$ for the square
+all-ones matrices of the indicated orders. The matching permutations
+satisfy $P^2=I_a$ and $Q^2=I_b$. With $d=ab-1$,
+\[
+ \begin{pmatrix}P&J\\J^T&Q\end{pmatrix}
+ \begin{pmatrix}dP-bJ_a&J\\J^T&dQ-aJ_b\end{pmatrix}=dI.
+\]
+Thus $r=a+b=2\nu=2F$, while
+\[
+ R=\frac{a}{2(b+1)}+\frac{b}{2(a+1)}+
+       \frac{ab}{\sqrt{(a+1)(b+1)}}.
+\]
+For odd $t\ge3$, take $a=t^3-1$, $b=t-1$. Then
+\[
+ r=t^3+t-2,\qquad
+ R=\frac32t^2-t-\frac{3}{2t}+\frac{3}{2t^2}-\frac{1}{2t^3}.
+\]
+Consequently $r/R^p\to\infty$ for each $0\le p<3/2$.
+The graphs are connected and nonsingular. The power $3/2$ is therefore
+necessary even in this restricted class. Since $r=2F$ here and
+$R/F^{2/3}\to3/2^{1/3}$, Theorem~\ref{polylogR} also identifies the
+sharp asymptotic rank multiplier $2^{3/2}/3^{3/2}$ in $r/R^{3/2}$.
+
+\section{Harmonic bounds and the asymptotic deficit}
+The harmonic index has a square-root leading scale. We separate a
+bound valid at every mass from the sharp additive deficit at large mass.
+
+\begin{samepage}
+\begin{theorem}\label{harmonic}
+Every finite simple graph satisfies
+\[
+ F\le\frac{\lceil H\rceil(\lceil H\rceil+1)}2,
+ \qquad H\ge2\sqrt{2F}-\frac{185}{6}.
+\]
+The additive constant is conservative; every universal additive constant
+must be at least $31/8$. The asymptotic leading coefficient
+$2\sqrt2$ is optimal, even for connected graphs with perfect matchings.
+Also $H\ge2\sqrt r-O(1)$, with optimal leading coefficient two.
+\end{theorem}
+\end{samepage}
+
+To specify the asymptotic claim, define the tail suprema
+\[
+ \begin{aligned}
+ D_F(M)&=\sup_{G:\,F(G)\ge M}
+              \bigl(\sqrt{8F(G)}-H(G)\bigr),\\
+ D_r(M)&=\sup_{G:\,r(G)\ge M}
+              \bigl(2\sqrt{r(G)}-H(G)\bigr).
+ \end{aligned}
+\]
+Both suprema range over finite simple graphs.
+
+\begin{samepage}
+\begin{theorem}\label{sharpH}
+Every finite simple graph with $F\ge7{,}777{,}636$ satisfies
+\[
+ H>\sqrt{8F}-31/8.
+\]
+Consequently $H>2\sqrt r-31/8$ for $r\ge15{,}555{,}272$.
+Moreover,
+\[
+ \lim_{M\to\infty}D_F(M)=\lim_{M\to\infty}D_r(M)=31/8.
+\]
+The inequality with constant $31/8$ at every smaller finite mass
+is not established here.
+\end{theorem}
+\end{samepage}
+The full degree-prefix proof of Theorem~\ref{harmonic} and the greedy
+selection proof of Theorem~\ref{sharpH} are in
+Appendix B of the extended version. The following construction supplies
+the matching lower obstruction for the asymptotic additive constant.
+
+\subsection{A lower obstruction to the additive constant}
+Figure~\ref{fig:harmonic-family} separates the three vertex roles.
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\x/\y in {1/0/0,2/1/0,3/0/1.2,4/1/1.2,5/0/2.4,6/1/2.4}
+  {\coordinate (c\i) at (\x,\y);}
+\coordinate (h1) at (4,.6); \coordinate (h2) at (4,1.8);
+\coordinate (l1) at (6.1,.6); \coordinate (l2) at (6.1,1.8);
+\foreach \i in {1,...,6} {
+  \foreach \j in {1,2} {\draw[figcross] (c\i) -- (h\j);}}
+\foreach \i/\j in {1/2,3/4,5/6} {\draw[figmatch] (c\i) -- (c\j);}
+\draw[draw=figink,dashed,line width=.9pt] (h1) -- (h2);
+\foreach \j in {1,2} {\draw[figmatch] (h\j) -- (l\j);}
+\foreach \i in {1,...,6} {\node[figvertex] at (c\i) {};}
+\foreach \j in {1,2} {
+  \node[figvertex] at (h\j) {};
+  \node[circle,draw=figink,fill=white,inner sep=2.3pt] at (l\j) {};}
+\node[align=center,font=\small] at (.5,3.2) {matched core\\$a$ vertices};
+\node[align=center,font=\small] at (4,3.2) {hub clique\\$b$ vertices};
+\node[align=center,font=\small] at (6.4,3.2) {private leaves\\$b$ vertices};
+\node[font=\small] at (.5,-.6) {$d=b+1$};
+\node[font=\small] at (4,-.6) {$d=a+b$};
+\node[font=\small] at (6.3,-.6) {$d=1$};
+\node[figbox,text width=4.6cm,anchor=west] at (7.8,1.2)
+  {For $a=4b^2$ and $b\to\infty$:\\[6pt]
+   $r=2F=a+2b$\\[6pt]
+   $\sqrt{8F}-H\longrightarrow31/8$\\[4pt]
+   $2\sqrt r-H\longrightarrow31/8$};
+\draw[figmatch] (0,-1.35) -- (.7,-1.35);
+\node[anchor=west,font=\small] at (.9,-1.35) {a perfect matching};
+\draw[draw=figink,dashed,line width=.9pt] (5,-1.35) -- (5.7,-1.35);
+\node[anchor=west,font=\small] at (5.9,-1.35) {hub-clique edges};
+\end{tikzpicture}
+\caption{The harmonic-deficit construction, illustrating six core
+vertices and two hubs. The limiting sequence instead uses $a=4b^2$.
+Every core vertex joins every hub, and every hub has a private leaf.
+Thick solid edges form a perfect matching; dashed edges form the hub
+clique. The text computes both deficits and relates this modification
+to the join construction in~\cite{biy}.}
+\label{fig:harmonic-family}
+\end{figure}
+
+Take an even matching core of size $a=4b^2$, join every core vertex
+to a $b$-clique, and attach one private leaf to each hub. The core
+matching and hub-leaf edges form a perfect matching, so
+$F=(a+2b)/2$. Core, hub and leaf degrees are respectively $b+1$,
+$a+b$, and one. Thus
+\[
+ H=\frac{a}{2(b+1)}+\frac{2ab}{a+2b+1}
+       +\frac{b(b-1)}{2(a+b)}+\frac{2b}{a+b+1}
+   =4b-\frac{23}{8}+O(1/b).
+\]
+Since $\sqrt{8F}=4b+1+O(1/b)$, the deficit tends to $31/8$.
+These graphs are nonsingular: in any adjacency kernel vector, the leaf
+equations first force hub coordinates to vanish; the invertible core
+matching then kills core coordinates, and hub equations kill leaf
+coordinates. Consequently $r=a+2b=2F$, and $2\sqrt r-H$ has the
+same limit. The best additive constant valid at every finite mass for
+either parameter therefore lies in $[31/8,185/6]$; its value is not
+determined here.
+The matched-core join with independent hubs and its harmonic formula
+appear in B\i y\i ko\u glu~\cite{biy}. Here the hubs form a clique
+and each receives one private leaf. The calculation concerns the
+fractional-matching and rank deficits of that modification.
+
+For every sufficiently large mass threshold, Theorem~\ref{sharpH}
+bounds the corresponding deficit of every graph strictly below $31/8$.
+The sequence above has $F\to\infty$, $r=2F\to\infty$, and both
+deficits tending to $31/8$. It therefore also gives the lower bound
+on each tail supremum. This proves the two limits without asserting
+an all-mass inequality.
+
+\section{Scope and reproducibility}
+The sharp asymptotic coefficient and additive deficit are distinct from
+best bounds at every finite mass. The bounded one-third Randi\'c error
+and the harmonic $31/8$ inequality at all smaller masses are not
+established here. No historical-priority claim follows from the absence
+of a duplicate in a bounded literature search.
+
+The \href{https://github.com/deepujain/randic-matching-conjecture}{repository}
+provides the source, certificates and research record.
+Appendix C of the extended version separates finite diagnostics from
+analytical proofs. The companion is available as
+\href{https://github.com/deepujain/randic-matching-conjecture/blob/main/output/pdf/manuscript.pdf}{the extended paper with complete proofs}.
+This condensed draft is intended for initial assessment together with
+that companion; it is not a standalone full-proof submission.
+Author details and final approval remain pending.
+
+
+\begin{samepage}
+\section*{Declaration of Generative AI and AI-Assisted Technologies in the Writing Process}
+OpenAI Codex and language-model agents were used to develop candidate
+arguments, explore examples, perform literature comparisons, write
+verification code, conduct adversarial checks, and draft and revise this
+manuscript, including its TikZ figures. The assistance was substantive
+and extended beyond language editing. Agent checks are correlated and
+are not external human peer review or proof-assistant verification.
+Human authorship, full-content verification and final approval have not
+yet been recorded for this review draft; no statement that those steps
+have occurred is implied.
+
+\end{samepage}
+
+\begin{thebibliography}{9}
+\bibitem{akb} S. Akbari, S. Ghasemi Nezhad, R. Ghazizadeh, J. Haslegrave,
+and E. Tohidi, \emph{Lower bounds for the Randi\'c index in terms of
+matching number}, \href{https://arxiv.org/abs/2402.12884v2}{arXiv:2402.12884v2}, 2024.
+\bibitem{cg} Q.-Q. Chen and J.-M. Guo, \emph{The nullity of a graph with
+fractional matching number}, Discrete Mathematics 345(8) (2022), 112919,
+\href{https://doi.org/10.1016/j.disc.2022.112919}{doi:10.1016/j.disc.2022.112919}.
+\bibitem{fms} O. Favaron, M. Mah\'eo and J.-F. Sacl\'e,
+\emph{The Randi\'c index and other Graffiti parameters of graphs},
+MATCH Communications in Mathematical and in Computer Chemistry 47 (2003), 7--23.
+\bibitem{caz} T. Cazenave, \emph{Lemmas and Conjectures in Spectral Graph
+Theory}, \href{https://arxiv.org/abs/2611.03879v1}{arXiv:2611.03879v1}, 2026.
+\bibitem{biy} T. B\i y\i ko\u glu, \emph{A Note on the TxGraffiti
+Conjecture about Harmonic Index and Minimum Maximal Matching Number},
+MATCH Communications in Mathematical and in Computer Chemistry 96
+(2026), 1097--1099,
+\href{https://doi.org/10.46793/match.96-3.28425}{doi:10.46793/match.96-3.28425}.
+\end{thebibliography}
+\end{document}
